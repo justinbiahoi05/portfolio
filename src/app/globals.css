@@ -1,0 +1,328 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1c1917;
+  --muted: #57534e;
+  --border: #d6d3d1;
+  --dark-surface: #0c0a09;
+  --locale-transition-duration: 260ms;
+  --locale-transition-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --locale-transition-shift: 10px;
+  --locale-transition-stagger-step: 16ms;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-border: var(--border);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-serif);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+}
+
+[data-locale-root] {
+  isolation: isolate;
+  position: relative;
+}
+
+[data-locale-region] {
+  transform-origin: top left;
+}
+
+.locale-transition-layer {
+  position: relative;
+}
+
+[data-locale-root][data-locale-switching="true"] .locale-transition-layer[data-locale-layer="previous"] {
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: 10;
+}
+
+[data-locale-root][data-locale-switching="true"] .locale-transition-layer[data-locale-layer="current"] {
+  position: relative;
+  z-index: 20;
+}
+
+[data-locale-stagger="0"] {
+  --locale-region-delay: calc(var(--locale-transition-stagger-step) * 0);
+}
+
+[data-locale-stagger="1"] {
+  --locale-region-delay: calc(var(--locale-transition-stagger-step) * 1);
+}
+
+[data-locale-stagger="2"] {
+  --locale-region-delay: calc(var(--locale-transition-stagger-step) * 2);
+}
+
+[data-locale-stagger="3"] {
+  --locale-region-delay: calc(var(--locale-transition-stagger-step) * 3);
+}
+
+[data-locale-stagger="4"] {
+  --locale-region-delay: calc(var(--locale-transition-stagger-step) * 4);
+}
+
+[data-locale-stagger="5"] {
+  --locale-region-delay: calc(var(--locale-transition-stagger-step) * 5);
+}
+
+[data-locale-stagger="6"] {
+  --locale-region-delay: calc(var(--locale-transition-stagger-step) * 6);
+}
+
+[data-locale-stagger="7"] {
+  --locale-region-delay: calc(var(--locale-transition-stagger-step) * 7);
+}
+
+[data-locale-stagger="8"] {
+  --locale-region-delay: calc(var(--locale-transition-stagger-step) * 8);
+}
+
+[data-locale-stagger="9"] {
+  --locale-region-delay: calc(var(--locale-transition-stagger-step) * 9);
+}
+
+[data-locale-region="header"] {
+  --locale-region-shift: calc(var(--locale-transition-shift) * 0.35);
+}
+
+[data-locale-region="page-header"] {
+  --locale-region-shift: calc(var(--locale-transition-shift) * 0.65);
+}
+
+[data-locale-region="main"] {
+  --locale-region-shift: var(--locale-transition-shift);
+}
+
+[data-locale-region="side"] {
+  --locale-region-shift: calc(var(--locale-transition-shift) * 0.8);
+}
+
+[data-locale-region="footer"] {
+  --locale-region-shift: calc(var(--locale-transition-shift) * 0.45);
+}
+
+[data-locale-root][data-locale-switching="true"] [data-locale-region] {
+  animation-duration: var(--locale-transition-duration);
+  animation-fill-mode: both;
+  animation-timing-function: var(--locale-transition-ease);
+  animation-delay: var(--locale-region-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+[data-locale-root][data-locale-switching="true"] [data-locale-region="header"] {
+  animation: none;
+  opacity: 1;
+  transform: none;
+  will-change: auto;
+}
+
+[data-locale-root][data-locale-switching="true"] [data-locale-solid-surface] {
+  animation: none;
+  opacity: 1;
+  transform: none;
+  will-change: auto;
+}
+
+[data-locale-root][data-locale-switching="true"] [data-locale-solid-surface] > [data-locale-surface-content] {
+  animation-duration: var(--locale-transition-duration);
+  animation-fill-mode: both;
+  animation-timing-function: var(--locale-transition-ease);
+  animation-delay: var(--locale-region-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+[data-locale-root][data-locale-switching="true"][data-locale-previous="en"][data-locale-next="zh"] [data-locale-layer="current"] [data-locale-region] {
+  animation-name: locale-region-in-zh;
+}
+
+[data-locale-root][data-locale-switching="true"][data-locale-previous="en"][data-locale-next="zh"] [data-locale-layer="current"] [data-locale-solid-surface] > [data-locale-surface-content] {
+  animation-name: locale-region-in-zh;
+}
+
+[data-locale-root][data-locale-switching="true"][data-locale-previous="zh"][data-locale-next="en"] [data-locale-layer="current"] [data-locale-region] {
+  animation-name: locale-region-in-en;
+}
+
+[data-locale-root][data-locale-switching="true"][data-locale-previous="zh"][data-locale-next="en"] [data-locale-layer="current"] [data-locale-solid-surface] > [data-locale-surface-content] {
+  animation-name: locale-region-in-en;
+}
+
+[data-locale-root][data-locale-switching="true"][data-locale-previous="en"][data-locale-next="zh"] [data-locale-layer="previous"] [data-locale-region] {
+  animation-name: locale-region-out-en;
+}
+
+[data-locale-root][data-locale-switching="true"][data-locale-previous="en"][data-locale-next="zh"] [data-locale-layer="previous"] [data-locale-solid-surface] > [data-locale-surface-content] {
+  animation-name: locale-region-out-en;
+}
+
+[data-locale-root][data-locale-switching="true"][data-locale-previous="zh"][data-locale-next="en"] [data-locale-layer="previous"] [data-locale-region] {
+  animation-name: locale-region-out-zh;
+}
+
+[data-locale-root][data-locale-switching="true"][data-locale-previous="zh"][data-locale-next="en"] [data-locale-layer="previous"] [data-locale-solid-surface] > [data-locale-surface-content] {
+  animation-name: locale-region-out-zh;
+}
+
+.rich-copy > :first-child {
+  margin-top: 0;
+}
+
+.rich-copy code {
+  border-radius: 0.25rem;
+  background: #f5f5f4;
+  padding: 0.1rem 0.35rem;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.95em;
+}
+
+.rich-copy strong {
+  color: #1c1917;
+}
+
+.rich-copy em {
+  color: #44403c;
+}
+
+@keyframes locale-region-out-en {
+  from {
+    opacity: 1;
+    transform: none;
+  }
+
+  to {
+    opacity: 0;
+    transform: translate3d(0, -4px, 0);
+  }
+}
+
+@keyframes locale-region-out-zh {
+  from {
+    opacity: 1;
+    transform: none;
+  }
+
+  to {
+    opacity: 0;
+    transform: translate3d(0, -4px, 0);
+  }
+}
+
+@keyframes locale-region-in-zh {
+  from {
+    opacity: 0;
+    transform: translate3d(0, var(--locale-region-shift, var(--locale-transition-shift)), 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes locale-region-in-en {
+  from {
+    opacity: 0;
+    transform: translate3d(
+      0,
+      calc(var(--locale-region-shift, var(--locale-transition-shift)) * 0.85),
+      0
+    );
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --locale-transition-duration: 120ms;
+    --locale-transition-shift: 2px;
+    --locale-transition-stagger-step: 6ms;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  [data-locale-root][data-locale-switching="true"] [data-locale-region] {
+    animation-duration: var(--locale-transition-duration);
+  }
+
+  @keyframes locale-region-out-en {
+    from {
+      opacity: 1;
+      transform: none;
+    }
+
+    to {
+      opacity: 0;
+      transform: none;
+    }
+  }
+
+  @keyframes locale-region-out-zh {
+    from {
+      opacity: 1;
+      transform: none;
+    }
+
+    to {
+      opacity: 0;
+      transform: none;
+    }
+  }
+
+  @keyframes locale-region-in-zh {
+    from {
+      opacity: 0;
+      transform: none;
+    }
+
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes locale-region-in-en {
+    from {
+      opacity: 0;
+      transform: none;
+    }
+
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
