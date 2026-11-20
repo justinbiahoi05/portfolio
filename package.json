@@ -7,10 +7,10 @@
     "node": ">=20.19.0"
   },
   "scripts": {
-    "dev": "bash ./scripts/run-local-next.sh dev",
+    "dev": "node ./scripts/run-local-next.mjs dev",
     "dev:raw": "next dev --webpack",
-    "build": "next build",
-    "start": "bash ./scripts/run-local-next.sh start",
+    "build": "next build --webpack",
+    "start": "node ./scripts/run-local-next.mjs start",
     "start:raw": "next start",
     "test": "vitest run",
     "test:watch": "vitest",
