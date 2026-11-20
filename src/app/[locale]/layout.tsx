@@ -16,19 +16,48 @@ export const metadata: Metadata = {
   icons: { icon: "/favicon.svg", apple: "/apple-icon" },
   manifest: "/manifest.webmanifest",
 };
-export function generateStaticParams() { return [{ locale: "en" }, { locale: "vi" }]; }
+export function generateStaticParams() {
+  return [{ locale: "en" }, { locale: "vi" }];
+}
 export const dynamicParams = false;
 
-export default async function LocaleLayout({ children, params }: LocaleParams & { children: React.ReactNode }) {
+export default async function LocaleLayout({
+  children,
+  params,
+}: LocaleParams & { children: React.ReactNode }) {
   const locale = requireLocale((await params).locale);
-  const [projects, resumeAvailable] = await Promise.all([getProjects(locale), hasResume()]);
+  const [projects, resumeAvailable] = await Promise.all([
+    getProjects(locale),
+    hasResume(),
+  ]);
   const copy = getSiteContent(locale);
-  return <html lang={locale} className={`${sans.variable} ${editorial.variable}`} suppressHydrationWarning>
-    <head><script dangerouslySetInnerHTML={{ __html: themeBootstrap }} /></head>
-    <body><a className="skip-link" href="#main-content">{copy.skip}</a>
-      <SiteHeader locale={locale} projectSlugs={projects.map((project) => project.slug)} resumeAvailable={resumeAvailable} />
-      <main id="main-content" tabIndex={-1} className="container main-content">{children}</main>
-      <SiteFooter locale={locale} />
-    </body>
-  </html>;
+  return (
+    <html
+      lang={locale}
+      className={`${sans.variable} ${editorial.variable}`}
+      suppressHydrationWarning
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeBootstrap }} />
+      </head>
+      <body>
+        <a className="skip-link" href="#main-content">
+          {copy.skip}
+        </a>
+        <SiteHeader
+          locale={locale}
+          projectSlugs={projects.map((project) => project.slug)}
+          resumeAvailable={resumeAvailable}
+        />
+        <main
+          id="main-content"
+          tabIndex={-1}
+          className="container main-content"
+        >
+          {children}
+        </main>
+        <SiteFooter locale={locale} />
+      </body>
+    </html>
+  );
 }

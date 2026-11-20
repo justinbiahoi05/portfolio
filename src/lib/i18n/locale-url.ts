@@ -5,11 +5,19 @@ export function localizedPath(locale: Locale, path = "") {
 }
 
 // Unknown or retired routes switch to home rather than a broken destination.
-export function switchLocalePath(pathname: string, locale: Locale, projectSlugs: readonly string[]) {
+export function switchLocalePath(
+  pathname: string,
+  locale: Locale,
+  projectSlugs: readonly string[],
+) {
   const rest = pathname.replace(/^\/(en|vi)(?=\/|$)/, "").replace(/\/$/, "");
-  if (["", "/about", "/projects", "/contact", "/resume", "/legal"].includes(rest)) {
+  if (
+    ["", "/about", "/projects", "/contact", "/resume", "/legal"].includes(rest)
+  ) {
     return localizedPath(locale, rest);
   }
   const project = /^\/projects\/([a-z0-9-]+)$/.exec(rest);
-  return project && projectSlugs.includes(project[1]) ? localizedPath(locale, rest) : localizedPath(locale);
+  return project && projectSlugs.includes(project[1])
+    ? localizedPath(locale, rest)
+    : localizedPath(locale);
 }

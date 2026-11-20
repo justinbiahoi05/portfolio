@@ -1,2 +1,4 @@
 import { notFound } from "next/navigation";
-export default function MissingPage() { notFound(); }
+export default function MissingPage() {
+  notFound();
+}

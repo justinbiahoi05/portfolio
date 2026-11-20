@@ -1,17 +1,41 @@
 "use client";
 import { useEffect, useRef } from "react";
 
-export function Reveal({ children, className = "" }: { children: React.ReactNode; className?: string }) {
+export function Reveal({
+  children,
+  className = "",
+}: {
+  children: React.ReactNode;
+  className?: string;
+}) {
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const element = ref.current;
-    if (!element || window.matchMedia("(prefers-reduced-motion: reduce)").matches || !('IntersectionObserver' in window)) return;
+    if (
+      !element ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+      !("IntersectionObserver" in window)
+    )
+      return;
     element.dataset.reveal = "pending";
-    const observer = new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting) { element.dataset.reveal = "visible"; observer.disconnect(); }
-    }, { threshold: 0.06 });
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          element.dataset.reveal = "visible";
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.06 },
+    );
     observer.observe(element);
-    return () => { observer.disconnect(); element.removeAttribute("data-reveal"); };
+    return () => {
+      observer.disconnect();
+      element.removeAttribute("data-reveal");
+    };
   }, []);
-  return <div ref={ref} className={className}>{children}</div>;
+  return (
+    <div ref={ref} className={className}>
+      {children}
+    </div>
+  );
 }

@@ -25,3 +25,18 @@ Production start uses the same host and port and requires a successful build.
 For a raw Next command use `npm.cmd run dev:raw` or `npm.cmd run start:raw`;
 these do not set the fixed host/port. Vercel runs the ordinary Next production
 build and does not need the local launcher.
+
+Run `npm.cmd run typecheck` and `npm.cmd run build` sequentially: both generate
+Next route types. If you have an old `.next/dev/types` tree after changing route
+structure, start the new dev server once to regenerate its own types rather than
+editing generated files or disabling assertions.
+
+For browser checks, keep a server running in one terminal and run
+`npm.cmd run test:e2e` in another. Tests use the installed Microsoft Edge by
+default; set `$env:PLAYWRIGHT_CHANNEL = 'chrome'` for installed Google Chrome.
+For a custom server origin set
+`$env:PLAYWRIGHT_BASE_URL = 'http://127.0.0.1:4322'` in the test terminal.
+
+To refresh the checked-in desktop/mobile/social previews, run
+`node scripts/capture-preview.mjs` against the existing server. Screenshots use
+reduced motion to capture the full content without scroll animation timing.

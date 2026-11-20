@@ -1,200 +1,120 @@
-# Paperframe
+# Dang Hoang Huy — Software Engineering Portfolio
 
-Editorial-style personal site template built with Next.js App Router, Tailwind
-CSS, and local MDX collections.
+An editorial English/Vietnamese portfolio built with Next.js App Router,
+React, TypeScript, Tailwind CSS, and validated local MDX. The site presents
+practical work in networking, mobile, media processing, AI integration, and IoT.
 
-![Paperframe preview](docs/assets/template-preview.svg)
+![Portfolio preview](docs/previews/home-en-desktop.png)
 
-Live demo: [paperframe-chi.vercel.app](https://paperframe-chi.vercel.app)
+## Run locally on Windows
 
-Paperframe is designed for people who want a public site that feels more like a
-small publication than a generic startup landing page.
+Node.js 20.19+ and npm are required. Node 24 was used for local validation.
 
-## Who this is for
-
-- people building a calm, content-first personal site
-- writers, designers, and builders who want a public shell before real content migration
-- anyone who wants to keep content in local files instead of starting with a CMS
-
-Paperframe is a template repository, not a finished personal brand site. The
-point is to give you a stable publication shell first, then let the real voice,
-portfolio, and public proof replace the seeded content.
-
-## 3-minute start
-
-Use the GitHub template directly:
-
-```bash
-gh repo create your-site --public --template Afeng01/paperframe --clone
-cd your-site
-npm install
-npm run dev
+```powershell
+cd D:\portfolio
+npm.cmd ci
+npm.cmd run dev
 ```
 
-Default dev URL:
+Open <http://127.0.0.1:4321>. `/` redirects to `/en` regardless of browser
+language. No Bash or WSL is required. The launcher keeps webpack for the MDX
+pipeline and does not terminate unrelated processes. Ctrl+C stops your server.
 
-```text
-http://127.0.0.1:4321
+```powershell
+npm.cmd run lint
+npm.cmd run typecheck
+npm.cmd test
+npm.cmd run build
+npm.cmd run start
 ```
 
-`npm run dev` and `npm run start` intentionally keep the repo on a single fixed
-host and port, and shut down leftover Paperframe `next` processes from the same
-repo before starting a fresh instance.
+Run type generation and production builds sequentially because they share
+generated Next.js types. For browser tests, keep `npm.cmd run start` running in
+one terminal, then run `npm.cmd run test:e2e` in another. Playwright defaults
+to the installed Microsoft Edge; set `$env:PLAYWRIGHT_CHANNEL = 'chrome'` to
+use installed Google Chrome. No browser is downloaded by these commands.
 
-If you prefer the GitHub UI, click `Use this template`, create a new repository,
-then clone that new repository locally.
+For another port, set `$env:PORT = '4322'` before starting. For E2E, also set
+`$env:PLAYWRIGHT_BASE_URL = 'http://127.0.0.1:4322'` in the test terminal.
+Full instructions: [local development](docs/local-development.md).
 
-## Live demo on Vercel
+## Pages and content
 
-The template repo itself should also have a public demo deployment.
+Both `/en` and `/vi` provide home, `/about`, `/projects`, `/contact`, `/resume`,
+and `/legal`. Each of the seven projects has a stable
+`/{locale}/projects/{slug}` route:
 
-Why:
+- `vnc-viewer`
+- `3hrecorder`
+- `file-storage`
+- `smart-trash`
+- `smart-farm`
+- `news-aggregator`
+- `safebite`
 
-- GitHub shows the source
-- Vercel shows the actual reading experience
+There are no public article or service routes. Retired URLs return a 404.
+Chinese is not a supported locale. Theme preferences are system (default),
+light, and dark, with a local override and initialization before paint.
 
-Recommended setup for `Afeng01/paperframe`:
+## Maintain the portfolio
 
-1. Import the GitHub repository into Vercel.
-2. Keep `main` as the production branch.
-3. Add `NEXT_PUBLIC_SITE_URL` for the production environment.
-4. Set that variable to the production demo domain, for example `https://paperframe.vercel.app` or your connected custom domain.
-5. After the first production deploy, paste the demo URL into the GitHub repository Homepage field and add a `Live demo` link near the top of this README.
+- `src/content/site.ts`: all EN/VI interface copy and personal profile text.
+- `src/content/projects/*.en.mdx` and `*.vi.mdx`: bilingual case studies.
+- `src/lib/content/`: Zod validation, filesystem loading, identity and slug
+  checks, per-instance caching, and ordering.
+- `src/app/[locale]/`: localized pages, metadata and shared document layout.
+- `src/components/`: layout, controls, editorial modules and original visuals.
+- `src/app/globals.css`: design tokens, light/dark palettes, responsive layouts
+  and reduced-motion rules.
+- `src/lib/site-config.ts`: exact contact identity and site-origin resolution.
+- `public/resume.pdf`: the original CV, preserved byte-for-byte.
+- `public/fonts/`: self-hosted fonts and their OFL license texts.
+- `e2e/`: browser checks, separate from Vitest tests in `src/`.
 
-If `NEXT_PUBLIC_SITE_URL` is not set, the template falls back to Vercel system
-environment variables so canonical URLs, `sitemap.xml`, `robots.txt`, and share
-images still point at the active deployment instead of `example.com`.
+Keep translation filenames and project slugs stable across EN/VI. Never insert
+unverified individual contributions or fabricated dates/benchmarks. Project
+details and current limitations are recorded in
+[project evidence](docs/project-evidence.md).
 
-## Included surfaces
+If the CV needs replacing, put the real PDF at `public/resume.pdf`. Download
+controls are gated by the presence of valid PDF bytes; missing files link to the
+localized resume explanation. Rebuild after changing/removing the PDF because
+pages are statically generated.
 
-- `/`
-- `/about`
-- `/articles`
-- `/articles/[slug]`
-- `/projects`
-- `/projects/[slug]`
-- `/services`
-- `/services/[slug]`
-- generated `sitemap.xml`
-- generated `robots.txt`
-- generated app icon, Apple icon, Open Graph image, Twitter image, and web manifest
+## Vercel deployment, when approved
 
-## Deliberately not included
+No deployment or push is performed by local development commands.
 
-- auth
-- CMS
-- database-backed stats
-- tool pages
-- newsletter flows
-- comments
-- real content migration
+1. Review local commits, then push to the intended GitHub repository when
+   authorized: `https://github.com/justinbiahoi05/portfolio`.
+2. Import that repository into Vercel with the **Next.js** framework preset and
+   repository root as the root directory.
+3. Use `npm ci` for installation and `npm run build` for the build. Keep the
+   framework's default output handling; do not configure a static export.
+4. Set `NEXT_PUBLIC_SITE_URL` to the real public HTTPS origin before building.
+   Use the canonical production domain for production. For previews, either use
+   an appropriate preview origin or let Vercel's system URL fallback apply.
+5. Deploy only after review. Verify `/en`, `/vi`, project detail routes,
+   `/resume.pdf`, `/sitemap.xml`, `/robots.txt`, and social previews on the real
+   deployment origin.
 
-Those belong in the next product phase, not in the base template.
+Environment changes require a new build/deployment to update statically
+generated canonical URLs. `.env.example` is a local example; do not publish
+`localhost` as the production origin. No database, CMS, external API key,
+analytics, or authentication is required.
 
-## Template vs. real site
+Official references: [Next.js on Vercel](https://vercel.com/docs/frameworks/full-stack/nextjs)
+and [environment variables](https://vercel.com/docs/environment-variables).
 
-Keep them as two separate repositories.
+## Validation and credits
 
-- `paperframe`: the reusable upstream template
-- `paperframe-demo`: the Vercel deployment of the template repo with seeded content
-- `your-site`: your actual public website with real copy, assets, and domain settings
+Read [the implementation handoff](docs/portfolio-handoff.md) for actual check
+results, screenshots, source limitations, and the file-change inventory.
+Historical design documents under `docs/superpowers/` describe the upstream
+template and are not the current portfolio specification.
 
-That split matters because template work and personal-site work move at
-different speeds. The template should stay generic, documented, easy to fork,
-and easy to preview. Your real site should be free to become specific, messy,
-and personal.
-
-If you want a concrete migration sequence, read
-[docs/template-playbook.md](docs/template-playbook.md).
-
-## Stack
-
-- Next.js App Router
-- React 19
-- TypeScript
-- Tailwind CSS 4
-- local MDX content
-- `gray-matter` + Zod content validation
-- `next-mdx-remote/rsc` for server-rendered MDX
-
-## Local commands
-
-```bash
-npm run dev
-npm run dev:raw
-npm run lint
-npm run typecheck
-npm run build
-npm run start
-npm run start:raw
-```
-
-`npm run dev` intentionally uses the webpack dev server instead of the default
-Turbopack path because this project renders local MDX through
-`next-mdx-remote/rsc`, and that combination is more stable in webpack for this
-template. `npm run dev:raw` and `npm run start:raw` are available only when you
-explicitly want the unwrapped Next.js commands.
-
-## What to customize first
-
-1. `src/lib/site-config.ts`
-2. `src/content/site.ts`
-3. `src/content/about.mdx`
-4. `src/content/articles/*.mdx`
-5. `src/content/projects/*.mdx`
-6. `src/content/services/*.mdx`
-
-If you only change those files, the rest of the UI should remain stable.
-
-## Repository presentation checklist
-
-Before publishing your fork or your derived real site, replace:
-
-- the repo description and topics on GitHub
-- `docs/assets/template-preview.svg` if the README hero should reflect your brand
-- `docs/assets/github-social-preview.png` in GitHub `Settings -> Social preview`
-- placeholder MDX entries under `src/content/**`
-
-## Structure
-
-```text
-src/app/                  Routes, metadata files, generated web assets
-src/components/           Presentational UI
-src/content/              Local source content
-src/lib/content/          MDX loading, validation, and selectors
-src/lib/site-config.ts    Template-level metadata and public defaults
-public/images/            Local seed imagery
-docs/assets/              Repo preview assets
-```
-
-Responsibility split:
-
-- `src/app/**`: routes, metadata, special files, and page composition
-- `src/components/**`: reusable UI sections and detail/list templates
-- `src/content/**`: editable public content
-- `src/lib/content/**`: parsing, validation, sorting, and selectors
-- `src/lib/site-config.ts`: site URL, brand name, SEO defaults, and social metadata
-
-## Publishing checklist
-
-Before making the repo public, replace the default template values in
-`src/lib/site-config.ts`, swap the sample MDX content, and update the preview
-image in `docs/assets/template-preview.svg`.
-
-Recommended next steps:
-
-- deploy the template repo to Vercel and expose a stable demo URL
-- add a real domain
-- update the generated share image styling if your brand is very different
-- replace the seed SVGs in `public/images/`
-- add LICENSE metadata on GitHub and enable Template Repository
-
-## Notes
-
-- Seed content is intentional. It proves the data contract without forcing you
-  to rewrite components later.
-- The current route set is intentionally content-first. Tooling pages and live
-  product surfaces should be added as a separate phase.
-- The original design direction was informed by the public structure and rhythm
-  of [erlich.fun](https://erlich.fun/), but this repo is now packaged as a
-  reusable standalone template rather than a one-off replica shell.
+The codebase originated from [Paperframe](https://github.com/Afeng01/paperframe).
+The original [MIT license](LICENSE) is preserved. Manrope and Newsreader use
+SIL Open Font License 1.1; those notices are included in `public/fonts/`.
+Project artwork is original conceptual SVG/CSS work, not application
+screenshots or claims of measured architecture.

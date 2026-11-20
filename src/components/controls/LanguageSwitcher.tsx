@@ -6,13 +6,31 @@ import { getSiteContent } from "@/content/site";
 import { switchLocalePath } from "@/lib/i18n/locale-url";
 import type { Locale } from "@/lib/i18n/locales";
 
-export function LanguageSwitcher({ locale, projectSlugs }: { locale: Locale; projectSlugs: string[] }) {
+export function LanguageSwitcher({
+  locale,
+  projectSlugs,
+}: {
+  locale: Locale;
+  projectSlugs: string[];
+}) {
   const pathname = usePathname();
-  return <nav className="language-switch" aria-label={getSiteContent(locale).language}>
-    {(["en", "vi"] as const).map((language) => <Link
-      key={language} href={switchLocalePath(pathname, language, projectSlugs)}
-      lang={language} hrefLang={language} aria-current={locale === language ? "page" : undefined}
-      aria-label={language === "en" ? "English" : "Tiếng Việt"}
-    >{language.toUpperCase()}</Link>)}
-  </nav>;
+  return (
+    <nav
+      className="language-switch"
+      aria-label={getSiteContent(locale).language}
+    >
+      {(["en", "vi"] as const).map((language) => (
+        <Link
+          key={language}
+          href={switchLocalePath(pathname, language, projectSlugs)}
+          lang={language}
+          hrefLang={language}
+          aria-current={locale === language ? "page" : undefined}
+          aria-label={language === "en" ? "English" : "Tiếng Việt"}
+        >
+          {language.toUpperCase()}
+        </Link>
+      ))}
+    </nav>
+  );
 }

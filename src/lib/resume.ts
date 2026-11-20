@@ -7,5 +7,7 @@ export async function hasResume() {
     await access(file);
     const data = await readFile(file);
     return data.subarray(0, 5).toString() === "%PDF-";
-  } catch { return false; }
+  } catch {
+    return false;
+  }
 }

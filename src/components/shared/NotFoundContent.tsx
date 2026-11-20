@@ -6,5 +6,14 @@ import { getSiteContent } from "@/content/site";
 export function NotFoundContent() {
   const locale = usePathname().split("/")[1] === "vi" ? "vi" : "en";
   const copy = getSiteContent(locale);
-  return <section className="not-found"><span className="not-found-code">404</span><h1>{copy.notFoundTitle}</h1><p>{copy.notFoundText}</p><Link className="button button-primary" href={`/${locale}`}>{copy.backHome}</Link></section>;
+  return (
+    <section className="not-found">
+      <span className="not-found-code">404</span>
+      <h1>{copy.notFoundTitle}</h1>
+      <p>{copy.notFoundText}</p>
+      <Link className="button button-primary" href={`/${locale}`}>
+        {copy.backHome}
+      </Link>
+    </section>
+  );
 }

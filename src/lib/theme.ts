@@ -1,10 +1,19 @@
 export const THEME_STORAGE_KEY = "dhh-theme";
 export type ThemePreference = "system" | "light" | "dark";
-export function isThemePreference(value: string | null): value is ThemePreference {
+export function isThemePreference(
+  value: string | null,
+): value is ThemePreference {
   return value === "system" || value === "light" || value === "dark";
 }
-export function resolveTheme(preference: ThemePreference, prefersDark: boolean) {
-  return preference === "system" ? (prefersDark ? "dark" : "light") : preference;
+export function resolveTheme(
+  preference: ThemePreference,
+  prefersDark: boolean,
+) {
+  return preference === "system"
+    ? prefersDark
+      ? "dark"
+      : "light"
+    : preference;
 }
 
 // Runs in <head> before paint. Also handles storage-denied browsers.

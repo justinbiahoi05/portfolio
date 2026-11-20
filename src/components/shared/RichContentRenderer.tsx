@@ -6,7 +6,9 @@ type RichContentRendererProps = {
   source: string;
 };
 
-export async function RichContentRenderer({ source }: RichContentRendererProps) {
+export async function RichContentRenderer({
+  source,
+}: RichContentRendererProps) {
   return (
     <div className="rich-copy">
       <MDXRemote source={source} components={mdxComponents} />

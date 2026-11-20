@@ -10,5 +10,7 @@ export function requireLocale(value: string): Locale {
   return value;
 }
 export const getProjects = cache(async (locale: Locale) =>
-  selectOrderedProjects(await createLocalizedContentLoaders().getAllProjects(locale)),
+  selectOrderedProjects(
+    await createLocalizedContentLoaders().getAllProjects(locale),
+  ),
 );

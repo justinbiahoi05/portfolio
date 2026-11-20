@@ -4,9 +4,7 @@ import path from "node:path";
 
 import { afterEach, describe, expect, it, vi } from "vitest";
 
-import {
-  createLocalizedContentLoaders,
-} from "@/lib/content/loaders";
+import { createLocalizedContentLoaders } from "@/lib/content/loaders";
 import { getAllProjects as getDefaultLocaleProjects } from "@/lib/content/default-locale-loaders";
 
 const projectFrontmatter = {
@@ -18,7 +16,9 @@ const projectFrontmatter = {
 const temporaryDirectories: string[] = [];
 
 async function createContentRoot(): Promise<string> {
-  const directory = await fs.mkdtemp(path.join(os.tmpdir(), "xiao12-top-content-"));
+  const directory = await fs.mkdtemp(
+    path.join(os.tmpdir(), "xiao12-top-content-"),
+  );
 
   temporaryDirectories.push(directory);
   await fs.mkdir(path.join(directory, "projects"), { recursive: true });
@@ -49,7 +49,11 @@ category: ${frontmatter.category}
 Fixture body for ${fileName}
 `;
 
-  await fs.writeFile(path.join(contentRoot, "projects", fileName), source, "utf8");
+  await fs.writeFile(
+    path.join(contentRoot, "projects", fileName),
+    source,
+    "utf8",
+  );
 }
 
 async function writeAboutFixture(
@@ -76,9 +80,9 @@ About body for ${fileName}
 
 afterEach(async () => {
   await Promise.all(
-    temporaryDirectories.splice(0).map((directory) =>
-      fs.rm(directory, { recursive: true, force: true }),
-    ),
+    temporaryDirectories
+      .splice(0)
+      .map((directory) => fs.rm(directory, { recursive: true, force: true })),
   );
 });
 
@@ -92,7 +96,9 @@ describe("content loaders", () => {
 
     await expect(
       (loaders.getAllProjects as unknown as () => Promise<unknown>)(),
-    ).rejects.toThrow('Locale is required for localized content loader "getAllProjects"');
+    ).rejects.toThrow(
+      'Locale is required for localized content loader "getAllProjects"',
+    );
   });
 
   it("rejects unsupported locale values at the core API boundary", async () => {
@@ -103,8 +109,14 @@ describe("content loaders", () => {
     const loaders = createLocalizedContentLoaders(contentRoot);
 
     await expect(
-      (loaders.getAllProjects as unknown as (locale: string) => Promise<unknown>)("fr"),
-    ).rejects.toThrow('Unsupported locale "fr" for localized content loader "getAllProjects"');
+      (
+        loaders.getAllProjects as unknown as (
+          locale: string,
+        ) => Promise<unknown>
+      )("fr"),
+    ).rejects.toThrow(
+      'Unsupported locale "fr" for localized content loader "getAllProjects"',
+    );
   });
 
   it("selects project-01.en.mdx for locale en", async () => {
@@ -213,7 +225,10 @@ describe("content loaders", () => {
 
     const loaders = createLocalizedContentLoaders(contentRoot);
     const englishEntry = await loaders.getProjectBySlug("shared-project", "en");
-    const vietnameseEntry = await loaders.getProjectBySlug("shared-project", "vi");
+    const vietnameseEntry = await loaders.getProjectBySlug(
+      "shared-project",
+      "vi",
+    );
 
     expect(englishEntry).toMatchObject({
       slug: "shared-project",
@@ -236,9 +251,9 @@ describe("content loaders", () => {
 
     const loaders = createLocalizedContentLoaders(contentRoot);
 
-    await expect(loaders.getProjectBySlug("shared-project", "vi")).rejects.toThrow(
-      'Missing locale "vi" for projects slug "shared-project"',
-    );
+    await expect(
+      loaders.getProjectBySlug("shared-project", "vi"),
+    ).rejects.toThrow('Missing locale "vi" for projects slug "shared-project"');
   });
 
   it("throws a clear error when locale siblings drift on slug", async () => {
@@ -305,11 +320,14 @@ describe("content loaders", () => {
     try {
       const baselineReadCount = readFileSpy.mock.calls.length;
       await getDefaultLocaleProjects();
-      const firstCallReadCount = readFileSpy.mock.calls.length - baselineReadCount;
+      const firstCallReadCount =
+        readFileSpy.mock.calls.length - baselineReadCount;
       await getDefaultLocaleProjects();
 
       expect(firstCallReadCount).toBeGreaterThan(0);
-      expect(readFileSpy.mock.calls.length - baselineReadCount).toBe(firstCallReadCount * 2);
+      expect(readFileSpy.mock.calls.length - baselineReadCount).toBe(
+        firstCallReadCount * 2,
+      );
     } finally {
       readFileSpy.mockRestore();
     }

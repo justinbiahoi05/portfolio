@@ -12,12 +12,25 @@ export const projectFrontmatterSchema = z.object({
   role: z.string().optional(),
   status: z.string().optional(),
   stack: z.array(z.string()).default([]),
-  externalUrl: z.url().refine((value) => value.startsWith("https://")).optional(),
+  externalUrl: z
+    .url()
+    .refine((value) => value.startsWith("https://"))
+    .optional(),
   externalLabel: z.string().optional(),
-  visual: z.enum(["remote", "media", "storage", "vision", "farm", "news", "scan"]).default("storage"),
+  visual: z
+    .enum(["remote", "media", "storage", "vision", "farm", "news", "scan"])
+    .default("storage"),
 });
 
-export const aboutFrontmatterSchema = z.object({ title: z.string().min(1), summary: z.string().min(1) });
-export interface LocalizedContentFields { locale: Locale; translationKey: string }
-export type ProjectEntry = z.infer<typeof projectFrontmatterSchema> & LocalizedContentFields & { body: string };
-export type AboutEntry = z.infer<typeof aboutFrontmatterSchema> & LocalizedContentFields & { body: string };
+export const aboutFrontmatterSchema = z.object({
+  title: z.string().min(1),
+  summary: z.string().min(1),
+});
+export interface LocalizedContentFields {
+  locale: Locale;
+  translationKey: string;
+}
+export type ProjectEntry = z.infer<typeof projectFrontmatterSchema> &
+  LocalizedContentFields & { body: string };
+export type AboutEntry = z.infer<typeof aboutFrontmatterSchema> &
+  LocalizedContentFields & { body: string };

@@ -10,7 +10,11 @@ import {
   type LocalizedContentFields,
   type ProjectEntry,
 } from "@/lib/content/schemas";
-import { DEFAULT_LOCALE, isSupportedLocale, type Locale } from "@/lib/i18n/locales";
+import {
+  DEFAULT_LOCALE,
+  isSupportedLocale,
+  type Locale,
+} from "@/lib/i18n/locales";
 
 const DEFAULT_CONTENT_ROOT = path.join(process.cwd(), "src", "content");
 const MDX_EXTENSION = ".mdx";
@@ -27,7 +31,10 @@ interface ParsedFileName {
 export interface ContentLoaders {
   getAboutEntry(locale: Locale): Promise<AboutEntry>;
   getAllProjects(locale: Locale): Promise<ProjectEntry[]>;
-  getProjectBySlug(slug: string, locale: Locale): Promise<ProjectEntry | undefined>;
+  getProjectBySlug(
+    slug: string,
+    locale: Locale,
+  ): Promise<ProjectEntry | undefined>;
 }
 
 function parseContentFileName(fileName: string): ParsedFileName {
@@ -55,7 +62,9 @@ function parseContentFileName(fileName: string): ParsedFileName {
     };
   }
 
-  throw new Error(`Unsupported locale suffix "${localeSuffix}" in content file "${fileName}"`);
+  throw new Error(
+    `Unsupported locale suffix "${localeSuffix}" in content file "${fileName}"`,
+  );
 }
 
 async function readEntryFile<T>(
@@ -88,7 +97,9 @@ async function readCollectionEntries<T>(
   );
 
   return Promise.all(
-    fileNames.map((fileName) => readEntryFile(collectionDirectory, fileName, parseFrontmatter)),
+    fileNames.map((fileName) =>
+      readEntryFile(collectionDirectory, fileName, parseFrontmatter),
+    ),
   );
 }
 
@@ -97,10 +108,16 @@ function isNamedEntryFile(fileName: string, entryName: string): boolean {
     return false;
   }
 
-  return fileName === `${entryName}${MDX_EXTENSION}` || fileName.startsWith(`${entryName}.`);
+  return (
+    fileName === `${entryName}${MDX_EXTENSION}` ||
+    fileName.startsWith(`${entryName}.`)
+  );
 }
 
-function assertValidNamedEntryFileName(fileName: string, entryName: string): void {
+function assertValidNamedEntryFileName(
+  fileName: string,
+  entryName: string,
+): void {
   if (fileName === `${entryName}${MDX_EXTENSION}`) {
     return;
   }
@@ -108,13 +125,17 @@ function assertValidNamedEntryFileName(fileName: string, entryName: string): voi
   const baseName = fileName.slice(0, -MDX_EXTENSION.length);
 
   if (!baseName.startsWith(`${entryName}.`)) {
-    throw new Error(`Unsupported singleton content file "${fileName}" for entry "${entryName}"`);
+    throw new Error(
+      `Unsupported singleton content file "${fileName}" for entry "${entryName}"`,
+    );
   }
 
   const suffix = baseName.slice(entryName.length + 1);
 
   if (!isSupportedLocale(suffix)) {
-    throw new Error(`Unsupported singleton content file "${fileName}" for entry "${entryName}"`);
+    throw new Error(
+      `Unsupported singleton content file "${fileName}" for entry "${entryName}"`,
+    );
   }
 }
 
@@ -131,7 +152,11 @@ async function readNamedEntries<T>(
     assertValidNamedEntryFileName(fileName, entryName);
   }
 
-  return Promise.all(fileNames.map((fileName) => readEntryFile(contentRoot, fileName, parseFrontmatter)));
+  return Promise.all(
+    fileNames.map((fileName) =>
+      readEntryFile(contentRoot, fileName, parseFrontmatter),
+    ),
+  );
 }
 
 function filterEntriesByLocale<T extends LocalizedContentFields>(
@@ -143,11 +168,15 @@ function filterEntriesByLocale<T extends LocalizedContentFields>(
 
 function requireLocale(locale: string | undefined, loaderName: string): Locale {
   if (locale == null) {
-    throw new Error(`Locale is required for localized content loader "${loaderName}"`);
+    throw new Error(
+      `Locale is required for localized content loader "${loaderName}"`,
+    );
   }
 
   if (!isSupportedLocale(locale)) {
-    throw new Error(`Unsupported locale "${locale}" for localized content loader "${loaderName}"`);
+    throw new Error(
+      `Unsupported locale "${locale}" for localized content loader "${loaderName}"`,
+    );
   }
 
   return locale;
@@ -190,10 +219,9 @@ function createDuplicateLocalizedEntryError(
   );
 }
 
-function assertUniqueLocalizedEntries<T extends LocalizedContentFields & { sourceFileName: string }>(
-  entries: T[],
-  collection: string,
-): void {
+function assertUniqueLocalizedEntries<
+  T extends LocalizedContentFields & { sourceFileName: string },
+>(entries: T[], collection: string): void {
   const seenEntries = new Map<string, string>();
 
   for (const entry of entries) {
@@ -214,11 +242,13 @@ function assertUniqueLocalizedEntries<T extends LocalizedContentFields & { sourc
   }
 }
 
-function assertStableLocalizedSlugs<T extends LocalizedContentFields & { slug: string }>(
-  entries: T[],
-  collection: string,
-): void {
-  const slugByTranslationKey = new Map<string, { locale: Locale; slug: string }>();
+function assertStableLocalizedSlugs<
+  T extends LocalizedContentFields & { slug: string },
+>(entries: T[], collection: string): void {
+  const slugByTranslationKey = new Map<
+    string,
+    { locale: Locale; slug: string }
+  >();
 
   for (const entry of entries) {
     const existing = slugByTranslationKey.get(entry.translationKey);
@@ -264,7 +294,10 @@ function assertUniqueSlugsPerLocale<
     const key = `${entry.locale}::${entry.slug}`;
     const existingTranslationKey = slugByLocale.get(key);
 
-    if (existingTranslationKey && existingTranslationKey !== entry.translationKey) {
+    if (
+      existingTranslationKey &&
+      existingTranslationKey !== entry.translationKey
+    ) {
       throw createDuplicateSlugError(
         collection,
         entry.slug,
@@ -284,7 +317,9 @@ function findEntryBySlug<T extends LocalizedContentFields & { slug: string }>(
   slug: string,
   locale: Locale,
 ): T | undefined {
-  const localizedEntry = entries.find((entry) => entry.slug === slug && entry.locale === locale);
+  const localizedEntry = entries.find(
+    (entry) => entry.slug === slug && entry.locale === locale,
+  );
 
   if (localizedEntry) {
     return localizedEntry;
@@ -313,14 +348,17 @@ export function createLocalizedContentLoaders(
   ): Promise<Array<InternalContentEntry<T>>> {
     const cacheKey = `collection:${directory}`;
     const cachedEntries = collectionCache.get(cacheKey) as
-      | Promise<Array<InternalContentEntry<T>>>
-      | undefined;
+      Promise<Array<InternalContentEntry<T>>> | undefined;
 
     if (cachedEntries) {
       return cachedEntries;
     }
 
-    const entriesPromise = readCollectionEntries(contentRoot, directory, parseFrontmatter);
+    const entriesPromise = readCollectionEntries(
+      contentRoot,
+      directory,
+      parseFrontmatter,
+    );
     collectionCache.set(cacheKey, entriesPromise);
 
     return entriesPromise;
@@ -332,14 +370,17 @@ export function createLocalizedContentLoaders(
   ): Promise<Array<InternalContentEntry<T>>> {
     const cacheKey = `named:${entryName}`;
     const cachedEntries = namedEntryCache.get(cacheKey) as
-      | Promise<Array<InternalContentEntry<T>>>
-      | undefined;
+      Promise<Array<InternalContentEntry<T>>> | undefined;
 
     if (cachedEntries) {
       return cachedEntries;
     }
 
-    const entriesPromise = readNamedEntries(contentRoot, entryName, parseFrontmatter);
+    const entriesPromise = readNamedEntries(
+      contentRoot,
+      entryName,
+      parseFrontmatter,
+    );
     namedEntryCache.set(cacheKey, entriesPromise);
 
     return entriesPromise;
@@ -352,7 +393,9 @@ export function createLocalizedContentLoaders(
         aboutFrontmatterSchema.parse(value),
       );
       assertUniqueLocalizedEntries(entries, "about");
-      const localizedEntry = entries.find((entry) => entry.locale === requestedLocale);
+      const localizedEntry = entries.find(
+        (entry) => entry.locale === requestedLocale,
+      );
 
       if (localizedEntry) {
         return localizedEntry;
@@ -361,12 +404,16 @@ export function createLocalizedContentLoaders(
       const availableLocales = entries.map((entry) => entry.locale);
 
       if (availableLocales.length > 0) {
-        throw createMissingLocaleError("about", "about", requestedLocale, availableLocales);
+        throw createMissingLocaleError(
+          "about",
+          "about",
+          requestedLocale,
+          availableLocales,
+        );
       }
 
       throw new Error('Missing content entry "about"');
     },
-
 
     async getAllProjects(locale) {
       const requestedLocale = requireLocale(locale, "getAllProjects");
@@ -380,8 +427,6 @@ export function createLocalizedContentLoaders(
       return filterEntriesByLocale(entries, requestedLocale);
     },
 
-
-
     async getProjectBySlug(slug, locale) {
       const requestedLocale = requireLocale(locale, "getProjectBySlug");
       const entries = await loadCollection("projects", (value) =>
@@ -393,6 +438,5 @@ export function createLocalizedContentLoaders(
 
       return findEntryBySlug(entries, "projects", slug, requestedLocale);
     },
-
   };
 }
