@@ -7,9 +7,9 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import {
   createLocalizedContentLoaders,
 } from "@/lib/content/loaders";
-import { getAllArticles as getDefaultLocaleArticles } from "@/lib/content/default-locale-loaders";
+import { getAllProjects as getDefaultLocaleProjects } from "@/lib/content/default-locale-loaders";
 
-const articleFrontmatter = {
+const projectFrontmatter = {
   summary: "Fixture summary",
   date: "2026-06-20",
   category: "Notes",
@@ -21,20 +21,20 @@ async function createContentRoot(): Promise<string> {
   const directory = await fs.mkdtemp(path.join(os.tmpdir(), "xiao12-top-content-"));
 
   temporaryDirectories.push(directory);
-  await fs.mkdir(path.join(directory, "articles"), { recursive: true });
+  await fs.mkdir(path.join(directory, "projects"), { recursive: true });
 
   return directory;
 }
 
-async function writeArticleFixture(
+async function writeProjectFixture(
   contentRoot: string,
   fileName: string,
   overrides: Record<string, unknown> = {},
 ): Promise<void> {
   const frontmatter = {
-    title: "Fixture article",
-    slug: "shared-article",
-    ...articleFrontmatter,
+    title: "Fixture project",
+    slug: "shared-project",
+    ...projectFrontmatter,
     ...overrides,
   };
 
@@ -49,7 +49,7 @@ category: ${frontmatter.category}
 Fixture body for ${fileName}
 `;
 
-  await fs.writeFile(path.join(contentRoot, "articles", fileName), source, "utf8");
+  await fs.writeFile(path.join(contentRoot, "projects", fileName), source, "utf8");
 }
 
 async function writeAboutFixture(
@@ -86,98 +86,98 @@ describe("content loaders", () => {
   it("requires an explicit locale in the core loader API", async () => {
     const contentRoot = await createContentRoot();
 
-    await writeArticleFixture(contentRoot, "article-01.en.mdx");
+    await writeProjectFixture(contentRoot, "project-01.en.mdx");
 
     const loaders = createLocalizedContentLoaders(contentRoot);
 
     await expect(
-      (loaders.getAllArticles as unknown as () => Promise<unknown>)(),
-    ).rejects.toThrow('Locale is required for localized content loader "getAllArticles"');
+      (loaders.getAllProjects as unknown as () => Promise<unknown>)(),
+    ).rejects.toThrow('Locale is required for localized content loader "getAllProjects"');
   });
 
   it("rejects unsupported locale values at the core API boundary", async () => {
     const contentRoot = await createContentRoot();
 
-    await writeArticleFixture(contentRoot, "article-01.en.mdx");
+    await writeProjectFixture(contentRoot, "project-01.en.mdx");
 
     const loaders = createLocalizedContentLoaders(contentRoot);
 
     await expect(
-      (loaders.getAllArticles as unknown as (locale: string) => Promise<unknown>)("fr"),
-    ).rejects.toThrow('Unsupported locale "fr" for localized content loader "getAllArticles"');
+      (loaders.getAllProjects as unknown as (locale: string) => Promise<unknown>)("fr"),
+    ).rejects.toThrow('Unsupported locale "fr" for localized content loader "getAllProjects"');
   });
 
-  it("selects article-01.en.mdx for locale en", async () => {
+  it("selects project-01.en.mdx for locale en", async () => {
     const contentRoot = await createContentRoot();
 
-    await writeArticleFixture(contentRoot, "article-01.en.mdx", {
-      title: "English article",
+    await writeProjectFixture(contentRoot, "project-01.en.mdx", {
+      title: "English project",
     });
-    await writeArticleFixture(contentRoot, "article-01.zh.mdx", {
-      title: "Chinese article",
+    await writeProjectFixture(contentRoot, "project-01.vi.mdx", {
+      title: "Vietnamese project",
     });
 
     const loaders = createLocalizedContentLoaders(contentRoot);
-    const articles = await loaders.getAllArticles("en");
+    const projects = await loaders.getAllProjects("en");
 
-    expect(articles).toHaveLength(1);
-    expect(articles[0]).toMatchObject({
-      title: "English article",
-      slug: "shared-article",
+    expect(projects).toHaveLength(1);
+    expect(projects[0]).toMatchObject({
+      title: "English project",
+      slug: "shared-project",
       locale: "en",
-      translationKey: "article-01",
+      translationKey: "project-01",
     });
   });
 
-  it("selects article-01.zh.mdx for locale zh", async () => {
+  it("selects project-01.vi.mdx for locale zh", async () => {
     const contentRoot = await createContentRoot();
 
-    await writeArticleFixture(contentRoot, "article-01.en.mdx", {
-      title: "English article",
+    await writeProjectFixture(contentRoot, "project-01.en.mdx", {
+      title: "English project",
     });
-    await writeArticleFixture(contentRoot, "article-01.zh.mdx", {
-      title: "Chinese article",
+    await writeProjectFixture(contentRoot, "project-01.vi.mdx", {
+      title: "Vietnamese project",
     });
 
     const loaders = createLocalizedContentLoaders(contentRoot);
-    const articles = await loaders.getAllArticles("zh");
+    const projects = await loaders.getAllProjects("vi");
 
-    expect(articles).toHaveLength(1);
-    expect(articles[0]).toMatchObject({
-      title: "Chinese article",
-      slug: "shared-article",
-      locale: "zh",
-      translationKey: "article-01",
+    expect(projects).toHaveLength(1);
+    expect(projects[0]).toMatchObject({
+      title: "Vietnamese project",
+      slug: "shared-project",
+      locale: "vi",
+      translationKey: "project-01",
     });
   });
 
   it("rejects duplicate default-locale siblings for the same translation key", async () => {
     const contentRoot = await createContentRoot();
 
-    await writeArticleFixture(contentRoot, "article-01.mdx", {
-      title: "Default locale article",
+    await writeProjectFixture(contentRoot, "project-01.mdx", {
+      title: "Default locale project",
     });
-    await writeArticleFixture(contentRoot, "article-01.en.mdx", {
-      title: "Explicit English article",
+    await writeProjectFixture(contentRoot, "project-01.en.mdx", {
+      title: "Explicit English project",
     });
 
     const loaders = createLocalizedContentLoaders(contentRoot);
 
-    await expect(loaders.getAllArticles("en")).rejects.toThrow(
-      'Duplicate localized entry for articles translationKey "article-01" and locale "en"',
+    await expect(loaders.getAllProjects("en")).rejects.toThrow(
+      'Duplicate localized entry for projects translationKey "project-01" and locale "en"',
     );
   });
 
   it("rejects malformed collection locale suffixes instead of treating them as default locale", async () => {
-    for (const suffix of ["zh_CN", "zhHans"]) {
+    for (const suffix of ["zh_CN", "zhHans", "zh"]) {
       const contentRoot = await createContentRoot();
 
-      await writeArticleFixture(contentRoot, `article-01.${suffix}.mdx`);
+      await writeProjectFixture(contentRoot, `project-01.${suffix}.mdx`);
 
       const loaders = createLocalizedContentLoaders(contentRoot);
 
-      await expect(loaders.getAllArticles("en")).rejects.toThrow(
-        `Unsupported locale suffix "${suffix}" in content file "article-01.${suffix}.mdx"`,
+      await expect(loaders.getAllProjects("en")).rejects.toThrow(
+        `Unsupported locale suffix "${suffix}" in content file "project-01.${suffix}.mdx"`,
       );
     }
   });
@@ -185,15 +185,15 @@ describe("content loaders", () => {
   it("memoizes parsed collection entries per loader instance", async () => {
     const contentRoot = await createContentRoot();
 
-    await writeArticleFixture(contentRoot, "article-01.en.mdx");
-    await writeArticleFixture(contentRoot, "article-01.zh.mdx");
+    await writeProjectFixture(contentRoot, "project-01.en.mdx");
+    await writeProjectFixture(contentRoot, "project-01.vi.mdx");
 
     const readFileSpy = vi.spyOn(fs, "readFile");
     const loaders = createLocalizedContentLoaders(contentRoot);
 
     try {
-      await loaders.getAllArticles("en");
-      await loaders.getArticleBySlug("shared-article", "zh");
+      await loaders.getAllProjects("en");
+      await loaders.getProjectBySlug("shared-project", "vi");
 
       expect(readFileSpy).toHaveBeenCalledTimes(2);
     } finally {
@@ -204,76 +204,76 @@ describe("content loaders", () => {
   it("matches the same slug across locales", async () => {
     const contentRoot = await createContentRoot();
 
-    await writeArticleFixture(contentRoot, "article-01.en.mdx", {
-      title: "English article",
+    await writeProjectFixture(contentRoot, "project-01.en.mdx", {
+      title: "English project",
     });
-    await writeArticleFixture(contentRoot, "article-01.zh.mdx", {
-      title: "Chinese article",
+    await writeProjectFixture(contentRoot, "project-01.vi.mdx", {
+      title: "Vietnamese project",
     });
 
     const loaders = createLocalizedContentLoaders(contentRoot);
-    const englishEntry = await loaders.getArticleBySlug("shared-article", "en");
-    const chineseEntry = await loaders.getArticleBySlug("shared-article", "zh");
+    const englishEntry = await loaders.getProjectBySlug("shared-project", "en");
+    const vietnameseEntry = await loaders.getProjectBySlug("shared-project", "vi");
 
     expect(englishEntry).toMatchObject({
-      slug: "shared-article",
+      slug: "shared-project",
       locale: "en",
-      translationKey: "article-01",
+      translationKey: "project-01",
     });
-    expect(chineseEntry).toMatchObject({
-      slug: "shared-article",
-      locale: "zh",
-      translationKey: "article-01",
+    expect(vietnameseEntry).toMatchObject({
+      slug: "shared-project",
+      locale: "vi",
+      translationKey: "project-01",
     });
   });
 
   it("throws a useful error when the requested locale file is missing", async () => {
     const contentRoot = await createContentRoot();
 
-    await writeArticleFixture(contentRoot, "article-01.en.mdx", {
-      title: "English article",
+    await writeProjectFixture(contentRoot, "project-01.en.mdx", {
+      title: "English project",
     });
 
     const loaders = createLocalizedContentLoaders(contentRoot);
 
-    await expect(loaders.getArticleBySlug("shared-article", "zh")).rejects.toThrow(
-      'Missing locale "zh" for articles slug "shared-article"',
+    await expect(loaders.getProjectBySlug("shared-project", "vi")).rejects.toThrow(
+      'Missing locale "vi" for projects slug "shared-project"',
     );
   });
 
   it("throws a clear error when locale siblings drift on slug", async () => {
     const contentRoot = await createContentRoot();
 
-    await writeArticleFixture(contentRoot, "article-01.en.mdx", {
-      slug: "shared-article",
+    await writeProjectFixture(contentRoot, "project-01.en.mdx", {
+      slug: "shared-project",
     });
-    await writeArticleFixture(contentRoot, "article-01.zh.mdx", {
-      slug: "different-article",
+    await writeProjectFixture(contentRoot, "project-01.vi.mdx", {
+      slug: "different-project",
     });
 
     const loaders = createLocalizedContentLoaders(contentRoot);
 
-    await expect(loaders.getAllArticles("en")).rejects.toThrow(
-      'Slug mismatch for articles translationKey "article-01"',
+    await expect(loaders.getAllProjects("en")).rejects.toThrow(
+      'Slug mismatch for projects translationKey "project-01"',
     );
   });
 
   it("rejects duplicate slugs within the same locale across translation keys", async () => {
     const contentRoot = await createContentRoot();
 
-    await writeArticleFixture(contentRoot, "article-01.en.mdx", {
-      slug: "shared-article",
-      title: "Article one",
+    await writeProjectFixture(contentRoot, "project-01.en.mdx", {
+      slug: "shared-project",
+      title: "Project one",
     });
-    await writeArticleFixture(contentRoot, "article-02.en.mdx", {
-      slug: "shared-article",
-      title: "Article two",
+    await writeProjectFixture(contentRoot, "project-02.en.mdx", {
+      slug: "shared-project",
+      title: "Project two",
     });
 
     const loaders = createLocalizedContentLoaders(contentRoot);
 
-    await expect(loaders.getAllArticles("en")).rejects.toThrow(
-      'Duplicate slug "shared-article" for articles locale "en"',
+    await expect(loaders.getAllProjects("en")).rejects.toThrow(
+      'Duplicate slug "shared-project" for projects locale "en"',
     );
   });
 
@@ -293,10 +293,10 @@ describe("content loaders", () => {
   });
 
   it("keeps the legacy zero-arg wrapper defaulting to english content", async () => {
-    const articles = await getDefaultLocaleArticles();
+    const projects = await getDefaultLocaleProjects();
 
-    expect(articles.length).toBeGreaterThan(0);
-    expect(articles.every((entry) => entry.locale === "en")).toBe(true);
+    expect(projects.length).toBeGreaterThan(0);
+    expect(projects.every((entry) => entry.locale === "en")).toBe(true);
   });
 
   it("recreates a fresh loader for each legacy zero-arg wrapper call", async () => {
@@ -304,9 +304,9 @@ describe("content loaders", () => {
 
     try {
       const baselineReadCount = readFileSpy.mock.calls.length;
-      await getDefaultLocaleArticles();
+      await getDefaultLocaleProjects();
       const firstCallReadCount = readFileSpy.mock.calls.length - baselineReadCount;
-      await getDefaultLocaleArticles();
+      await getDefaultLocaleProjects();
 
       expect(firstCallReadCount).toBeGreaterThan(0);
       expect(readFileSpy.mock.calls.length - baselineReadCount).toBe(firstCallReadCount * 2);

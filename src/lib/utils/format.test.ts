@@ -21,6 +21,6 @@ describe("parseDisplayDateValue", () => {
 describe("formatDisplayDate", () => {
   it("formats a date-only value without shifting the calendar day", () => {
     expect(formatDisplayDate("2026-06-19", "en")).toBe("06/19/2026");
-    expect(formatDisplayDate("2026-06-19", "zh")).toBe("2026/06/19");
+    expect(formatDisplayDate("2026-06-19", "vi")).toBe("19/06/2026");
   });
 });

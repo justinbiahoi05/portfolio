@@ -1,0 +1,44 @@
+---
+title: File Storage & Sharing
+slug: file-storage
+summary: A client-server file system with custom TCP communication, concurrent clients, shared workspaces, and versioned files.
+category: Networking · Client–server
+order: 3
+year: '2025'
+role: Project developer
+status: Academic project
+visual: storage
+stack: [Java, JavaFX, TCP/IP, Multithreading, MySQL, JDBC]
+externalUrl: https://github.com/justinbiahoi05/file-storage-socket
+externalLabel: Explore repository
+---
+
+## Sharing files is a coordination problem
+
+This Java client-server application supports personal and collaborative file management. It combines a JavaFX desktop interface with a multithreaded server, a custom TCP communication protocol, and MySQL persistence through JDBC.
+
+The repository identifies Dang Hoang Huy as the author and dates the project to December 2025.
+
+## Implementation & contributions
+
+The supplied CV records my work on the multithreaded Java client-server system, authentication, file transfers, user/group sharing, password-protected public links with expiration, file versioning, rollback, pessimistic locking, and search across workspaces.
+
+## System capabilities
+
+- Custom TCP communication and concurrent client handling.
+- Authentication and file upload/download workflows.
+- Personal, shared, and group workspaces.
+- Public sharing links with optional password protection and expiration.
+- File versions and rollback to earlier content.
+- Pessimistic locking for coordinated file operations.
+- Search across personal, shared, and group spaces.
+
+## Architecture overview
+
+The JavaFX client communicates with the server over TCP. Server-side request handling coordinates sessions, file operations, sharing rules, and database access. MySQL/JDBC stores the application's structured records.
+
+Concurrency and ownership matter throughout this flow: multiple connected clients can request access to the same resources, and sharing or rollback changes must remain consistent with access and locking rules.
+
+## Scope & limitations
+
+This is a project implementation, not a claim of a production storage service. No scalability, throughput, durability, or penetration-testing benchmark has been established for this portfolio. The repository is the reference for implementation details and setup.

@@ -1,38 +1,15 @@
-import type { SiteContent } from "@/lib/content/schemas";
+import Link from "next/link";
+import { getSiteContent } from "@/content/site";
 import type { Locale } from "@/lib/i18n/locales";
+import { siteConfig } from "@/lib/site-config";
 
-import { LocalizedLink } from "@/components/shared/LocalizedLink";
-
-type SiteFooterProps = {
-  locale: Locale;
-  site: SiteContent;
-};
-
-export function SiteFooter({ locale, site }: SiteFooterProps) {
-  return (
-    <footer className="border-t border-stone-200 bg-white">
-      <div className="mx-auto flex max-w-5xl flex-col gap-8 px-4 py-10 sm:px-6 lg:px-8 lg:flex-row lg:items-end lg:justify-between">
-        <div>
-          <div className="font-[family-name:var(--font-serif)] text-2xl font-semibold text-stone-950">
-            {site.siteTitle}
-          </div>
-          <p className="mt-3 max-w-xl text-sm leading-7 text-stone-600">
-            {site.siteSubtitle}
-          </p>
-        </div>
-        <nav className="flex flex-wrap gap-4 text-[11px] uppercase tracking-[0.24em] text-stone-500">
-          {site.footerLinks.map((item) => (
-            <LocalizedLink
-              key={item.href}
-              className="transition-colors hover:text-stone-950"
-              locale={locale}
-              href={item.href}
-            >
-              {item.label}
-            </LocalizedLink>
-          ))}
-        </nav>
-      </div>
-    </footer>
-  );
+export function SiteFooter({ locale }: { locale: Locale }) {
+  const copy = getSiteContent(locale);
+  return <footer className="site-footer container">
+    <div className="footer-top"><div><Link className="footer-name" href={`/${locale}`}>Dang Hoang Huy<span>.</span></Link><p>{copy.footerNote}</p></div>
+      <div className="footer-links"><Link href={`/${locale}/projects`}>{copy.nav.projects}</Link><Link href={`/${locale}/about`}>{copy.nav.about}</Link><Link href={`/${locale}/contact`}>{copy.nav.contact}</Link></div>
+      <div className="footer-contact"><a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a><a href={siteConfig.github} target="_blank" rel="noreferrer">GitHub</a></div>
+    </div>
+    <div className="footer-bottom"><span>© {new Date().getFullYear()} Dang Hoang Huy. {copy.copyright}</span><Link href={`/${locale}/legal`}>{copy.legal}</Link><span>{copy.location}</span></div>
+  </footer>;
 }

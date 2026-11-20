@@ -1,107 +1,99 @@
-import { siteContentSchema, type SiteContent } from "@/lib/content/schemas";
-import { DEFAULT_LOCALE, type Locale } from "@/lib/i18n/locales";
-import { siteConfig } from "@/lib/site-config";
+import type { Locale } from "@/lib/i18n/locales";
 
-export const siteContentByLocale: Record<Locale, SiteContent> = {
-  en: siteContentSchema.parse({
-    siteTitle: siteConfig.name,
-    siteSubtitle: "A calm editorial shell for writing, projects, and service pages.",
-    navigation: [
-      { label: "Articles", href: "/articles" },
-      { label: "Projects", href: "/projects" },
-      { label: "Services", href: "/services" },
-      { label: "About", href: "/about" },
-      { label: "Contact", href: "/#contact" },
-    ],
-    footerLinks: [
-      { label: "Home", href: "/" },
-      { label: "Articles", href: "/articles" },
-      { label: "Projects", href: "/projects" },
-      { label: "Services", href: "/services" },
-      { label: "About", href: "/about" },
-    ],
-    heroMeta: [
-      { label: "Issue", value: "VOL.01" },
-      { label: "Focus", value: "Editorial Template" },
-      { label: "Updated", value: "Template Ready" },
-    ],
-    stats: [
-      { label: "Articles", value: "06", note: "Seeded sample archive" },
-      { label: "Projects", value: "06", note: "Template project set" },
-      { label: "Services", value: "03", note: "Sample service cards" },
-      { label: "Routes", value: "08", note: "Included page surfaces" },
-    ],
-    quote: {
-      label: "Template note",
-      value: "Shape the shell well enough that real content only needs files, not rewrites.",
-      author: "Paperframe",
-    },
-    contact: {
-      title: "Swap in your details",
-      summary:
-        "Everything here is intentionally editable from a small number of files so the public pass can stay focused on content and art direction.",
-      links: [
-        {
-          label: "Email",
-          value: siteConfig.author.email,
-          href: `mailto:${siteConfig.author.email}`,
-        },
-        { label: "GitHub", value: "github.com/your-handle", href: siteConfig.social.github },
-        { label: "About", value: "Read the template notes", href: "/about" },
-      ],
-    },
-  }),
-  zh: siteContentSchema.parse({
-    siteTitle: siteConfig.name,
-    siteSubtitle: "一个安静的编辑型外壳，用来承接写作、项目与服务内容。",
-    navigation: [
-      { label: "文章", href: "/articles" },
-      { label: "项目", href: "/projects" },
-      { label: "服务", href: "/services" },
-      { label: "关于", href: "/about" },
-      { label: "联系", href: "/#contact" },
-    ],
-    footerLinks: [
-      { label: "首页", href: "/" },
-      { label: "文章", href: "/articles" },
-      { label: "项目", href: "/projects" },
-      { label: "服务", href: "/services" },
-      { label: "关于", href: "/about" },
-    ],
-    heroMeta: [
-      { label: "刊号", value: "VOL.01" },
-      { label: "主题", value: "编辑型模板" },
-      { label: "状态", value: "模板已就绪" },
-    ],
-    stats: [
-      { label: "文章", value: "06", note: "种子文章存档" },
-      { label: "项目", value: "06", note: "模板项目集合" },
-      { label: "服务", value: "03", note: "示例服务卡片" },
-      { label: "页面", value: "08", note: "已包含核心路由" },
-    ],
-    quote: {
-      label: "模板说明",
-      value: "先把外壳搭稳，让真实内容只需要替换文件，而不是重写页面。",
-      author: "Paperframe",
-    },
-    contact: {
-      title: "在这里替换成你的信息",
-      summary: "所有内容都集中在少量文件里，方便把公开版本的精力留给文案、作品和视觉方向。",
-      links: [
-        {
-          label: "邮箱",
-          value: siteConfig.author.email,
-          href: `mailto:${siteConfig.author.email}`,
-        },
-        { label: "GitHub", value: "github.com/your-handle", href: siteConfig.social.github },
-        { label: "关于", value: "阅读模板说明", href: "/about" },
-      ],
-    },
-  }),
+const en = {
+  nav: { home: "Home", about: "About", projects: "Projects", contact: "Contact" },
+  identity: "Software Engineering Student & Developer", location: "Da Nang, Vietnam",
+  eyebrow: "Software engineering / Da Nang, Vietnam",
+  headline: "Engineering ideas into", headlineEm: "working systems.",
+  introduction: "I'm Huy, a Software Engineering student at DUT. I build practical software across networking, mobile applications, multimedia systems, and AI-integrated solutions.",
+  explore: "Explore projects", resume: "Download resume", getInTouch: "Get in touch",
+  selected: "Selected work", selectedIntro: "Different domains. The same curiosity about how things work.",
+  allProjects: "All projects", viewProject: "Read case study", projectIndex: "Project index",
+  projectsTitle: "Ideas, built into practice.",
+  projectsIntro: "Applications and systems spanning remote access, media processing, networking, and connected hardware. Each case study makes the scope of my work clear.",
+  aboutEyebrow: "A little context", aboutTitle: "Curiosity, followed by implementation.",
+  aboutPreview: "I enjoy understanding what happens beneath an interface: how a connection is established, a video is processed, or a device becomes part of a larger system.",
+  aboutLink: "More about me",
+  aboutPageIntro: "I'm Dang Hoang Huy, a Software Engineering student at The University of Danang – University of Science and Technology. I like turning technical ideas into applications people can actually use.",
+  education: "Education", university: "The University of Danang – University of Science and Technology (DUT)",
+  degree: "Engineer's Degree in Software Engineering", period: "2023 – Present", gpa: "GPA 3.30 / 4.00",
+  skills: "Technical toolkit", skillsIntro: "Tools and concepts I've worked with. No scores, just practical experience.",
+  skillGroups: ["Programming languages", "Software engineering", "Frameworks & technologies", "Development tools"],
+  approach: "How I approach engineering", approachTitle: "Understand the system. Build with intention.",
+  approachItems: [
+    { title: "Look beyond the interface", text: "Connect the user experience to the data, protocols, and platform behavior underneath it." },
+    { title: "Work across boundaries", text: "Explore the meeting points of mobile, native APIs, server systems, AI, and physical devices." },
+    { title: "Make the work legible", text: "Explain implementation, individual contribution, and limitations with the same care as the result." },
+  ],
+  contactEyebrow: "Start a conversation", contactTitle: "Let's build something considered.",
+  contactIntro: "Have an internship opportunity, an engineering role, or a project worth discussing? I'd be happy to hear from you.",
+  emailLabel: "Email", githubLabel: "Code & projects", locationLabel: "Based in",
+  copyEmail: "Copy email", copied: "Email copied", copyFailed: "Could not copy. Please select the address or use the email link.",
+  sendEmail: "Write an email", elsewhere: "Find me on GitHub",
+  footerNote: "Thoughtful software. Practical systems.", copyright: "All rights reserved.", legal: "Credits & licenses",
+  skip: "Skip to content", menuOpen: "Open navigation", menuClose: "Close navigation", navigation: "Main navigation",
+  language: "Change language", theme: "Color theme", system: "System", light: "Light", dark: "Dark",
+  backProjects: "Project index", nextProject: "Continue exploring", stack: "Built with", scope: "Scope", year: "Year",
+  illustration: "Conceptual illustration", illustrationNote: "Original visual study — not an application screenshot or an architecture diagram.",
+  projectEmpty: "No projects are available in this language yet.",
+  notFoundTitle: "This page isn't here.", notFoundText: "The address may have changed, or the page doesn't exist. Let's get you back to the work.", backHome: "Back to home",
+  errorTitle: "Something went wrong.", errorText: "This page couldn't be loaded. Please try again.", retry: "Try again",
+  resumeTitle: "A concise view of my work.", resumeIntro: "Education, technical skills, and project experience in one document.",
+  resumeLanguage: "PDF · English", resumeUnavailable: "The resume is being updated. Please email me for the latest copy.",
+  resumeExperience: "Experience", employer: "Mobile Developer Intern · FAU", employerPeriod: "September 2025 – Present (as listed in the supplied CV)",
+  employerText: "Flutter development with BLoC, mobile UI, navigation, animations, documentation, testing, debugging, and performance optimization.",
+  legalTitle: "Credits & licenses", legalIntro: "Original portfolio design and writing for Dang Hoang Huy. Built upon the MIT-licensed Paperframe codebase.",
+  fontCredit: "Manrope and Newsreader are self-hosted under the SIL Open Font License 1.1. Their license texts are distributed with the font files.",
+  mediaCredit: "Project visuals are original conceptual illustrations. No third-party application screenshots or proprietary project source are reproduced.",
+  mitLabel: "Upstream MIT license", fontLabel: "Font licenses", sourceLabel: "Portfolio source",
 };
-
-export function getSiteContent(locale: Locale): SiteContent {
-  return siteContentByLocale[locale];
-}
-
-export const siteContent = getSiteContent(DEFAULT_LOCALE);
+type Dictionary = { [K in keyof typeof en]: typeof en[K] };
+const vi: Dictionary = {
+  nav: { home: "Trang chủ", about: "Giới thiệu", projects: "Dự án", contact: "Liên hệ" },
+  identity: "Sinh viên Kỹ thuật phần mềm & Lập trình viên", location: "Đà Nẵng, Việt Nam",
+  eyebrow: "Kỹ thuật phần mềm / Đà Nẵng, Việt Nam",
+  headline: "Từ ý tưởng đến", headlineEm: "hệ thống thực tiễn.",
+  introduction: "Mình là Huy, sinh viên Kỹ thuật phần mềm tại Đại học Bách khoa Đà Nẵng. Mình xây dựng phần mềm trong nhiều lĩnh vực: mạng máy tính, ứng dụng di động, xử lý đa phương tiện và tích hợp AI.",
+  explore: "Khám phá dự án", resume: "Tải CV", getInTouch: "Liên hệ với mình",
+  selected: "Dự án tiêu biểu", selectedIntro: "Nhiều lĩnh vực khác nhau, cùng một niềm tò mò về cách hệ thống vận hành.",
+  allProjects: "Tất cả dự án", viewProject: "Tìm hiểu dự án", projectIndex: "Danh mục dự án",
+  projectsTitle: "Ý tưởng qua từng sản phẩm.",
+  projectsIntro: "Các ứng dụng và hệ thống về điều khiển từ xa, xử lý đa phương tiện, mạng máy tính và thiết bị kết nối. Mỗi bài giới thiệu đều phân biệt rõ phạm vi dự án và phần việc mình tham gia.",
+  aboutEyebrow: "Đôi nét về mình", aboutTitle: "Tìm hiểu để xây dựng tốt hơn.",
+  aboutPreview: "Mình thích tìm hiểu những gì diễn ra phía sau giao diện: một kết nối được thiết lập ra sao, video được xử lý thế nào, hay thiết bị phối hợp với cả hệ thống bằng cách nào.",
+  aboutLink: "Tìm hiểu về mình",
+  aboutPageIntro: "Mình là Đặng Hoàng Huy, sinh viên ngành Kỹ thuật phần mềm tại Trường Đại học Bách khoa – Đại học Đà Nẵng. Mình quan tâm đến việc biến ý tưởng kỹ thuật thành những ứng dụng có thể sử dụng trong thực tế.",
+  education: "Học vấn", university: "Trường Đại học Bách khoa – Đại học Đà Nẵng (DUT)",
+  degree: "Chương trình Kỹ sư ngành Kỹ thuật phần mềm", period: "2023 – Hiện tại", gpa: "Điểm trung bình 3.30 / 4.00",
+  skills: "Kiến thức & công cụ", skillsIntro: "Những công nghệ và nền tảng mình đã làm việc cùng, được trình bày theo kinh nghiệm thực tế.",
+  skillGroups: ["Ngôn ngữ lập trình", "Nền tảng kỹ thuật phần mềm", "Nền tảng & công nghệ", "Công cụ phát triển"],
+  approach: "Cách mình làm phần mềm", approachTitle: "Hiểu hệ thống. Xây dựng có chủ đích.",
+  approachItems: [
+    { title: "Nhìn sâu hơn giao diện", text: "Kết nối trải nghiệm sử dụng với dữ liệu, giao thức và cách nền tảng vận hành bên dưới." },
+    { title: "Kết nối nhiều lĩnh vực", text: "Tìm hiểu cách ứng dụng di động, API gốc, hệ thống máy chủ, AI và thiết bị phần cứng làm việc cùng nhau." },
+    { title: "Trình bày rõ phần việc", text: "Mô tả cách triển khai, đóng góp cá nhân và giới hạn kỹ lưỡng như khi trình bày kết quả." },
+  ],
+  contactEyebrow: "Bắt đầu cuộc trò chuyện", contactTitle: "Cùng tạo nên phần mềm chỉn chu.",
+  contactIntro: "Nếu bạn có cơ hội thực tập, vị trí kỹ thuật phần mềm hoặc một dự án muốn trao đổi, mình rất sẵn lòng lắng nghe.",
+  emailLabel: "Email", githubLabel: "Mã nguồn & dự án", locationLabel: "Địa điểm",
+  copyEmail: "Sao chép email", copied: "Đã sao chép email", copyFailed: "Chưa sao chép được. Bạn có thể chọn địa chỉ hoặc mở liên kết email.",
+  sendEmail: "Gửi email", elsewhere: "Xem GitHub của mình",
+  footerNote: "Phần mềm chỉn chu. Giải pháp thực tiễn.", copyright: "Bảo lưu mọi quyền.", legal: "Ghi nhận & giấy phép",
+  skip: "Đến nội dung chính", menuOpen: "Mở điều hướng", menuClose: "Đóng điều hướng", navigation: "Điều hướng chính",
+  language: "Đổi ngôn ngữ", theme: "Giao diện", system: "Theo hệ thống", light: "Sáng", dark: "Tối",
+  backProjects: "Danh mục dự án", nextProject: "Khám phá tiếp", stack: "Công nghệ", scope: "Phạm vi", year: "Năm",
+  illustration: "Minh họa ý tưởng", illustrationNote: "Minh họa nguyên bản, không phải ảnh chụp ứng dụng hay sơ đồ kiến trúc của dự án.",
+  projectEmpty: "Chưa có dự án bằng ngôn ngữ này.",
+  notFoundTitle: "Không tìm thấy trang này.", notFoundText: "Địa chỉ có thể đã thay đổi hoặc trang không tồn tại. Bạn có thể quay lại để khám phá các dự án.", backHome: "Về trang chủ",
+  errorTitle: "Đã có lỗi xảy ra.", errorText: "Không thể tải trang này. Bạn vui lòng thử lại.", retry: "Thử lại",
+  resumeTitle: "Kinh nghiệm qua một tài liệu.", resumeIntro: "Thông tin học vấn, kỹ năng và kinh nghiệm dự án được tổng hợp trong CV.",
+  resumeLanguage: "PDF · Tiếng Anh", resumeUnavailable: "CV đang được cập nhật. Bạn có thể gửi email để nhận bản mới nhất.",
+  resumeExperience: "Kinh nghiệm", employer: "Thực tập sinh lập trình di động · FAU", employerPeriod: "Tháng 9/2025 – Hiện tại (theo CV được cung cấp)",
+  employerText: "Phát triển ứng dụng Flutter với BLoC; xây dựng giao diện, điều hướng và hiệu ứng; tham gia viết tài liệu, kiểm thử, sửa lỗi và tối ưu hiệu năng.",
+  legalTitle: "Ghi nhận & giấy phép", legalIntro: "Thiết kế và nội dung portfolio dành cho Đặng Hoàng Huy, phát triển từ mã nguồn Paperframe theo giấy phép MIT.",
+  fontCredit: "Manrope và Newsreader được lưu trữ cùng website theo SIL Open Font License 1.1. Nội dung giấy phép được phân phối kèm các tệp phông chữ.",
+  mediaCredit: "Hình ảnh dự án là minh họa ý tưởng nguyên bản. Website không sao chép ảnh ứng dụng của bên thứ ba hay mã nguồn dự án độc quyền.",
+  mitLabel: "Giấy phép MIT gốc", fontLabel: "Giấy phép phông chữ", sourceLabel: "Mã nguồn portfolio",
+};
+export function getSiteContent(locale: Locale) { return locale === "vi" ? vi : en; }
+export type SiteDictionary = Dictionary;

@@ -1,0 +1,36 @@
+---
+title: Smart Trash
+slug: smart-trash
+summary: Kết nối thị giác máy tính với thao tác vật lý. Hệ thống phân loại và theo dõi rác sử dụng camera, thiết bị nhúng và Firebase.
+category: Thị giác máy tính · IoT
+order: 4
+role: Phạm vi dự án; chưa phân tách đóng góp cá nhân
+status: Nguyên mẫu
+visual: vision
+stack: [ESP32, ESP32-CAM, Python, YOLO, Firebase]
+externalUrl: https://github.com/justinbiahoi05/Smart_Trash
+externalLabel: Xem mã nguồn
+---
+
+## Từ nhận diện đến hành động
+
+Smart Trash là nguyên mẫu phân loại và theo dõi rác, kết hợp thị giác máy tính, phần cứng nhúng và dữ liệu trạng thái qua đám mây. Dự án tìm hiểu cách biến kết quả nhận diện hình ảnh thành thao tác phân loại vật lý.
+
+## Cách hệ thống được triển khai
+
+Repository có firmware ESP32/ESP32-CAM và mã Python xử lý YOLO. Hình ảnh camera đi vào luồng nhận diện; kết quả dự đoán được sử dụng trong logic điều khiển servo trên ESP32. Firebase phục vụ theo dõi số lượng và trạng thái.
+
+Đây là mô tả hệ thống được đối chiếu từ repository, không phải khẳng định mình tự triển khai từng mô-đun.
+
+## Các chức năng thể hiện trong mã nguồn
+
+- Phát hiện rác qua camera và phân loại bằng YOLO.
+- Tích hợp ESP32 và ESP32-CAM.
+- Điều khiển servo cho cơ cấu phân loại.
+- Theo dõi thông tin hệ thống qua Firebase.
+
+## Đóng góp & giới hạn kiểm chứng
+
+Dự án được đưa vào portfolio để thể hiện trải nghiệm với IoT và thị giác máy tính. Chưa có xác nhận chi tiết đóng góp theo từng mô-đun, nên chức năng của hệ thống được trình bày riêng với quyền tác giả cá nhân.
+
+Bài giới thiệu không dựa trên việc kiểm tra phần cứng trực tiếp, đo độ chính xác mô hình, tỷ lệ phân loại thành công hay xác nhận triển khai. Hình ảnh đi kèm chỉ minh họa ý tưởng, không phải ảnh chụp thiết bị thật.

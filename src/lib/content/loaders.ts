@@ -3,18 +3,12 @@ import path from "node:path";
 
 import matter from "gray-matter";
 
-import { siteContent } from "@/content/site";
 import {
   aboutFrontmatterSchema,
-  articleFrontmatterSchema,
   projectFrontmatterSchema,
-  serviceFrontmatterSchema,
   type AboutEntry,
-  type ArticleEntry,
   type LocalizedContentFields,
   type ProjectEntry,
-  type ServiceEntry,
-  type SiteContent,
 } from "@/lib/content/schemas";
 import { DEFAULT_LOCALE, isSupportedLocale, type Locale } from "@/lib/i18n/locales";
 
@@ -32,12 +26,8 @@ interface ParsedFileName {
 
 export interface ContentLoaders {
   getAboutEntry(locale: Locale): Promise<AboutEntry>;
-  getAllArticles(locale: Locale): Promise<ArticleEntry[]>;
   getAllProjects(locale: Locale): Promise<ProjectEntry[]>;
-  getAllServices(locale: Locale): Promise<ServiceEntry[]>;
-  getArticleBySlug(slug: string, locale: Locale): Promise<ArticleEntry | undefined>;
   getProjectBySlug(slug: string, locale: Locale): Promise<ProjectEntry | undefined>;
-  getServiceBySlug(slug: string, locale: Locale): Promise<ServiceEntry | undefined>;
 }
 
 function parseContentFileName(fileName: string): ParsedFileName {
@@ -377,17 +367,6 @@ export function createLocalizedContentLoaders(
       throw new Error('Missing content entry "about"');
     },
 
-    async getAllArticles(locale) {
-      const requestedLocale = requireLocale(locale, "getAllArticles");
-      const entries = await loadCollection("articles", (value) =>
-        articleFrontmatterSchema.parse(value),
-      );
-      assertUniqueLocalizedEntries(entries, "articles");
-      assertStableLocalizedSlugs(entries, "articles");
-      assertUniqueSlugsPerLocale(entries, "articles");
-
-      return filterEntriesByLocale(entries, requestedLocale);
-    },
 
     async getAllProjects(locale) {
       const requestedLocale = requireLocale(locale, "getAllProjects");
@@ -401,29 +380,7 @@ export function createLocalizedContentLoaders(
       return filterEntriesByLocale(entries, requestedLocale);
     },
 
-    async getAllServices(locale) {
-      const requestedLocale = requireLocale(locale, "getAllServices");
-      const entries = await loadCollection("services", (value) =>
-        serviceFrontmatterSchema.parse(value),
-      );
-      assertUniqueLocalizedEntries(entries, "services");
-      assertStableLocalizedSlugs(entries, "services");
-      assertUniqueSlugsPerLocale(entries, "services");
 
-      return filterEntriesByLocale(entries, requestedLocale);
-    },
-
-    async getArticleBySlug(slug, locale) {
-      const requestedLocale = requireLocale(locale, "getArticleBySlug");
-      const entries = await loadCollection("articles", (value) =>
-        articleFrontmatterSchema.parse(value),
-      );
-      assertUniqueLocalizedEntries(entries, "articles");
-      assertStableLocalizedSlugs(entries, "articles");
-      assertUniqueSlugsPerLocale(entries, "articles");
-
-      return findEntryBySlug(entries, "articles", slug, requestedLocale);
-    },
 
     async getProjectBySlug(slug, locale) {
       const requestedLocale = requireLocale(locale, "getProjectBySlug");
@@ -437,21 +394,5 @@ export function createLocalizedContentLoaders(
       return findEntryBySlug(entries, "projects", slug, requestedLocale);
     },
 
-    async getServiceBySlug(slug, locale) {
-      const requestedLocale = requireLocale(locale, "getServiceBySlug");
-      const entries = await loadCollection("services", (value) =>
-        serviceFrontmatterSchema.parse(value),
-      );
-      assertUniqueLocalizedEntries(entries, "services");
-      assertStableLocalizedSlugs(entries, "services");
-      assertUniqueSlugsPerLocale(entries, "services");
-
-      return findEntryBySlug(entries, "services", slug, requestedLocale);
-    },
   };
-}
-
-// Site shell copy remains top-level because it is not part of the localized MDX loader API.
-export async function getSiteContent(): Promise<SiteContent> {
-  return siteContent;
 }

@@ -1,0 +1,44 @@
+---
+title: Hệ thống lưu trữ & chia sẻ tệp
+slug: file-storage
+summary: Ứng dụng quản lý tệp theo mô hình máy khách–máy chủ, giao tiếp TCP tùy chỉnh, xử lý đồng thời và quản lý phiên bản.
+category: Mạng máy tính · Máy khách–máy chủ
+order: 3
+year: '2025'
+role: Lập trình viên dự án
+status: Đồ án học tập
+visual: storage
+stack: [Java, JavaFX, TCP/IP, ?a lu?ng, MySQL, JDBC]
+externalUrl: https://github.com/justinbiahoi05/file-storage-socket
+externalLabel: Xem mã nguồn
+---
+
+## Chia sẻ tệp cũng là bài toán phối hợp
+
+Ứng dụng Java hỗ trợ quản lý tệp cá nhân và cộng tác. Giao diện JavaFX kết nối với máy chủ đa luồng qua giao thức TCP tùy chỉnh; dữ liệu có cấu trúc được lưu trong MySQL thông qua JDBC.
+
+Repository ghi nhận tác giả Đặng Hoàng Huy và thời điểm dự án vào tháng 12/2025.
+
+## Phần việc triển khai
+
+CV ghi nhận mình xây dựng hệ thống Java máy khách–máy chủ đa luồng; triển khai xác thực, truyền tệp, chia sẻ theo người dùng/nhóm, liên kết công khai có mật khẩu và thời hạn, quản lý phiên bản, khôi phục, khóa bi quan và tìm kiếm trong các không gian làm việc.
+
+## Chức năng của hệ thống
+
+- Giao tiếp TCP tùy chỉnh và xử lý nhiều máy khách đồng thời.
+- Xác thực, tải lên và tải xuống tệp.
+- Không gian làm việc cá nhân, được chia sẻ và theo nhóm.
+- Liên kết chia sẻ công khai có mật khẩu tùy chọn và thời hạn sử dụng.
+- Quản lý phiên bản tệp và khôi phục nội dung trước đó.
+- Khóa bi quan để phối hợp thao tác trên tệp.
+- Tìm kiếm trong các không gian cá nhân, chia sẻ và nhóm.
+
+## Tổng quan kiến trúc
+
+Máy khách JavaFX giao tiếp với máy chủ qua TCP. Phía máy chủ phối hợp phiên làm việc, thao tác tệp, quy tắc chia sẻ và truy cập cơ sở dữ liệu. MySQL/JDBC lưu các bản ghi có cấu trúc của ứng dụng.
+
+Xử lý đồng thời và quyền sở hữu là hai vấn đề xuyên suốt: nhiều máy khách có thể cùng yêu cầu một tài nguyên, trong khi thao tác chia sẻ hoặc khôi phục cần tuân thủ quy tắc truy cập và khóa.
+
+## Phạm vi & giới hạn
+
+Đây là phần triển khai của một đồ án, không phải cam kết về dịch vụ lưu trữ đã vận hành ở quy mô thực tế. Portfolio không đưa ra kết quả đo khả năng mở rộng, thông lượng, độ bền dữ liệu hay kiểm thử xâm nhập. Chi tiết triển khai và hướng dẫn chạy nằm trong repository.

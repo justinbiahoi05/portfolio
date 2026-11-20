@@ -1,0 +1,27 @@
+---
+title: SafeBite
+slug: safebite
+summary: Dự án Flutter tìm hiểu cách quét nhãn thực phẩm và phân tích thành phần bằng AI, kết hợp dịch vụ trực tuyến với mô hình trên thiết bị.
+category: Di động · OCR · AI
+order: 7
+role: Hệ thống của nhóm; chưa xác nhận phần việc cá nhân
+status: Đang phát triển
+visual: scan
+stack: [Flutter, ML Kit, OCR, Firebase, TFLite, AI]
+externalUrl: https://github.com/justinbiahoi05/SafeBite
+externalLabel: Xem mã nguồn
+---
+
+## Tìm hiểu thông tin trên nhãn thực phẩm
+
+SafeBite tìm hiểu quy trình phân tích nhãn thực phẩm từ camera và thư viện ảnh bằng Flutter. Repository có luồng quét, dịch vụ xác thực và lịch sử qua Firebase, giao diện phân tích, dịch vụ OCR bằng ML Kit cùng các thành phần suy luận TFLite trên thiết bị.
+
+## Phần triển khai thể hiện trong mã nguồn
+
+Luồng trực tuyến hiện sử dụng Groq để trích xuất và phân tích thông tin. Repository đồng thời có dịch vụ nạp mô hình, suy luận cục bộ và dịch vụ OCR của ML Kit. Vì có nhiều đường xử lý với phụ thuộc khác nhau, không thể mô tả mọi lượt quét là hoàn toàn ngoại tuyến.
+
+## Ranh giới giữa triển khai và kế hoạch
+
+README có kế hoạch công việc theo học kỳ; các hạng mục kế hoạch không đồng nghĩa đã hoàn thành. Hai thư mục backend riêng và tài liệu hiện chỉ chứa tệp giữ chỗ, chưa phải một backend bổ sung hoàn chỉnh hay báo cáo đầy đủ.
+
+Tài liệu hiện có chưa xác nhận chính xác phần việc cá nhân của mình, nên các chức năng được mô tả ở phạm vi hệ thống của nhóm. Trang này không khẳng định độ chính xác mô hình hay giá trị kiểm chứng y khoa. Thông tin thành phần do AI tạo ra không được trình bày như chỉ dẫn y tế hoặc bảo đảm an toàn thực phẩm.

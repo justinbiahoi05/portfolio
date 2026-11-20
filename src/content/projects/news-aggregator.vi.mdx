@@ -1,0 +1,32 @@
+---
+title: News Aggregator
+slug: news-aggregator
+summary: Hệ thống tổng hợp tin theo chủ đề, sử dụng Java web, thu thập theo lịch và xử lý tác vụ nền.
+category: Web · Xử lý nền
+order: 6
+role: Phạm vi toàn dự án
+status: Đồ án học tập
+visual: news
+stack: [Java, Servlet/JSP, MySQL, Jsoup]
+externalUrl: https://github.com/justinbiahoi05/NewsAggregator-Project
+externalLabel: Xem mã nguồn
+---
+
+## Thu thập tin ngoài vòng đời yêu cầu web
+
+News Aggregator là ứng dụng Java web tổng hợp tin tức theo chủ đề. Servlet/JSP đảm nhiệm lớp web, MySQL lưu dữ liệu, còn Jsoup trích xuất nội dung từ các trang nguồn.
+
+## Cách tiếp cận kỹ thuật
+
+Repository mô tả cấu trúc MVC với hàng đợi công việc, các tiến trình xử lý nền và bộ lập lịch thu thập. Cách tổ chức này tách công việc thu thập khỏi luồng trả trang trực tiếp: lớp web trình bày dữ liệu đã lưu, trong khi các tác vụ nền tiếp tục thu thập và cập nhật nội dung.
+
+## Chức năng của hệ thống
+
+- Thu thập và trình bày tin tức theo chủ đề.
+- Thu thập nguồn tin theo lịch.
+- Xử lý các tác vụ thu thập ở nền.
+- Phân tích HTML bằng Jsoup và lưu dữ liệu có cấu trúc trong MySQL.
+
+## Phạm vi & giới hạn
+
+Các chức năng trên mô tả toàn bộ dự án; tài liệu được cung cấp chưa phân chia đóng góp cá nhân theo mô-đun. Trang này không đưa ra cam kết về quy mô thu thập, quyền sử dụng nội dung của nhà xuất bản, độ mới dữ liệu hay lưu lượng thực tế. Số lượng nguồn tin được lược khỏi phần mô tả vì các tài liệu trong repository chưa thống nhất về chi tiết này.

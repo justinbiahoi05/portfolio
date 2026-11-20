@@ -2,7 +2,7 @@ import type { Locale } from "@/lib/i18n/locales";
 
 const DATE_LOCALE_BY_LOCALE: Record<Locale, string> = {
   en: "en-US",
-  zh: "zh-CN",
+  vi: "vi-VN",
 };
 
 const DATE_ONLY_PATTERN = /^(\d{4})-(\d{2})-(\d{2})$/;

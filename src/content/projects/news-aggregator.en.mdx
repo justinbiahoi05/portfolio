@@ -1,0 +1,32 @@
+---
+title: News Aggregator
+slug: news-aggregator
+summary: Topic-based news collection using Java web technologies, scheduled crawling, and a background worker pipeline.
+category: Web · Background processing
+order: 6
+role: Project scope
+status: Academic project
+visual: news
+stack: [Java, Servlet/JSP, MySQL, Jsoup]
+externalUrl: https://github.com/justinbiahoi05/NewsAggregator-Project
+externalLabel: Explore repository
+---
+
+## Collecting news beyond the request cycle
+
+News Aggregator is a Java web application for topic-based news aggregation. It uses Servlet/JSP for the web layer, MySQL for persistence, and Jsoup for extracting content from source pages.
+
+## Technical approach
+
+The repository describes an MVC structure with a job queue, background workers, and scheduled crawling. These separate collection work from the immediate page-request flow. The web layer presents stored content while background jobs collect and update it.
+
+## System capabilities
+
+- Topic-based collection and presentation of news.
+- Scheduled crawling of source material.
+- Background workers for collection tasks.
+- HTML parsing through Jsoup and structured persistence in MySQL.
+
+## Scope & limitations
+
+The feature list describes the project as a whole; the supplied material does not provide a module-level allocation of individual contributions. No claims are made about crawl scale, publisher permissions, freshness guarantees, or production traffic. Source-count figures are omitted because the repository's descriptions are not consistent on that detail.

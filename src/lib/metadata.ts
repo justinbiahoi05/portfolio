@@ -1,72 +1,23 @@
 import type { Metadata } from "next";
+import { getSiteContent } from "@/content/site";
+import type { Locale } from "./i18n/locales";
+import { absoluteUrl, siteConfig } from "./site-config";
 
-import { DEFAULT_LOCALE, type Locale } from "@/lib/i18n/locales";
-import { buildLocaleUrl } from "@/lib/i18n/locale-url";
-import { absoluteUrl, resolveTitle, siteConfig } from "@/lib/site-config";
-
-type PageMetadataInput = {
-  title?: string;
-  description: string;
-  path?: string;
-  imagePath?: string;
-  keywords?: string[];
-  locale?: Locale;
-  type?: "website" | "article";
-  publishedTime?: string;
-};
-
-const OPEN_GRAPH_LOCALE_BY_LOCALE: Record<Locale, string> = {
-  en: "en_US",
-  zh: "zh_CN",
-};
-
-export function buildPageMetadata({
-  title,
-  description,
-  path = "/",
-  imagePath = siteConfig.ogImagePath,
-  keywords,
-  locale = DEFAULT_LOCALE,
-  type = "website",
-  publishedTime,
-}: PageMetadataInput): Metadata {
-  const canonicalPath = buildLocaleUrl({
-    pathname: path,
-    locale,
-  });
-  const canonicalUrl = absoluteUrl(canonicalPath);
-  const imageUrl = absoluteUrl(imagePath);
-
+export function buildPageMetadata(locale: Locale, title: string, description: string, path = ""): Metadata {
+  const url = absoluteUrl(`/${locale}${path}`);
+  const fullTitle = `${title} — ${siteConfig.name}`;
+  const image = absoluteUrl(`/${locale}/opengraph-image`);
   return {
-    title,
-    description,
-    keywords: keywords ? [...keywords] : undefined,
+    title: fullTitle, description,
     alternates: {
-      canonical: canonicalUrl,
+      canonical: url,
+      languages: { en: absoluteUrl(`/en${path}`), vi: absoluteUrl(`/vi${path}`), "x-default": absoluteUrl(`/en${path}`) },
     },
     openGraph: {
-      title: resolveTitle(title),
-      description,
-      url: canonicalUrl,
-      siteName: siteConfig.name,
-      locale: OPEN_GRAPH_LOCALE_BY_LOCALE[locale],
-      type,
-      images: [
-        {
-          url: imageUrl,
-          width: 1200,
-          height: 630,
-          alt: title ? `${title} preview` : `${siteConfig.name} preview`,
-        },
-      ],
-      ...(publishedTime ? { publishedTime } : {}),
+      title: fullTitle, description, url, siteName: siteConfig.name, type: "website",
+      locale: locale === "en" ? "en_US" : "vi_VN", alternateLocale: [locale === "en" ? "vi_VN" : "en_US"],
+      images: [{ url: image, width: 1200, height: 630, alt: `${siteConfig.name} · ${getSiteContent(locale).identity}` }],
     },
-    twitter: {
-      card: "summary_large_image",
-      title: resolveTitle(title),
-      description,
-      creator: siteConfig.social.xHandle,
-      images: [imageUrl],
-    },
+    twitter: { card: "summary_large_image", title: fullTitle, description, images: [image] },
   };
 }

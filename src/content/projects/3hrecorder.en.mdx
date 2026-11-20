@@ -1,0 +1,44 @@
+---
+title: 3HRecorder
+slug: 3hrecorder
+summary: From screen capture to the final subtitle. An Android media application connecting native recording, editing, and offline speech recognition.
+category: Multimedia · Mobile · AI
+order: 2
+role: Project contributor
+status: Development project
+visual: media
+stack: [Flutter, Android Native APIs, MediaProjection, MediaCodec, MediaStore, Storage Access Framework, Whisper.cpp]
+externalUrl: https://github.com/duyhoang17930/XRecorder
+externalLabel: Explore repository
+---
+
+## One application, several media workflows
+
+3HRecorder combines screen recording, video and photo editing, and offline speech recognition in an Android application. Flutter provides the application interface, while Android native APIs handle platform-specific capture, processing, and storage operations.
+
+## My contributions
+
+The supplied CV and project information describe contributions across these workflows:
+
+- Configurable screen recording and audio capture.
+- Floating recording controls and facecam support.
+- Video and photo editing, including timeline operations and audio effects.
+- MP4 and GIF export workflows.
+- Whisper.cpp integration for offline speech recognition.
+- Subtitle editing, SRT export, and subtitle burn-in.
+- Media management through MediaStore and the Storage Access Framework.
+- Persistent editing projects and background export workflows.
+
+These describe my work within a larger application, rather than sole authorship of its entire implementation.
+
+## Technical approach
+
+MediaProjection supports screen capture; MediaCodec handles media encoding. MediaStore and the Storage Access Framework connect editing and export workflows to Android's storage model. Whisper.cpp adds on-device speech recognition without requiring a hosted transcription service.
+
+The project spans capture, editable project state, media processing, subtitles, and output publication. That breadth makes the boundaries between the Flutter interface and native operations a central part of the implementation.
+
+## Current state & tradeoffs
+
+The current repository documents a narrower release state than the full contribution history. Floating controls are not exposed in the present public flow. Users are advised to keep the application open during exports, and physical-device and production-release validation remain open. Livestreaming is deferred.
+
+Background export work is part of the recorded contribution scope; it is not presented as proof that every Android background lifecycle is production-validated. No processing speed, accuracy, or reliability benchmark is claimed here.

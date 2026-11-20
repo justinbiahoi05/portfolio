@@ -1,0 +1,44 @@
+---
+title: 3HRecorder
+slug: 3hrecorder
+summary: Từ ghi màn hình đến hoàn thiện phụ đề. Ứng dụng Android kết hợp ghi hình gốc, biên tập đa phương tiện và nhận dạng giọng nói ngoại tuyến.
+category: Đa phương tiện · Di động · AI
+order: 2
+role: Thành viên phát triển
+status: Dự án đang phát triển
+visual: media
+stack: [Flutter, Android Native APIs, MediaProjection, MediaCodec, MediaStore, Storage Access Framework, Whisper.cpp]
+externalUrl: https://github.com/duyhoang17930/XRecorder
+externalLabel: Xem mã nguồn
+---
+
+## Nhiều quy trình xử lý trong một ứng dụng
+
+3HRecorder kết hợp ghi màn hình, chỉnh sửa video và ảnh, cùng nhận dạng giọng nói ngoại tuyến trên Android. Flutter đảm nhiệm giao diện ứng dụng; các API gốc Android xử lý những tác vụ ghi hình, mã hóa và lưu trữ đặc thù của nền tảng.
+
+## Phần việc mình tham gia
+
+CV và thông tin dự án được cung cấp ghi nhận các phần việc sau:
+
+- Ghi màn hình với cấu hình tùy chỉnh và thu âm.
+- Bộ điều khiển ghi hình nổi và hỗ trợ facecam.
+- Chỉnh sửa video, ảnh, thao tác trên dòng thời gian và hiệu ứng âm thanh.
+- Quy trình xuất MP4 và GIF.
+- Tích hợp Whisper.cpp để nhận dạng giọng nói ngoại tuyến.
+- Biên tập phụ đề, xuất SRT và ghi phụ đề trực tiếp vào video.
+- Quản lý nội dung đa phương tiện qua MediaStore và Storage Access Framework.
+- Lưu dự án biên tập và xây dựng quy trình xuất nền.
+
+Đây là các đóng góp trong một ứng dụng có phạm vi lớn hơn, không hàm ý mình là tác giả duy nhất của toàn bộ mã nguồn.
+
+## Cách tiếp cận kỹ thuật
+
+MediaProjection phục vụ ghi màn hình; MediaCodec đảm nhiệm mã hóa nội dung đa phương tiện. MediaStore và Storage Access Framework kết nối quy trình biên tập, xuất tệp với mô hình lưu trữ Android. Whisper.cpp bổ sung nhận dạng giọng nói ngay trên thiết bị, không cần dịch vụ chép lời trực tuyến.
+
+Dự án bao phủ từ ghi hình, lưu trạng thái biên tập, xử lý nội dung, phụ đề đến xuất kết quả. Vì vậy, việc phối hợp giữa giao diện Flutter và tác vụ gốc là một phần quan trọng của quá trình triển khai.
+
+## Trạng thái hiện tại & giới hạn
+
+Repository hiện tại mô tả phạm vi phát hành hẹp hơn toàn bộ lịch sử đóng góp: bộ điều khiển nổi chưa được đưa vào luồng sử dụng công khai, người dùng được khuyến nghị giữ ứng dụng mở khi xuất, và việc kiểm chứng trên thiết bị thật cũng như trước phát hành vẫn còn hạng mục chưa hoàn tất. Phát trực tiếp được để lại cho giai đoạn sau.
+
+Quy trình xuất nền là phần việc đã được ghi nhận; điều đó không đồng nghĩa mọi tình huống vòng đời nền trên Android đều đã được kiểm chứng cho môi trường thực tế. Trang này không đưa ra số liệu tốc độ, độ chính xác hay độ ổn định khi chưa có phép đo.
