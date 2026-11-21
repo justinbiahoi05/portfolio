@@ -5,7 +5,9 @@ import { getSiteContent } from "@/content/site";
 import { getProjects, requireLocale, type LocaleParams } from "@/lib/portfolio";
 import { sans, editorial } from "@/lib/fonts";
 import { siteConfig } from "@/lib/site-config";
+import { DocumentThemeScript } from "@/components/controls/DocumentThemeScript";
 import { themeBootstrap } from "@/lib/theme";
+import { NavigationScroll } from "@/components/navigation/NavigationScroll";
 import { hasResume } from "@/lib/resume";
 import "../globals.css";
 
@@ -35,28 +37,36 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       className={`${sans.variable} ${editorial.variable}`}
+      data-scroll-behavior="smooth"
       suppressHydrationWarning
     >
       <head>
-        <script dangerouslySetInnerHTML={{ __html: themeBootstrap }} />
+        <DocumentThemeScript>
+          <script
+            id="portfolio-theme"
+            dangerouslySetInnerHTML={{ __html: themeBootstrap }}
+          />
+        </DocumentThemeScript>
       </head>
       <body>
-        <a className="skip-link" href="#main-content">
-          {copy.skip}
-        </a>
-        <SiteHeader
-          locale={locale}
-          projectSlugs={projects.map((project) => project.slug)}
-          resumeAvailable={resumeAvailable}
-        />
-        <main
-          id="main-content"
-          tabIndex={-1}
-          className="container main-content"
-        >
-          {children}
-        </main>
-        <SiteFooter locale={locale} />
+        <NavigationScroll>
+          <a className="skip-link" href="#main-content">
+            {copy.skip}
+          </a>
+          <SiteHeader
+            locale={locale}
+            projectSlugs={projects.map((project) => project.slug)}
+            resumeAvailable={resumeAvailable}
+          />
+          <main
+            id="main-content"
+            tabIndex={-1}
+            className="container main-content"
+          >
+            {children}
+          </main>
+          <SiteFooter locale={locale} />
+        </NavigationScroll>
       </body>
     </html>
   );

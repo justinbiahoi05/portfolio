@@ -1,5 +1,6 @@
-import Link from "next/link";
+import { PortfolioLink as Link } from "@/components/navigation/NavigationScroll";
 import { sans, editorial } from "@/lib/fonts";
+import { DocumentThemeScript } from "@/components/controls/DocumentThemeScript";
 import { themeBootstrap } from "@/lib/theme";
 import "./globals.css";
 export const metadata = {
@@ -11,10 +12,16 @@ export default function GlobalNotFound() {
     <html
       lang="en"
       className={`${sans.variable} ${editorial.variable}`}
+      data-scroll-behavior="smooth"
       suppressHydrationWarning
     >
       <head>
-        <script dangerouslySetInnerHTML={{ __html: themeBootstrap }} />
+        <DocumentThemeScript>
+          <script
+            id="portfolio-theme"
+            dangerouslySetInnerHTML={{ __html: themeBootstrap }}
+          />
+        </DocumentThemeScript>
       </head>
       <body>
         <main className="container not-found">

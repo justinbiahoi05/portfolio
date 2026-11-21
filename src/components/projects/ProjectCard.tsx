@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { PortfolioLink as Link } from "@/components/navigation/NavigationScroll";
 import type { ProjectEntry } from "@/lib/content/schemas";
 import { getSiteContent } from "@/content/site";
 import { ProjectVisual } from "./ProjectVisual";

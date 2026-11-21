@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { PortfolioLink as Link } from "@/components/navigation/NavigationScroll";
 import { usePathname } from "next/navigation";
 import { getSiteContent } from "@/content/site";
 import { switchLocalePath } from "@/lib/i18n/locale-url";
@@ -22,6 +22,7 @@ export function LanguageSwitcher({
       {(["en", "vi"] as const).map((language) => (
         <Link
           key={language}
+          navigationScroll="preserve"
           href={switchLocalePath(pathname, language, projectSlugs)}
           lang={language}
           hrefLang={language}

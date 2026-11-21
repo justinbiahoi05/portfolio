@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { PortfolioLink as Link } from "@/components/navigation/NavigationScroll";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { getSiteContent } from "@/content/site";

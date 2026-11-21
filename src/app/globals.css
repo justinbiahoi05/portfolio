@@ -43,7 +43,12 @@ html[data-theme="dark"] {
 }
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 7rem;
+}
+/* Offset content anchors, not the scroll container: global scroll-padding also
+   makes Chromium scroll when a visible sticky-header control receives focus. */
+#main-content,
+.main-content [id] {
+  scroll-margin-top: 7rem;
 }
 body {
   margin: 0;

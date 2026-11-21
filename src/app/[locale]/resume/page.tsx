@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { PortfolioLink as Link } from "@/components/navigation/NavigationScroll";
 import { getSiteContent } from "@/content/site";
 import { requireLocale, type LocaleParams } from "@/lib/portfolio";
 import { buildPageMetadata } from "@/lib/metadata";
