@@ -1,4 +1,5 @@
 import { test, expect } from "@playwright/test";
+import { selectTheme } from "./helpers";
 
 const slugs = [
   "vnc-viewer",
@@ -95,23 +96,17 @@ test("system theme responds to OS, manual choices persist, and reduced motion wo
   await page.emulateMedia({ colorScheme: "dark", reducedMotion: "reduce" });
   await page.goto("/en");
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
-  await page
-    .getByRole("combobox", { name: "Color theme" })
-    .selectOption("light");
+  await selectTheme(page, "light");
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
   await page.reload();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
-  await expect(page.getByRole("combobox", { name: "Color theme" })).toHaveValue(
-    "light",
+  await expect(page.locator(".theme-trigger")).toHaveAccessibleName(
+    "Color theme: Light",
   );
-  await page
-    .getByRole("combobox", { name: "Color theme" })
-    .selectOption("dark");
+  await selectTheme(page, "dark");
   await page.emulateMedia({ colorScheme: "light" });
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
-  await page
-    .getByRole("combobox", { name: "Color theme" })
-    .selectOption("system");
+  await selectTheme(page, "system");
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
   await page.emulateMedia({ colorScheme: "dark" });
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");

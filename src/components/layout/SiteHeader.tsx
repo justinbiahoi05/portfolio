@@ -88,8 +88,10 @@ export function SiteHeader({
         </Link>
         {navLinks("desktop-nav")}
         <div className="header-controls">
-          <LanguageSwitcher locale={locale} projectSlugs={projectSlugs} />
-          <ThemeControl locale={locale} />
+          <div className="appearance-controls">
+            <LanguageSwitcher locale={locale} projectSlugs={projectSlugs} />
+            <ThemeControl locale={locale} />
+          </div>
           <Link className="header-resume" href={`/${locale}/resume`}>
             {locale === "en" ? "Resume" : "CV"}
           </Link>
