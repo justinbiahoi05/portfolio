@@ -10,7 +10,7 @@ export function buildPageMetadata(
   path = "",
 ): Metadata {
   const url = absoluteUrl(`/${locale}${path}`);
-  const fullTitle = `${title} — ${siteConfig.name}`;
+  const fullTitle = `${title} - ${siteConfig.name}`;
   const image = absoluteUrl(`/${locale}/opengraph-image`);
   return {
     title: fullTitle,

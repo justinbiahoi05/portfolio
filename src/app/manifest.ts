@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Dang Hoang Huy — Software Engineering",
+    name: "Dang Hoang Huy - Software Engineering",
     short_name: "DHH",
     start_url: "/en",
     display: "standalone",

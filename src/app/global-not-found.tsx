@@ -4,7 +4,7 @@ import { DocumentThemeScript } from "@/components/controls/DocumentThemeScript";
 import { themeBootstrap } from "@/lib/theme";
 import "./globals.css";
 export const metadata = {
-  title: "Page not found — Dang Hoang Huy",
+  title: "Page not found - Dang Hoang Huy",
   robots: { index: false, follow: false },
 };
 export default function GlobalNotFound() {

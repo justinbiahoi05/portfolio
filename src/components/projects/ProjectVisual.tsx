@@ -207,7 +207,7 @@ export function ProjectVisual({
       <svg
         viewBox="0 0 640 420"
         role="img"
-        aria-label={`${title} — ${copy.illustration.toLowerCase()}`}
+        aria-label={`${title} - ${copy.illustration.toLowerCase()}`}
       >
         <Drawing kind={kind} />
       </svg>

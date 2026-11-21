@@ -44,6 +44,7 @@ describe("public content encoding", () => {
         ...strings(getSiteContent(locale)),
       ]) {
         expect(textIntegrityIssues(text), text).toEqual([]);
+        expect(text, "Display copy uses ASCII hyphens").not.toMatch(/[\u2012-\u2015]/u);
       }
     }
   });
