@@ -970,6 +970,41 @@ html[data-theme="dark"] .visual-scan {
   margin-top: 1.6rem;
   color: var(--ink);
 }
+.experience-detail {
+  min-width: 0;
+  max-width: 760px;
+}
+.experience-period {
+  color: var(--accent);
+  font-size: 0.8125rem;
+  margin-bottom: 1rem;
+}
+.experience-detail h3 {
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+  line-height: 1.4;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.experience-company {
+  margin-top: 0.45rem;
+  font-weight: 600;
+}
+.experience-summary {
+  margin-top: 1.4rem;
+  color: var(--muted);
+  line-height: 1.9;
+}
+.experience-detail ul {
+  margin-top: 1rem;
+  padding-left: 1.2rem;
+  list-style: disc;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  line-height: 1.9;
+}
+.experience-detail li + li {
+  margin-top: 0.65rem;
+}
 .education-detail {
   position: relative;
 }

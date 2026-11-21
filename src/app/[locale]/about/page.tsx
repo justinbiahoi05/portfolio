@@ -5,6 +5,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 import { PageIntro } from "@/components/shared/PageIntro";
 import { ContactBanner } from "@/components/shared/ContactBanner";
 import { Reveal } from "@/components/controls/Reveal";
+import { ExperienceSection } from "@/components/shared/ExperienceSection";
 
 export async function generateMetadata({ params }: LocaleParams) {
   const locale = requireLocale((await params).locale);
@@ -26,7 +27,7 @@ export default async function AboutPage({ params }: LocaleParams) {
           "Data Structures",
           "MVC",
           "Multithreading",
-          "Client–Server Architecture",
+          "Client-Server Architecture",
           "TCP/IP",
           "REST APIs",
         ]
@@ -35,7 +36,7 @@ export default async function AboutPage({ params }: LocaleParams) {
           "Cấu trúc dữ liệu",
           "MVC",
           "Đa luồng",
-          "Kiến trúc máy khách–máy chủ",
+          "Kiến trúc máy khách-máy chủ",
           "TCP/IP",
           "REST APIs",
         ];
@@ -68,13 +69,16 @@ export default async function AboutPage({ params }: LocaleParams) {
           <p>
             {locale === "en"
               ? "My project experience spans mobile applications, client-server systems, networking, multimedia processing, AI integration, and IoT. Working across these areas gives me different ways to approach a problem, from the screen a person touches to the systems behind it."
-              : "Các dự án giúp mình tiếp cận ứng dụng di động, hệ thống máy khách–máy chủ, mạng máy tính, xử lý đa phương tiện, tích hợp AI và IoT. Trải nghiệm ở nhiều lĩnh vực mang lại những góc nhìn khác nhau khi giải quyết vấn đề, từ màn hình người dùng tương tác đến hệ thống vận hành phía sau."}
+              : "Các dự án giúp mình tiếp cận ứng dụng di động, hệ thống máy khách-máy chủ, mạng máy tính, xử lý đa phương tiện, tích hợp AI và IoT. Trải nghiệm ở nhiều lĩnh vực mang lại những góc nhìn khác nhau khi giải quyết vấn đề, từ màn hình người dùng tương tác đến hệ thống vận hành phía sau."}
           </p>
           <Link className="text-link" href={`/${locale}/projects`}>
             {copy.explore}
           </Link>
         </div>
       </section>
+      <Reveal>
+        <ExperienceSection locale={locale} />
+      </Reveal>
       <Reveal>
         <section className="education-section split-section">
           <h2 className="section-label">{copy.education}</h2>

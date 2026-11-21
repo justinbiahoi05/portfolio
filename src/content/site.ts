@@ -15,7 +15,7 @@ const en = {
   introduction:
     "I'm Huy, a Software Engineering student at DUT. I build practical software across networking, mobile applications, multimedia systems, and AI-integrated solutions.",
   explore: "Explore projects",
-  resume: "Download resume",
+  resume: "Resume",
   getInTouch: "Get in touch",
   selected: "Selected work",
   selectedIntro: "Different domains. The same curiosity about how things work.",
@@ -118,11 +118,19 @@ const en = {
   resumeLanguage: "PDF · English",
   resumeUnavailable:
     "The resume is being updated. Please email me for the latest copy.",
-  resumeExperience: "Experience",
-  employer: "Mobile Developer Intern · FAU",
-  employerPeriod: "September 2025 – Present (as listed in the supplied CV)",
-  employerText:
-    "Flutter development with BLoC, mobile UI, navigation, animations, documentation, testing, debugging, and performance optimization.",
+  experience: {
+    title: "Professional Experience",
+    position: "Mobile Developer Intern",
+    company: "FAU",
+    start: "September 2025",
+    present: "Present",
+    summary: "Contributed to Flutter application development, focusing on interface implementation, navigation, state management, and user interactions.",
+    responsibilities: [
+      "Implemented UI components and user-facing features using BLoC-based state management.",
+      "Worked on screen transitions, animation behavior, and consistency across application screens.",
+      "Participated in debugging, performance refinement, testing, and technical documentation.",
+    ],
+  },
   legalTitle: "Credits & licenses",
   legalIntro:
     "Original portfolio design and writing for Dang Hoang Huy. Built upon the MIT-licensed Paperframe codebase.",
@@ -150,7 +158,7 @@ const vi: Dictionary = {
   introduction:
     "Mình là Huy, sinh viên Kỹ thuật phần mềm tại Đại học Bách khoa Đà Nẵng. Mình xây dựng phần mềm trong nhiều lĩnh vực: mạng máy tính, ứng dụng di động, xử lý đa phương tiện và tích hợp AI.",
   explore: "Khám phá dự án",
-  resume: "Tải CV",
+  resume: "CV",
   getInTouch: "Liên hệ với mình",
   selected: "Dự án tiêu biểu",
   selectedIntro:
@@ -253,11 +261,19 @@ const vi: Dictionary = {
   resumeLanguage: "PDF · Tiếng Anh",
   resumeUnavailable:
     "CV đang được cập nhật. Bạn có thể gửi email để nhận bản mới nhất.",
-  resumeExperience: "Kinh nghiệm",
-  employer: "Thực tập sinh lập trình di động · FAU",
-  employerPeriod: "Tháng 9/2025 – Hiện tại (theo CV được cung cấp)",
-  employerText:
-    "Phát triển ứng dụng Flutter với BLoC; xây dựng giao diện, điều hướng và hiệu ứng; tham gia viết tài liệu, kiểm thử, sửa lỗi và tối ưu hiệu năng.",
+  experience: {
+    title: "Kinh nghiệm làm việc",
+    position: "Thực tập sinh phát triển ứng dụng di động",
+    company: "FAU",
+    start: "Tháng 9/2025",
+    present: "Hiện tại",
+    summary: "Tham gia phát triển ứng dụng Flutter, tập trung vào xây dựng giao diện, điều hướng, quản lý trạng thái và các tương tác người dùng.",
+    responsibilities: [
+      "Xây dựng các thành phần giao diện và chức năng cho người dùng, sử dụng BLoC để quản lý trạng thái.",
+      "Cải thiện hiệu ứng chuyển màn hình, chuyển động trong giao diện và tính nhất quán giữa các màn hình ứng dụng.",
+      "Tham gia xử lý lỗi, tối ưu hiệu năng, kiểm thử và xây dựng tài liệu kỹ thuật.",
+    ],
+  },
   legalTitle: "Ghi nhận & giấy phép",
   legalIntro:
     "Thiết kế và nội dung portfolio dành cho Đặng Hoàng Huy, phát triển từ mã nguồn Paperframe theo giấy phép MIT.",

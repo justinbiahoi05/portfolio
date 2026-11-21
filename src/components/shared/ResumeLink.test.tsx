@@ -8,15 +8,15 @@ describe("resume links", () => {
   it("provides the real PDF download when present", () => {
     render(<ResumeLink locale="en" available />);
     expect(
-      screen.getByRole("link", { name: "Download resume" }),
+      screen.getByRole("link", { name: "Resume" }),
     ).toHaveAttribute("href", "/resume.pdf");
     expect(
-      screen.getByRole("link", { name: "Download resume" }),
+      screen.getByRole("link", { name: "Resume" }),
     ).toHaveAttribute("download");
   });
   it("routes to a localized explanation when the PDF is absent", () => {
     render(<ResumeLink locale="vi" available={false} />);
-    const link = screen.getByRole("link", { name: "Tải CV" });
+    const link = screen.getByRole("link", { name: "CV" });
     expect(link).toHaveAttribute("href", "/vi/resume");
     expect(link).not.toHaveAttribute("download");
   });

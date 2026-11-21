@@ -6,6 +6,7 @@ import { hasResume } from "@/lib/resume";
 import { siteConfig } from "@/lib/site-config";
 import { PageIntro } from "@/components/shared/PageIntro";
 import { ResumeLink } from "@/components/shared/ResumeLink";
+import { ExperienceSection } from "@/components/shared/ExperienceSection";
 
 export async function generateMetadata({ params }: LocaleParams) {
   const locale = requireLocale((await params).locale);
@@ -51,6 +52,7 @@ export default async function ResumePage({ params }: LocaleParams) {
           )}
         </div>
       </section>
+      <ExperienceSection locale={locale} />
       <section className="split-section">
         <h2 className="section-label">{copy.education}</h2>
         <div className="education-detail">
@@ -59,14 +61,6 @@ export default async function ResumePage({ params }: LocaleParams) {
           <p>
             {copy.period} · {copy.gpa}
           </p>
-        </div>
-      </section>
-      <section className="split-section resume-experience">
-        <h2 className="section-label">{copy.resumeExperience}</h2>
-        <div className="education-detail">
-          <h3>{copy.employer}</h3>
-          <span className="muted">{copy.employerPeriod}</span>
-          <p>{copy.employerText}</p>
         </div>
       </section>
       <section className="resume-note">
