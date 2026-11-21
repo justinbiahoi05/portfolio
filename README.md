@@ -91,16 +91,17 @@ No deployment or push is performed by local development commands.
    repository root as the root directory.
 3. Use `npm ci` for installation and `npm run build` for the build. Keep the
    framework's default output handling; do not configure a static export.
-4. Set `NEXT_PUBLIC_SITE_URL` to the real public HTTPS origin before building.
-   Use the canonical production domain for production. For previews, either use
-   an appropriate preview origin or let Vercel's system URL fallback apply.
+4. The canonical origin is `https://danghoanghuy-portfolio.vercel.app`, defined
+   once in `src/lib/site-config.ts`. Production, local and preview builds use it
+   for canonical, hreflang, sitemap and social metadata. Environment variables
+   such as `NEXT_PUBLIC_SITE_URL` and Vercel deployment aliases do not override it.
 5. Deploy only after review. Verify `/en`, `/vi`, project detail routes,
    `/resume.pdf`, `/sitemap.xml`, `/robots.txt`, and social previews on the real
    deployment origin.
 
-Environment changes require a new build/deployment to update statically
-generated canonical URLs. `.env.example` is a local example; do not publish
-`localhost` as the production origin. No database, CMS, external API key,
+Changing the official origin in source requires a new build/deployment to update
+statically generated metadata. No environment variables are required; see
+`.env.example`. No database, CMS, external API key,
 analytics, or authentication is required.
 
 Official references: [Next.js on Vercel](https://vercel.com/docs/frameworks/full-stack/nextjs)

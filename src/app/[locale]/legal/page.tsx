@@ -37,10 +37,14 @@ export default async function LegalPage({ params }: LocaleParams) {
         </ul>
         <h2>{copy.illustration}</h2>
         <p>{copy.mediaCredit}</p>
-        <h2>{copy.sourceLabel}</h2>
-        <p>
-          <a href={siteConfig.repository}>{siteConfig.repository}</a>
-        </p>
+        {siteConfig.repositoryPublic && (
+          <>
+            <h2>{copy.sourceLabel}</h2>
+            <p>
+              <a href={siteConfig.repository}>{siteConfig.repository}</a>
+            </p>
+          </>
+        )}
       </div>
     </>
   );
