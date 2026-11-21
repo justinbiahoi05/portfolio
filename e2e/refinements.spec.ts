@@ -56,6 +56,8 @@ test("all public routes: both locales, five widths, and three theme preferences"
             theme === "system" ? "dark" : theme,
           );
           const text = await page.locator("body").innerText();
+          if (/[\u2012-\u2015]/u.test(text))
+            problems.push(`${width}/${theme}/${route}: long dash in display text`);
           problems.push(
             ...textIntegrityIssues(text).map(
               (issue) => `${width}/${theme}/${route}: ${issue}`,

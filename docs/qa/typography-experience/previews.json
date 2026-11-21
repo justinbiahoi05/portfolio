@@ -1,0 +1,61 @@
+{
+  "browser": "157.0.4341.60",
+  "origin": "http://127.0.0.1:4323",
+  "systemColorScheme": "dark",
+  "captures": [
+    {
+      "route": "/en/about",
+      "name": "about-en-1440-light",
+      "width": 1440,
+      "theme": "light"
+    },
+    {
+      "route": "/vi/about",
+      "name": "about-vi-390-dark",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "route": "/vi/about",
+      "name": "about-vi-1024-system",
+      "width": 1024,
+      "theme": "system"
+    },
+    {
+      "route": "/en",
+      "name": "home-en-1440-light",
+      "width": 1440,
+      "theme": "light"
+    },
+    {
+      "route": "/vi",
+      "name": "home-vi-360-dark",
+      "width": 360,
+      "theme": "dark"
+    },
+    {
+      "route": "/en/projects/smart-trash",
+      "name": "trash-en-390-dark",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "route": "/vi/projects/smart-trash",
+      "name": "trash-vi-1440-light",
+      "width": 1440,
+      "theme": "light"
+    },
+    {
+      "route": "/en/projects/file-storage",
+      "name": "storage-en-360-light",
+      "width": 360,
+      "theme": "light"
+    },
+    {
+      "route": "/vi/projects/vnc-viewer",
+      "name": "vnc-vi-768-system",
+      "width": 768,
+      "theme": "system"
+    }
+  ]
+}

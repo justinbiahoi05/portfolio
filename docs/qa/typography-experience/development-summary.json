@@ -1,0 +1,13 @@
+{
+  "startTime": 1795238582573,
+  "duration": 56315.675,
+  "stats": {
+    "total": 2,
+    "expected": 2,
+    "unexpected": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "ok": true
+  },
+  "errors": []
+}

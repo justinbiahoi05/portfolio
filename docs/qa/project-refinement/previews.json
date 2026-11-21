@@ -1,0 +1,55 @@
+{
+  "browser": "157.0.4341.60",
+  "origin": "http://127.0.0.1:4323",
+  "captures": [
+    {
+      "route": "/en/projects/3hrecorder",
+      "name": "recorder-en-desktop",
+      "width": 1440,
+      "height": 1000,
+      "theme": "light"
+    },
+    {
+      "route": "/vi/projects/file-storage",
+      "name": "storage-vi-desktop-dark",
+      "width": 1440,
+      "height": 1000,
+      "theme": "dark"
+    },
+    {
+      "route": "/vi/projects/smart-farm",
+      "name": "farm-vi-tablet-dark",
+      "width": 768,
+      "height": 1000,
+      "theme": "dark"
+    },
+    {
+      "route": "/vi/projects/safebite",
+      "name": "safebite-vi-mobile",
+      "width": 360,
+      "height": 800,
+      "theme": "light"
+    },
+    {
+      "route": "/en/projects/vnc-viewer",
+      "name": "vnc-en-mobile-dark",
+      "width": 390,
+      "height": 844,
+      "theme": "dark"
+    },
+    {
+      "route": "/en",
+      "name": "selected-work-en-desktop",
+      "width": 1440,
+      "height": 1000,
+      "theme": "light"
+    },
+    {
+      "route": "/vi/projects",
+      "name": "projects-vi-mobile",
+      "width": 390,
+      "height": 844,
+      "theme": "light"
+    }
+  ]
+}
