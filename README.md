@@ -110,6 +110,9 @@ and [environment variables](https://vercel.com/docs/environment-variables).
 
 Read [the implementation handoff](docs/portfolio-handoff.md) for actual check
 results, screenshots, source limitations, and the file-change inventory.
+The subsequent [UI/UX refinement report](docs/refinement-report.md) documents
+the compact header/theme menu, contact actions, UTF-8 fixes, scroll behavior
+and newer dev/production validation results.
 Historical design documents under `docs/superpowers/` describe the upstream
 template and are not the current portfolio specification.
 

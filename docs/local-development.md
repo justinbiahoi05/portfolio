@@ -40,3 +40,22 @@ For a custom server origin set
 To refresh the checked-in desktop/mobile/social previews, run
 `node scripts/capture-preview.mjs` against the existing server. Screenshots use
 reduced motion to capture the full content without scroll animation timing.
+
+## Unicode and browser refinement checks
+
+Keep source files UTF-8. Windows PowerShell may use US-ASCII for native-process
+pipelines even when Python itself uses UTF-8. Before piping Vietnamese text,
+set `$OutputEncoding = [System.Text.UTF8Encoding]::new($false)`, or use a
+Unicode-preserving editor/patch. `npm.cmd test` includes encoding regressions
+covering dictionaries, every project metadata field, and case studies.
+
+The E2E suite uses isolated browser contexts with extensions disabled. It covers
+the custom theme menu, email targets, navigation/history scroll, first-frame
+theme initialization and all 390 route/viewport/theme combinations. For an
+installed compatible Chromium browser, optionally set
+`PLAYWRIGHT_EXECUTABLE_PATH` to its executable path; this does not change the
+user's normal browser profile. Gmail tests intercept the external destination
+and never sign in or send email.
+
+See [the refinement report](refinement-report.md) for root causes, clean-profile
+steps and actual dev/production verification.

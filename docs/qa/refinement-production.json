@@ -1,0 +1,52 @@
+{
+  "mode": "production",
+  "origin": "http://127.0.0.1:4323",
+  "suite": "12 passed",
+  "cases": 390,
+  "widths": [
+    1440,
+    1024,
+    768,
+    390,
+    360
+  ],
+  "preferences": [
+    "system",
+    "light",
+    "dark"
+  ],
+  "problems": [],
+  "messages": [],
+  "internalLinks": [
+    "/en",
+    "/en/about",
+    "/en/projects",
+    "/en/contact",
+    "/vi",
+    "/en/resume",
+    "/resume.pdf",
+    "/en/projects/vnc-viewer",
+    "/en/projects/3hrecorder",
+    "/en/projects/file-storage",
+    "/en/projects/smart-trash",
+    "/en/legal",
+    "/vi/about",
+    "/vi/projects",
+    "/en/projects/smart-farm",
+    "/en/projects/news-aggregator",
+    "/en/projects/safebite",
+    "/vi/contact",
+    "/vi/resume",
+    "/vi/legal",
+    "/LICENSE.txt",
+    "/fonts/manrope-OFL.txt",
+    "/fonts/newsreader-OFL.txt",
+    "/vi/projects/vnc-viewer",
+    "/vi/projects/3hrecorder",
+    "/vi/projects/file-storage",
+    "/vi/projects/smart-trash",
+    "/vi/projects/smart-farm",
+    "/vi/projects/news-aggregator",
+    "/vi/projects/safebite"
+  ]
+}
