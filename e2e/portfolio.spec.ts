@@ -194,10 +194,12 @@ test("localized not-found pages and generated assets are valid", async ({
   request,
 }) => {
   await page.goto("/vi/does-not-exist");
+  await expect(page).toHaveTitle("Không tìm thấy trang này. - Dang Hoang Huy");
   await expect(
     page.getByRole("heading", { name: "Không tìm thấy trang này." }),
   ).toBeVisible();
   await page.goto("/vi/projects/missing-project");
+  await expect(page).toHaveTitle("Không tìm thấy trang này. - Dang Hoang Huy");
   await expect(
     page.getByRole("heading", { name: "Không tìm thấy trang này." }),
   ).toBeVisible();
