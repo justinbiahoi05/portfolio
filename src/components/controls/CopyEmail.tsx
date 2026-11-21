@@ -25,6 +25,8 @@ export function CopyEmail({ locale }: { locale: Locale }) {
       </button>
       <span
         role="status"
+        aria-live="polite"
+        aria-atomic="true"
         className={status === "failed" ? "copy-feedback" : "sr-only"}
       >
         {status === "copied"

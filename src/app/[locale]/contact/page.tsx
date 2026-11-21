@@ -6,6 +6,7 @@ import { hasResume } from "@/lib/resume";
 import { PageIntro } from "@/components/shared/PageIntro";
 import { ResumeLink } from "@/components/shared/ResumeLink";
 import { CopyEmail } from "@/components/controls/CopyEmail";
+import { gmailComposeUrl } from "@/lib/contact";
 
 export async function generateMetadata({ params }: LocaleParams) {
   const locale = requireLocale((await params).locale);
@@ -36,12 +37,27 @@ export default async function ContactPage({ params }: LocaleParams) {
         <div className="contact-actions">
           <a
             className="button button-primary"
-            href={`mailto:${siteConfig.email}`}
+            href={gmailComposeUrl()}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-describedby="email-compose-help"
           >
             {copy.sendEmail}
+            <span className="email-provider" aria-hidden="true">
+              Gmail
+            </span>
+          </a>
+          <a
+            className="button button-secondary"
+            href={`mailto:${siteConfig.email}`}
+          >
+            {copy.defaultEmail}
           </a>
           <CopyEmail locale={locale} />
         </div>
+        <p className="contact-email-hint" id="email-compose-help">
+          {copy.emailHint}
+        </p>
       </section>
       <div className="contact-details">
         <div>

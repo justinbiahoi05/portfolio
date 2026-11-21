@@ -1270,6 +1270,19 @@ html[data-theme="dark"] .visual-scan {
   font-size: 0.8125rem;
   margin-top: 0.75rem;
 }
+.contact-email-hint {
+  margin-top: 1rem;
+  max-width: 660px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.email-provider {
+  font-size: 0.75rem;
+  font-weight: 400;
+  border-left: 1px solid currentColor;
+  padding-left: 0.6rem;
+  opacity: 0.85;
+}
 .contact-details {
   display: grid;
   grid-template-columns: 1.3fr 1fr 1fr;
