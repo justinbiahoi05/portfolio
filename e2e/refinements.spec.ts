@@ -250,7 +250,7 @@ test("main page clicks, active reselection, project navigation, history and loca
   await page.locator(".project-card-link").nth(2).click();
   await expect(page).toHaveURL(/\/vi\/projects\/file-storage$/);
   await expect.poll(() => page.evaluate(() => scrollY)).toBe(0);
-  await page.locator(".next-project a").click();
+  await page.locator(".project-pagination-next").click();
   await expect(page).toHaveURL(/\/vi\/projects\/smart-trash$/);
   await expect.poll(() => page.evaluate(() => scrollY)).toBe(0);
   await page.locator(".skip-link").focus();

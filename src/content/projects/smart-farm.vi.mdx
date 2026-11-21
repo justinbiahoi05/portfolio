@@ -1,29 +1,72 @@
 ---
-title: Smart Farm
-slug: smart-farm
-summary: Nguyên mẫu nông trại kết nối, kết hợp theo dõi môi trường, điều khiển thiết bị, giao diện Flutter và nhận diện bệnh cây.
-category: AIoT · Hệ thống kết nối
-order: 5
-role: Hệ thống của nhóm; chưa xác nhận phần việc cá nhân
-status: Nguyên mẫu
-visual: farm
-stack: [ESP32, ESP32-CAM, Flutter, Firebase, AI]
-externalUrl: https://github.com/phanpdat/smart_farm
-externalLabel: Xem repository của nhóm
+{
+  "title": "Smart Farm - Hệ thống giám sát nông nghiệp AIoT",
+  "shortTitle": "Smart Farm",
+  "summary": "Dẫn dắt nhóm, trực tiếp phát triển ESP32-CAM, nhận diện AI dựa trên YOLO và các thành phần server cho hệ thống nông nghiệp thông minh.",
+  "category": "AIoT · Thị giác máy tính",
+  "role": "Trưởng nhóm & Phát triển AI / hệ thống nhúng",
+  "cardHighlight": "ESP32-CAM & xử lý AI phía server",
+  "highlights": [
+    {
+      "title": "Tích hợp AIoT",
+      "description": "Hệ thống của nhóm kết hợp phần cứng kết nối, giám sát nông nghiệp và nhận diện có hỗ trợ AI."
+    },
+    {
+      "title": "Thị giác máy tính",
+      "description": "Chức năng AI dựa trên YOLO hỗ trợ nhận diện bệnh cây trồng."
+    },
+    {
+      "title": "Phát triển ESP32-CAM",
+      "description": "Lập trình camera để chụp và tải hình ảnh lên hệ thống xử lý."
+    },
+    {
+      "title": "Xử lý AI phía server",
+      "description": "Trực tiếp triển khai các thành phần server và tích hợp AI."
+    }
+  ],
+  "externalLabel": "Xem trên GitHub",
+  "slug": "smart-farm",
+  "visual": "farm",
+  "stack": [
+    "ESP32-CAM",
+    "YOLO",
+    "Python",
+    "Flutter",
+    "Firebase"
+  ],
+  "externalUrl": "https://github.com/phanpdat/smart_farm",
+  "headingTitle": "Smart Farm",
+  "subtitle": "Hệ thống giám sát nông nghiệp AIoT"
+}
 ---
 
-## Theo dõi môi trường trồng trọt qua hệ thống kết nối
+## Tổng quan dự án
 
-Smart Farm là nguyên mẫu nông trại thông minh của nhóm, kết nối thiết bị nhúng, Firebase, ứng dụng Flutter và nhận diện bệnh cây bằng AI.
+Smart Farm là hệ thống nông nghiệp AIoT do nhóm phát triển, kết hợp giám sát môi trường, điều khiển thiết bị kết nối, giao diện di động Flutter, Firebase và nhận diện bệnh cây trồng bằng AI.
 
-## Những gì có trong repository
+## Vai trò của tôi
 
-Mã nguồn có thành phần làm việc với Firebase để đọc dữ liệu cảm biến, điều khiển thiết bị và thiết lập chế độ tự động. Ứng dụng Flutter có các màn hình tổng quan, điều khiển, chẩn đoán cây và nhật ký. Repository cũng có firmware ESP32-CAM và các tài nguyên liên quan đến mô hình.
+Trong vai trò **Trưởng nhóm & Phát triển AI / hệ thống nhúng**, tôi dẫn dắt nhóm và trực tiếp phát triển ESP32-CAM, chức năng AI dựa trên YOLO cùng các thành phần server.
 
-Các thành phần này thể hiện chức năng theo dõi, tương tác với thiết bị và nhận diện tình trạng cây. Đây là khả năng của cả hệ thống, không phải danh sách tính năng do riêng mình xây dựng.
+Ứng dụng Flutter và các chức năng điều khiển thiết bị thuộc hệ thống chung của nhóm. Phần triển khai cá nhân của tôi tập trung vào camera, AI và server.
 
-## Phạm vi & thông tin còn thiếu
+## Đóng góp của tôi
 
-README hiện là mẫu mặc định của Flutter nên chưa giải thích rõ dự án. Mã nguồn cho thấy nhiều chi tiết hơn về các thành phần đã triển khai, nhưng tài liệu hiện có chưa xác nhận chính xác phần việc cá nhân của mình.
+- Lập trình thành phần ESP32-CAM.
+- Triển khai và tích hợp chức năng AI dựa trên YOLO.
+- Phát triển các thành phần server phục vụ quy trình nhận diện.
+- Dẫn dắt nhóm thực hiện dự án.
 
-Bài giới thiệu không khẳng định độ chính xác chẩn đoán, mức độ sẵn sàng vận hành tự động hay việc triển khai tại nông trại thực tế. Hình ảnh chỉ minh họa ý tưởng, không phải bằng chứng về phần cứng đã lắp đặt.
+## Hướng triển khai kỹ thuật
+
+ESP32-CAM chụp và tải hình ảnh lên để xử lý. Quy trình này kết nối lập trình camera nhúng với nhận diện AI phía server.
+
+Trong hệ thống chung, Firebase và giao diện Flutter hỗ trợ giám sát, tương tác với các thành phần kết nối. Sự kết hợp này đưa hình ảnh cây trồng vào cùng quy trình với dữ liệu môi trường và các chức năng điều khiển của hệ thống.
+
+## Trọng tâm kỹ thuật
+
+Tôi tập trung vào điểm kết nối giữa camera và xử lý AI: tạo dữ liệu hình ảnh từ phần cứng nhúng, sau đó tích hợp với chức năng server. Công việc mang lại trải nghiệm thực tế về lập trình nhúng, thị giác máy tính và phát triển server trong một hệ thống do nhóm cùng xây dựng.
+
+## Kết quả kỹ thuật
+
+Dự án thể hiện cách kết hợp hình ảnh từ thiết bị nhúng và xử lý AI vào quy trình nông nghiệp IoT. Đóng góp của tôi bao gồm trực tiếp triển khai các thành phần này và dẫn dắt nhóm.

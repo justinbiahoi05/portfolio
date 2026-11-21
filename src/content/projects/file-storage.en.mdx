@@ -1,44 +1,75 @@
 ---
-title: File Storage & Sharing
-slug: file-storage
-summary: A client-server file system with custom TCP communication, concurrent clients, shared workspaces, and versioned files.
-category: Networking · Client–server
-order: 3
-year: "2025"
-role: Project developer
-status: Academic project
-visual: storage
-stack: [Java, JavaFX, TCP/IP, Multithreading, MySQL, JDBC]
-externalUrl: https://github.com/justinbiahoi05/file-storage-socket
-externalLabel: Explore repository
+{
+  "title": "File Storage & Sharing System",
+  "shortTitle": "File Storage & Sharing",
+  "summary": "Implemented all software for a team-based academic project: a multithreaded TCP client-server system with shared workspaces, file versioning, and locking.",
+  "category": "Networking · Client-server",
+  "role": "Sole Software Developer (Team Project)",
+  "cardHighlight": "Custom TCP protocol & data consistency",
+  "highlights": [
+    {
+      "title": "Custom TCP protocol",
+      "description": "Java clients and server exchange application commands and file data over TCP connections."
+    },
+    {
+      "title": "Concurrent client handling",
+      "description": "Multithreaded communication supports connected clients and shared file operations."
+    },
+    {
+      "title": "Versioning & rollback",
+      "description": "File history and rollback make previous versions part of the management workflow."
+    },
+    {
+      "title": "Pessimistic locking",
+      "description": "Explicit file locking coordinates edits to shared content."
+    }
+  ],
+  "externalLabel": "View on GitHub",
+  "slug": "file-storage",
+  "visual": "storage",
+  "stack": [
+    "Java",
+    "JavaFX",
+    "TCP/IP",
+    "Multithreading",
+    "MySQL",
+    "JDBC"
+  ],
+  "externalUrl": "https://github.com/justinbiahoi05/file-storage-socket",
+  "headingTitle": "File Storage & Sharing System",
+  "subtitle": "Client-Server File Management"
+}
 ---
 
-## Sharing files is a coordination problem
+## Project overview
 
-This Java client-server application supports personal and collaborative file management. It combines a JavaFX desktop interface with a multithreaded server, a custom TCP communication protocol, and MySQL persistence through JDBC.
+File Storage & Sharing System is a Java desktop client-server application for managing files and working in shared spaces. It combines authentication, file transfer, group collaboration, and controlled public sharing.
 
-The repository identifies Dang Hoang Huy as the author and dates the project to December 2025.
+## My role
 
-## Implementation & contributions
+I was the **Sole Software Developer in a team project**. Although this was a team-based academic project, I personally implemented the complete software application, including the client, server, communication, and database integration.
 
-The supplied CV records my work on the multithreaded Java client-server system, authentication, file transfers, user/group sharing, password-protected public links with expiration, file versioning, rollback, pessimistic locking, and search across workspaces.
+## My contributions
 
-## System capabilities
+- Implemented the JavaFX client and Java server.
+- Developed a custom TCP communication protocol and multithreaded client handling.
+- Built authentication, file transfer, and shared group workspaces.
+- Implemented public sharing links with password protection and expiration.
+- Added file versioning, rollback, and pessimistic locking.
+- Integrated MySQL through JDBC for persistent application data.
 
-- Custom TCP communication and concurrent client handling.
-- Authentication and file upload/download workflows.
-- Personal, shared, and group workspaces.
-- Public sharing links with optional password protection and expiration.
-- File versions and rollback to earlier content.
-- Pessimistic locking for coordinated file operations.
-- Search across personal, shared, and group spaces.
+## Client-server architecture
 
-## Architecture overview
+The JavaFX application acts as the user-facing client. A Java server receives commands through a custom text-based protocol over TCP, assigns a thread to each connected client, and coordinates file-management operations. JDBC connects the server to MySQL for metadata, while file content is stored on the filesystem.
 
-The JavaFX client communicates with the server over TCP. Server-side request handling coordinates sessions, file operations, sharing rules, and database access. MySQL/JDBC stores the application's structured records.
+This places communication, shared state, and persistence at the center of the design. The desktop interface is one part of a system that must also coordinate multiple connections and file operations.
 
-Concurrency and ownership matter throughout this flow: multiple connected clients can request access to the same resources, and sharing or rollback changes must remain consistent with access and locking rules.
+## File consistency and sharing
 
-## Scope & limitations
+Group workspaces bring shared files into a collaborative context. Pessimistic locking makes file access explicit during editing, while versioning and rollback preserve a route back to earlier content.
 
-This is a project implementation, not a claim of a production storage service. No scalability, throughput, durability, or penetration-testing benchmark has been established for this portfolio. The repository is the reference for implementation details and setup.
+Public links add a different access path. Password protection and expiration provide controls over how a file is shared beyond its workspace.
+
+## Engineering outcome
+
+The completed software brings together custom network communication, concurrency, desktop UI, database access, and file consistency mechanisms. It is a team project in which I owned the complete software implementation.

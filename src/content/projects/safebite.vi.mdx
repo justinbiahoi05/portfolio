@@ -1,27 +1,71 @@
 ---
-title: SafeBite
-slug: safebite
-summary: Dự án Flutter tìm hiểu cách quét nhãn thực phẩm và phân tích thành phần bằng AI, kết hợp dịch vụ trực tuyến với mô hình trên thiết bị.
-category: Di động · OCR · AI
-order: 7
-role: Hệ thống của nhóm; chưa xác nhận phần việc cá nhân
-status: Đang phát triển
-visual: scan
-stack: [Flutter, ML Kit, OCR, Firebase, TFLite, AI]
-externalUrl: https://github.com/justinbiahoi05/SafeBite
-externalLabel: Xem mã nguồn
+{
+  "title": "SafeBite",
+  "shortTitle": "SafeBite",
+  "summary": "Dẫn dắt nhóm và trực tiếp đảm nhiệm toàn bộ phần mềm, từ tích hợp AI, phát triển ứng dụng Flutter, xây dựng giao diện đến kiểm thử ứng dụng.",
+  "category": "Tích hợp AI · Di động",
+  "role": "Trưởng nhóm & Trực tiếp phát triển toàn bộ phần mềm",
+  "cardHighlight": "Tích hợp AI & triển khai toàn bộ phần mềm",
+  "highlights": [
+    {
+      "title": "Tích hợp AI",
+      "description": "Trích xuất và phân tích thành phần từ ảnh; có bộ phân loại thành phần TFLite cục bộ làm phương án dự phòng."
+    },
+    {
+      "title": "Phát triển ứng dụng di động",
+      "description": "Ứng dụng Flutter kết nối camera, thư viện ảnh, phân tích, xác thực và lịch sử sử dụng."
+    },
+    {
+      "title": "Xây dựng giao diện",
+      "description": "Triển khai các màn hình quét, phân tích và giao diện hỗ trợ trong ứng dụng."
+    },
+    {
+      "title": "Kiểm thử ứng dụng",
+      "description": "Trực tiếp thực hiện kiểm thử cùng với quá trình triển khai phần mềm."
+    }
+  ],
+  "externalLabel": "Xem trên GitHub",
+  "slug": "safebite",
+  "visual": "scan",
+  "stack": [
+    "Flutter",
+    "ML Kit",
+    "OCR",
+    "Firebase",
+    "TFLite",
+    "AI"
+  ],
+  "externalUrl": "https://github.com/justinbiahoi05/SafeBite"
+}
 ---
 
-## Tìm hiểu thông tin trên nhãn thực phẩm
+## Tổng quan dự án
 
-SafeBite tìm hiểu quy trình phân tích nhãn thực phẩm từ camera và thư viện ảnh bằng Flutter. Repository có luồng quét, dịch vụ xác thực và lịch sử qua Firebase, giao diện phân tích, dịch vụ OCR bằng ML Kit cùng các thành phần suy luận TFLite trên thiết bị.
+SafeBite là ứng dụng Flutter hỗ trợ tìm hiểu thông tin trên nhãn thực phẩm qua hình ảnh và phân tích thành phần bằng AI. Ứng dụng có quét từ camera, thư viện ảnh, màn hình phân tích, xác thực và lịch sử được lưu qua Firebase.
 
-## Phần triển khai thể hiện trong mã nguồn
+## Vai trò của tôi
 
-Luồng trực tuyến hiện sử dụng Groq để trích xuất và phân tích thông tin. Repository đồng thời có dịch vụ nạp mô hình, suy luận cục bộ và dịch vụ OCR của ML Kit. Vì có nhiều đường xử lý với phụ thuộc khác nhau, không thể mô tả mọi lượt quét là hoàn toàn ngoại tuyến.
+Tôi đảm nhiệm vai trò **Trưởng nhóm & Trực tiếp phát triển toàn bộ phần mềm**. Đây là dự án nhóm: tôi dẫn dắt nhóm, đồng thời độc lập triển khai ứng dụng. Việc phụ trách toàn bộ phần mềm mô tả trách nhiệm lập trình của tôi trong dự án chung.
 
-## Ranh giới giữa triển khai và kế hoạch
+## Đóng góp của tôi
 
-README có kế hoạch công việc theo học kỳ; các hạng mục kế hoạch không đồng nghĩa đã hoàn thành. Hai thư mục backend riêng và tài liệu hiện chỉ chứa tệp giữ chỗ, chưa phải một backend bổ sung hoàn chỉnh hay báo cáo đầy đủ.
+- Triển khai và tích hợp chức năng AI.
+- Phát triển ứng dụng di động Flutter.
+- Xây dựng giao diện người dùng.
+- Thực hiện kiểm thử ứng dụng.
 
-Tài liệu hiện có chưa xác nhận chính xác phần việc cá nhân của mình, nên các chức năng được mô tả ở phạm vi hệ thống của nhóm. Trang này không khẳng định độ chính xác mô hình hay giá trị kiểm chứng y khoa. Thông tin thành phần do AI tạo ra không được trình bày như chỉ dẫn y tế hoặc bảo đảm an toàn thực phẩm.
+## Hướng triển khai kỹ thuật
+
+Luồng quét đang sử dụng gửi hình ảnh đến dịch vụ từ xa để trích xuất thành phần. Phân tích có luồng AI trực tuyến; khi không có kết nối, bộ phân loại TFLite cục bộ cung cấp phương án dự phòng cho bước phân loại thành phần.
+
+Ứng dụng cũng có dịch vụ OCR bằng ML Kit. OCR, trích xuất từ xa và phân loại cục bộ là những thành phần riêng; toàn bộ quy trình từ ảnh đến kết quả phân tích không hoàn toàn ngoại tuyến.
+
+Firebase hỗ trợ xác thực và lưu lịch sử, kết nối trải nghiệm phân tích với dữ liệu sử dụng của người dùng.
+
+## Trách nhiệm triển khai phần mềm
+
+Tôi phát triển ứng dụng di động và các phần tích hợp AI, đồng thời xây dựng giao diện và kiểm thử. Dẫn dắt nhóm và trực tiếp triển khai toàn bộ phần mềm là hai trách nhiệm trong vai trò của tôi; dự án vẫn được thực hiện theo nhóm.
+
+## Kết quả kỹ thuật và giới hạn
+
+SafeBite kết hợp đầu vào hình ảnh, dịch vụ AI, suy luận cục bộ và lưu trữ dữ liệu người dùng trong một quy trình di động. Kết quả phân tích thành phần mang tính tham khảo, không phải kết luận y khoa hay bảo đảm về an toàn thực phẩm.

@@ -1,36 +1,70 @@
 ---
-title: Smart Trash
-slug: smart-trash
-summary: Kết nối thị giác máy tính với thao tác vật lý. Hệ thống phân loại và theo dõi rác sử dụng camera, thiết bị nhúng và Firebase.
-category: Thị giác máy tính · IoT
-order: 4
-role: Phạm vi dự án; chưa phân tách đóng góp cá nhân
-status: Nguyên mẫu
-visual: vision
-stack: [ESP32, ESP32-CAM, Python, YOLO, Firebase]
-externalUrl: https://github.com/justinbiahoi05/Smart_Trash
-externalLabel: Xem mã nguồn
+{
+  "title": "Smart Trash - Phân loại rác bằng AI",
+  "shortTitle": "Smart Trash",
+  "summary": "Dẫn dắt nhóm, trực tiếp phát triển ESP32, ESP32-CAM, tích hợp phần cứng, nhận diện bằng YOLO và xử lý phía server cho hệ thống phân loại rác qua camera.",
+  "category": "Thị giác máy tính · Hệ thống nhúng",
+  "role": "Trưởng nhóm & Phát triển AI / hệ thống nhúng",
+  "cardHighlight": "Nhận diện YOLO & tích hợp phần cứng nhúng",
+  "highlights": [
+    {
+      "title": "Thị giác máy tính với YOLO",
+      "description": "Kết nối hình ảnh từ camera với chức năng nhận diện rác dựa trên YOLO."
+    },
+    {
+      "title": "Tích hợp ESP32-CAM",
+      "description": "Lập trình camera để cung cấp hình ảnh đầu vào cho hệ thống kết nối."
+    },
+    {
+      "title": "Điều khiển phần cứng nhúng",
+      "description": "Lập trình ESP32, đấu nối và tích hợp phần cứng để kết nối phần mềm với thiết bị thực."
+    },
+    {
+      "title": "Tích hợp AI và server",
+      "description": "Xử lý phía server kết nối chức năng nhận diện với các thành phần của hệ thống."
+    }
+  ],
+  "externalLabel": "Xem trên GitHub",
+  "slug": "smart-trash",
+  "visual": "vision",
+  "stack": [
+    "ESP32",
+    "ESP32-CAM",
+    "Python",
+    "YOLO",
+    "Firebase"
+  ],
+  "externalUrl": "https://github.com/justinbiahoi05/Smart_Trash",
+  "headingTitle": "Smart Trash",
+  "subtitle": "Phân loại rác bằng AI"
+}
 ---
 
-## Từ nhận diện đến hành động
+## Tổng quan dự án
 
-Smart Trash là nguyên mẫu phân loại và theo dõi rác, kết hợp thị giác máy tính, phần cứng nhúng và dữ liệu trạng thái qua đám mây. Dự án tìm hiểu cách biến kết quả nhận diện hình ảnh thành thao tác phân loại vật lý.
+Smart Trash kết hợp hình ảnh từ camera, phần cứng nhúng và các dịch vụ kết nối để hỗ trợ phân loại rác bằng AI. Hệ thống của nhóm có nhận diện qua camera, điều khiển servo và giám sát qua Firebase.
 
-## Cách hệ thống được triển khai
+## Vai trò của tôi
 
-Repository có firmware ESP32/ESP32-CAM và mã Python xử lý YOLO. Hình ảnh camera đi vào luồng nhận diện; kết quả dự đoán được sử dụng trong logic điều khiển servo trên ESP32. Firebase phục vụ theo dõi số lượng và trạng thái.
+Trong vai trò **Trưởng nhóm & Phát triển AI / hệ thống nhúng**, tôi dẫn dắt nhóm và trực tiếp phát triển các thành phần ESP32, ESP32-CAM, tích hợp phần cứng, nhận diện bằng YOLO và chức năng phía server.
 
-Đây là mô tả hệ thống được đối chiếu từ repository, không phải khẳng định mình tự triển khai từng mô-đun.
+## Đóng góp của tôi
 
-## Các chức năng thể hiện trong mã nguồn
+- Lập trình các thành phần ESP32 và ESP32-CAM.
+- Đấu nối, tích hợp phần cứng nhúng.
+- Triển khai nhận diện dựa trên YOLO và các chức năng AI.
+- Phát triển các thành phần server kết nối xử lý AI với hệ thống.
 
-- Phát hiện rác qua camera và phân loại bằng YOLO.
-- Tích hợp ESP32 và ESP32-CAM.
-- Điều khiển servo cho cơ cấu phân loại.
-- Theo dõi thông tin hệ thống qua Firebase.
+## Hướng triển khai kỹ thuật
 
-## Đóng góp & giới hạn kiểm chứng
+Camera cung cấp hình ảnh đầu vào cho nhận diện rác. YOLO đảm nhiệm thành phần thị giác máy tính; phần cứng dòng ESP32 kết nối quy trình xử lý phần mềm với thiết bị thực.
 
-Dự án được đưa vào portfolio để thể hiện trải nghiệm với IoT và thị giác máy tính. Chưa có xác nhận chi tiết đóng góp theo từng mô-đun, nên chức năng của hệ thống được trình bày riêng với quyền tác giả cá nhân.
+Phần việc của tôi trải rộng từ lập trình camera, xử lý AI và triển khai server đến tích hợp phần cứng. Giám sát qua Firebase và phân loại bằng servo là các chức năng của hệ thống chung.
 
-Bài giới thiệu không dựa trên việc kiểm tra phần cứng trực tiếp, đo độ chính xác mô hình, tỷ lệ phân loại thành công hay xác nhận triển khai. Hình ảnh đi kèm chỉ minh họa ý tưởng, không phải ảnh chụp thiết bị thật.
+## Kết nối nhận diện với phần cứng
+
+Trọng tâm kỹ thuật là liên kết hình ảnh đầu vào, xử lý bằng phần mềm và phản hồi của thiết bị. Mã nhúng và đấu nối phần cứng cần phối hợp với thành phần nhận diện và server để các bộ phận hoạt động trong cùng một hệ thống.
+
+## Kết quả kỹ thuật
+
+Dự án kết hợp thị giác máy tính, lập trình nhúng và giám sát kết nối trong một hệ thống phân loại rác. Tôi trực tiếp đảm nhiệm camera, AI, server và tích hợp phần cứng, đồng thời dẫn dắt nhóm thực hiện dự án.

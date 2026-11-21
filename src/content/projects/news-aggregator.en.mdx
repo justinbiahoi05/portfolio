@@ -1,32 +1,70 @@
 ---
-title: News Aggregator
-slug: news-aggregator
-summary: Topic-based news collection using Java web technologies, scheduled crawling, and a background worker pipeline.
-category: Web · Background processing
-order: 6
-role: Project scope
-status: Academic project
-visual: news
-stack: [Java, Servlet/JSP, MySQL, Jsoup]
-externalUrl: https://github.com/justinbiahoi05/NewsAggregator-Project
-externalLabel: Explore repository
+{
+  "title": "News Aggregator",
+  "shortTitle": "News Aggregator",
+  "summary": "Developed a Java web application end to end, including news extraction, topic-based aggregation, scheduled crawling, background workers, and database integration.",
+  "category": "Java Web · Data processing",
+  "role": "End-to-End Developer",
+  "cardHighlight": "Scheduled crawling & background workers",
+  "highlights": [
+    {
+      "title": "Java web architecture",
+      "description": "Servlet/JSP application separates server-side handling from page presentation."
+    },
+    {
+      "title": "Background workers",
+      "description": "News collection runs as background work alongside the web application."
+    },
+    {
+      "title": "Scheduled crawling",
+      "description": "A scheduled collection workflow refreshes the aggregated news data."
+    },
+    {
+      "title": "Extraction & persistence",
+      "description": "Jsoup extracts web content, with MySQL storing application data."
+    }
+  ],
+  "externalLabel": "View on GitHub",
+  "slug": "news-aggregator",
+  "visual": "news",
+  "stack": [
+    "Java",
+    "Servlet/JSP",
+    "MySQL",
+    "Jsoup"
+  ],
+  "externalUrl": "https://github.com/justinbiahoi05/NewsAggregator-Project"
+}
 ---
 
-## Collecting news beyond the request cycle
+## Project overview
 
-News Aggregator is a Java web application for topic-based news aggregation. It uses Servlet/JSP for the web layer, MySQL for persistence, and Jsoup for extracting content from source pages.
+News Aggregator collects news, organizes it by topic, and presents it through a Java web application. Background workers and scheduled crawling support collection independently of the reader-facing pages.
+
+## My role
+
+As **End-to-End Developer**, I implemented the complete software application, including the web interface, server-side processing, extraction workflow, and database integration.
+
+## My contributions
+
+- Developed the Java Servlet/JSP application.
+- Implemented web data extraction with Jsoup.
+- Built topic-based news aggregation.
+- Developed background workers and scheduled crawling.
+- Integrated MySQL for persistent application data.
 
 ## Technical approach
 
-The repository describes an MVC structure with a job queue, background workers, and scheduled crawling. These separate collection work from the immediate page-request flow. The web layer presents stored content while background jobs collect and update it.
+Servlets handle server-side requests, while JSP provides the page presentation layer. Jsoup supports the extraction of structured information from source web pages.
 
-## System capabilities
+The collection workflow runs through background workers and scheduling. Extracted data is persisted in MySQL and made available to the web application for topic-based browsing.
 
-- Topic-based collection and presentation of news.
-- Scheduled crawling of source material.
-- Background workers for collection tasks.
-- HTML parsing through Jsoup and structured persistence in MySQL.
+## Separating collection from presentation
 
-## Scope & limitations
+Crawling and reading serve different purposes. Keeping collection in background tasks separates the process of obtaining new content from the request flow used to display stored news.
 
-The feature list describes the project as a whole; the supplied material does not provide a module-level allocation of individual contributions. No claims are made about crawl scale, publisher permissions, freshness guarantees, or production traffic. Source-count figures are omitted because the repository's descriptions are not consistent on that detail.
+This is the central engineering focus of the project: coordinating web extraction, scheduled work, persistence, and a server-rendered interface in one Java application.
+
+## Engineering outcome
+
+The application connects the full path from source-page extraction to stored, organized news and reader-facing pages. I implemented this software end to end.

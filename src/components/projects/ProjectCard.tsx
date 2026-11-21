@@ -2,6 +2,7 @@ import { PortfolioLink as Link } from "@/components/navigation/NavigationScroll"
 import type { ProjectEntry } from "@/lib/content/schemas";
 import { getSiteContent } from "@/content/site";
 import { ProjectVisual } from "./ProjectVisual";
+import { projectPath } from "@/lib/i18n/locale-url";
 
 export function ProjectCard({
   project,
@@ -17,12 +18,12 @@ export function ProjectCard({
     <article className="project-card">
       <Link
         className="project-card-link"
-        href={`/${project.locale}/projects/${project.slug}`}
+        href={projectPath(project.locale, project.slug)}
       >
         <ProjectVisual
           kind={project.visual}
           locale={project.locale}
-          title={project.title}
+          title={project.shortTitle ?? project.title}
         />
         <div className="project-card-meta">
           <span>
@@ -33,7 +34,7 @@ export function ProjectCard({
           </span>
         </div>
         <Heading>
-          {project.title}
+          {project.shortTitle ?? project.title}
           <span className="project-mark" aria-hidden="true">
             +
           </span>
@@ -42,6 +43,7 @@ export function ProjectCard({
         <span className="project-stack">
           {project.stack.slice(0, 4).join(" / ")}
         </span>
+        {project.cardHighlight && <span className="project-highlight">{project.cardHighlight}</span>}
       </Link>
     </article>
   );

@@ -1,53 +1,76 @@
 ---
-title: 3HRecorder
-slug: 3hrecorder
-summary: Từ ghi màn hình đến hoàn thiện phụ đề. Ứng dụng Android kết hợp ghi hình gốc, biên tập đa phương tiện và nhận dạng giọng nói ngoại tuyến.
-category: Đa phương tiện · Di động · AI
-order: 2
-role: Thành viên phát triển
-status: Dự án đang phát triển
-visual: media
-stack:
-  [
-    Flutter,
-    Android Native APIs,
-    MediaProjection,
-    MediaCodec,
-    MediaStore,
-    Storage Access Framework,
-    Whisper.cpp,
-  ]
-externalUrl: https://github.com/duyhoang17930/XRecorder
-externalLabel: Xem mã nguồn
+{
+  "title": "3HRecorder - Ghi màn hình & chỉnh sửa đa phương tiện",
+  "shortTitle": "3HRecorder",
+  "summary": "Dẫn dắt nhóm và trực tiếp phát triển các chức năng ghi hình, biên tập media; tập trung vào xử lý đa phương tiện và quy trình phụ đề AI ngoại tuyến.",
+  "category": "Đa phương tiện · Android · AI",
+  "role": "Trưởng nhóm & Lập trình viên",
+  "cardHighlight": "Biên tập media & phụ đề AI ngoại tuyến",
+  "highlights": [
+    {
+      "title": "Quy trình ghi hình Android",
+      "description": "Ghi hình có cấu hình, thu âm, điều khiển nổi và facecam, kết hợp Flutter với API gốc của Android."
+    },
+    {
+      "title": "Biên tập đa phương tiện",
+      "description": "Chỉnh sửa video, ảnh, thao tác trên dòng thời gian, hiệu ứng âm thanh và lưu dự án biên tập."
+    },
+    {
+      "title": "Phụ đề AI ngoại tuyến",
+      "description": "Nhận dạng giọng nói bằng Whisper.cpp, biên tập phụ đề, xuất SRT và ghi phụ đề vào video."
+    },
+    {
+      "title": "Quy trình xuất media",
+      "description": "Xuất MP4/GIF, xử lý tác vụ xuất nền và quản lý tệp đa phương tiện."
+    }
+  ],
+  "externalLabel": "Xem trên GitHub",
+  "slug": "3hrecorder",
+  "visual": "media",
+  "stack": [
+    "Flutter",
+    "Android Native APIs",
+    "MediaProjection",
+    "MediaCodec",
+    "MediaStore",
+    "Storage Access Framework",
+    "Whisper.cpp"
+  ],
+  "externalUrl": "https://github.com/duyhoang17930/XRecorder",
+  "headingTitle": "3HRecorder",
+  "subtitle": "Ghi màn hình & chỉnh sửa đa phương tiện"
+}
 ---
 
-## Nhiều quy trình xử lý trong một ứng dụng
+## Tổng quan dự án
 
-3HRecorder kết hợp ghi màn hình, chỉnh sửa video và ảnh, cùng nhận dạng giọng nói ngoại tuyến trên Android. Flutter đảm nhiệm giao diện ứng dụng; các API gốc Android xử lý những tác vụ ghi hình, mã hóa và lưu trữ đặc thù của nền tảng.
+3HRecorder kết hợp ghi màn hình Android, chỉnh sửa đa phương tiện và nhận dạng giọng nói ngoại tuyến trong một ứng dụng. Quy trình đi từ ghi hình, thu âm đến biên tập nội dung, tạo phụ đề và xuất thành phẩm.
 
-## Phần việc mình tham gia
+## Vai trò của tôi
 
-CV và thông tin dự án được cung cấp ghi nhận các phần việc sau:
+Trong vai trò **Trưởng nhóm & Lập trình viên**, tôi dẫn dắt nhóm và trực tiếp phát triển nhiều chức năng chính của ứng dụng. Phần việc có độ phức tạp kỹ thuật cao nhất là biên tập đa phương tiện và xử lý phụ đề AI ngoại tuyến.
 
-- Ghi màn hình với cấu hình tùy chỉnh và thu âm.
-- Bộ điều khiển ghi hình nổi và hỗ trợ facecam.
-- Chỉnh sửa video, ảnh, thao tác trên dòng thời gian và hiệu ứng âm thanh.
-- Quy trình xuất MP4 và GIF.
+## Đóng góp của tôi
+
+- Triển khai ghi màn hình có cấu hình, thu âm, điều khiển ghi hình nổi và facecam.
+- Phát triển chức năng chỉnh sửa video, ảnh, thao tác trên dòng thời gian và hiệu ứng âm thanh.
+- Xây dựng quy trình xuất MP4/GIF và xử lý tác vụ xuất nền.
 - Tích hợp Whisper.cpp để nhận dạng giọng nói ngoại tuyến.
-- Biên tập phụ đề, xuất SRT và ghi phụ đề trực tiếp vào video.
-- Quản lý nội dung đa phương tiện qua MediaStore và Storage Access Framework.
-- Lưu dự án biên tập và xây dựng quy trình xuất nền.
+- Triển khai biên tập phụ đề, xuất SRT và ghi phụ đề trực tiếp vào video.
+- Phát triển quản lý media và lưu dự án biên tập.
 
-Đây là các đóng góp trong một ứng dụng có phạm vi lớn hơn, không hàm ý mình là tác giả duy nhất của toàn bộ mã nguồn.
+## Hướng triển khai kỹ thuật
 
-## Cách tiếp cận kỹ thuật
+Flutter đảm nhiệm giao diện ứng dụng; các API gốc của Android hỗ trợ ghi hình và xử lý media theo đặc thù nền tảng. Các công nghệ được sử dụng gồm MediaProjection, MediaCodec, MediaStore và Storage Access Framework.
 
-MediaProjection phục vụ ghi màn hình; MediaCodec đảm nhiệm mã hóa nội dung đa phương tiện. MediaStore và Storage Access Framework kết nối quy trình biên tập, xuất tệp với mô hình lưu trữ Android. Whisper.cpp bổ sung nhận dạng giọng nói ngay trên thiết bị, không cần dịch vụ chép lời trực tuyến.
+Quy trình biên tập kết nối việc chọn media, thao tác trên dòng thời gian, xử lý âm thanh, lưu dự án và xuất kết quả. Dự án biên tập lưu trạng thái chỉnh sửa riêng với tệp thành phẩm sau khi kết xuất.
 
-Dự án bao phủ từ ghi hình, lưu trạng thái biên tập, xử lý nội dung, phụ đề đến xuất kết quả. Vì vậy, việc phối hợp giữa giao diện Flutter và tác vụ gốc là một phần quan trọng của quá trình triển khai.
+Với phụ đề, kết quả nhận dạng ngoại tuyến từ Whisper.cpp được đưa vào quy trình chỉnh sửa nội dung và thời gian hiển thị. Người dùng có thể xuất tệp SRT hoặc ghi phụ đề vào video.
 
-## Trạng thái hiện tại & giới hạn
+## Phần việc nhiều thách thức nhất
 
-Repository hiện tại mô tả phạm vi phát hành hẹp hơn toàn bộ lịch sử đóng góp: bộ điều khiển nổi chưa được đưa vào luồng sử dụng công khai, người dùng được khuyến nghị giữ ứng dụng mở khi xuất, và việc kiểm chứng trên thiết bị thật cũng như trước phát hành vẫn còn hạng mục chưa hoàn tất. Phát trực tiếp được để lại cho giai đoạn sau.
+Biên tập media và xử lý phụ đề đòi hỏi kết nối nhiều dạng dữ liệu: tệp đa phương tiện, dòng thời gian có thể chỉnh sửa, lời nói đã nhận dạng, các đoạn phụ đề theo thời gian và tệp đầu ra. Tôi tập trung đưa các bước này vào quy trình biên tập và xuất nội dung có thể sử dụng trong ứng dụng.
 
-Quy trình xuất nền là phần việc đã được ghi nhận; điều đó không đồng nghĩa mọi tình huống vòng đời nền trên Android đều đã được kiểm chứng cho môi trường thực tế. Trang này không đưa ra số liệu tốc độ, độ chính xác hay độ ổn định khi chưa có phép đo.
+## Kết quả kỹ thuật
+
+Phần lớn chức năng cốt lõi đã được triển khai, bao gồm ghi hình, biên tập, xử lý phụ đề và xuất media. Dự án thể hiện việc kết hợp Flutter, API media gốc của Android và công cụ nhận dạng giọng nói ngoại tuyến.

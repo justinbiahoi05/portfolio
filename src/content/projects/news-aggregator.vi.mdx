@@ -1,32 +1,70 @@
 ---
-title: News Aggregator
-slug: news-aggregator
-summary: Hệ thống tổng hợp tin theo chủ đề, sử dụng Java web, thu thập theo lịch và xử lý tác vụ nền.
-category: Web · Xử lý nền
-order: 6
-role: Phạm vi toàn dự án
-status: Đồ án học tập
-visual: news
-stack: [Java, Servlet/JSP, MySQL, Jsoup]
-externalUrl: https://github.com/justinbiahoi05/NewsAggregator-Project
-externalLabel: Xem mã nguồn
+{
+  "title": "News Aggregator",
+  "shortTitle": "News Aggregator",
+  "summary": "Trực tiếp phát triển ứng dụng Java Web từ đầu đến cuối: trích xuất tin tức, tổng hợp theo chủ đề, thu thập theo lịch, xử lý tác vụ nền và tích hợp cơ sở dữ liệu.",
+  "category": "Java Web · Xử lý dữ liệu",
+  "role": "Trực tiếp phát triển toàn bộ ứng dụng",
+  "cardHighlight": "Thu thập theo lịch & xử lý tác vụ nền",
+  "highlights": [
+    {
+      "title": "Kiến trúc Java Web",
+      "description": "Ứng dụng Servlet/JSP phân tách xử lý phía server với phần trình bày trang."
+    },
+    {
+      "title": "Tác vụ nền",
+      "description": "Thu thập tin tức được xử lý bằng các tác vụ nền của ứng dụng web."
+    },
+    {
+      "title": "Thu thập theo lịch",
+      "description": "Quy trình lập lịch cập nhật dữ liệu cho hệ thống tổng hợp tin."
+    },
+    {
+      "title": "Trích xuất & lưu trữ",
+      "description": "Jsoup trích xuất nội dung trang web; MySQL lưu dữ liệu ứng dụng."
+    }
+  ],
+  "externalLabel": "Xem trên GitHub",
+  "slug": "news-aggregator",
+  "visual": "news",
+  "stack": [
+    "Java",
+    "Servlet/JSP",
+    "MySQL",
+    "Jsoup"
+  ],
+  "externalUrl": "https://github.com/justinbiahoi05/NewsAggregator-Project"
+}
 ---
 
-## Thu thập tin ngoài vòng đời yêu cầu web
+## Tổng quan dự án
 
-News Aggregator là ứng dụng Java web tổng hợp tin tức theo chủ đề. Servlet/JSP đảm nhiệm lớp web, MySQL lưu dữ liệu, còn Jsoup trích xuất nội dung từ các trang nguồn.
+News Aggregator thu thập tin tức, tổ chức theo chủ đề và trình bày qua ứng dụng Java Web. Các tác vụ nền và lịch thu thập giúp quy trình lấy tin hoạt động tách biệt với các trang dành cho người đọc.
 
-## Cách tiếp cận kỹ thuật
+## Vai trò của tôi
 
-Repository mô tả cấu trúc MVC với hàng đợi công việc, các tiến trình xử lý nền và bộ lập lịch thu thập. Cách tổ chức này tách công việc thu thập khỏi luồng trả trang trực tiếp: lớp web trình bày dữ liệu đã lưu, trong khi các tác vụ nền tiếp tục thu thập và cập nhật nội dung.
+Tôi **trực tiếp phát triển toàn bộ ứng dụng**, bao gồm giao diện web, xử lý phía server, quy trình trích xuất dữ liệu và tích hợp cơ sở dữ liệu.
 
-## Chức năng của hệ thống
+## Đóng góp của tôi
 
-- Thu thập và trình bày tin tức theo chủ đề.
-- Thu thập nguồn tin theo lịch.
-- Xử lý các tác vụ thu thập ở nền.
-- Phân tích HTML bằng Jsoup và lưu dữ liệu có cấu trúc trong MySQL.
+- Phát triển ứng dụng Java Servlet/JSP.
+- Triển khai trích xuất dữ liệu web bằng Jsoup.
+- Xây dựng chức năng tổng hợp tin theo chủ đề.
+- Phát triển các tác vụ nền và quy trình thu thập theo lịch.
+- Tích hợp MySQL để lưu dữ liệu ứng dụng.
 
-## Phạm vi & giới hạn
+## Hướng triển khai kỹ thuật
 
-Các chức năng trên mô tả toàn bộ dự án; tài liệu được cung cấp chưa phân chia đóng góp cá nhân theo mô-đun. Trang này không đưa ra cam kết về quy mô thu thập, quyền sử dụng nội dung của nhà xuất bản, độ mới dữ liệu hay lưu lượng thực tế. Số lượng nguồn tin được lược khỏi phần mô tả vì các tài liệu trong repository chưa thống nhất về chi tiết này.
+Servlet xử lý yêu cầu phía server; JSP đảm nhiệm trình bày trang. Jsoup hỗ trợ trích xuất thông tin có cấu trúc từ các trang nguồn.
+
+Quy trình thu thập sử dụng tác vụ nền và cơ chế lập lịch. Dữ liệu trích xuất được lưu vào MySQL, sau đó cung cấp cho ứng dụng web để người đọc duyệt tin theo chủ đề.
+
+## Tách biệt thu thập và trình bày
+
+Thu thập tin mới và đọc tin là hai nhu cầu khác nhau. Xử lý thu thập bằng tác vụ nền giúp tách việc lấy nội dung mới khỏi luồng yêu cầu hiển thị những tin đã lưu.
+
+Đây là trọng tâm kỹ thuật của dự án: phối hợp trích xuất web, công việc theo lịch, lưu trữ dữ liệu và giao diện dựng phía server trong một ứng dụng Java.
+
+## Kết quả kỹ thuật
+
+Ứng dụng kết nối đầy đủ quy trình từ trích xuất trang nguồn đến lưu trữ, tổ chức tin tức và trình bày cho người đọc. Tôi trực tiếp triển khai toàn bộ phần mềm từ đầu đến cuối.

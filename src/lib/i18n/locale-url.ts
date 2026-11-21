@@ -4,6 +4,10 @@ export function localizedPath(locale: Locale, path = "") {
   return `/${locale}${path === "/" ? "" : path}`;
 }
 
+export function projectPath(locale: Locale, slug?: string) {
+  return localizedPath(locale, slug ? `/projects/${slug}` : "/projects");
+}
+
 // Unknown or retired routes switch to home rather than a broken destination.
 export function switchLocalePath(
   pathname: string,

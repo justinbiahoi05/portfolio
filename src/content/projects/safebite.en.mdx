@@ -1,27 +1,71 @@
 ---
-title: SafeBite
-slug: safebite
-summary: A Flutter project exploring food-label scanning and AI-assisted ingredient analysis, with online services and local model components.
-category: Mobile · OCR · AI
-order: 7
-role: Team system; individual scope unconfirmed
-status: In development
-visual: scan
-stack: [Flutter, ML Kit, OCR, Firebase, TFLite, AI]
-externalUrl: https://github.com/justinbiahoi05/SafeBite
-externalLabel: Explore repository
+{
+  "title": "SafeBite",
+  "shortTitle": "SafeBite",
+  "summary": "Led the team and independently implemented the software, covering AI integration, the Flutter application, user interfaces, and application testing.",
+  "category": "AI integration · Mobile",
+  "role": "Team Lead & Sole Software Developer",
+  "cardHighlight": "AI integration & complete software implementation",
+  "highlights": [
+    {
+      "title": "AI integration",
+      "description": "Image-based ingredient extraction and analysis, with local TFLite ingredient classification available as a fallback."
+    },
+    {
+      "title": "Mobile application development",
+      "description": "Flutter application connecting camera and gallery input with analysis, authentication, and history."
+    },
+    {
+      "title": "UI engineering",
+      "description": "Implemented the scanning, analysis, and supporting application interfaces."
+    },
+    {
+      "title": "Testing & validation",
+      "description": "Personally handled application testing alongside implementation."
+    }
+  ],
+  "externalLabel": "View on GitHub",
+  "slug": "safebite",
+  "visual": "scan",
+  "stack": [
+    "Flutter",
+    "ML Kit",
+    "OCR",
+    "Firebase",
+    "TFLite",
+    "AI"
+  ],
+  "externalUrl": "https://github.com/justinbiahoi05/SafeBite"
+}
 ---
 
-## Making food-label information easier to explore
+## Project overview
 
-SafeBite explores camera and gallery-based food-label analysis in Flutter. The repository contains scanning flows, Firebase authentication and history services, analysis views, an ML Kit OCR service, and local TFLite inference components.
+SafeBite is a Flutter application for exploring food-label information through image input and AI-assisted ingredient analysis. The application includes camera and gallery scanning, analysis screens, and Firebase-backed authentication and history.
 
-## What is implemented in source
+## My role
 
-The active online flow uses Groq-based extraction and analysis. A local model-loading and inference service is also present, alongside the ML Kit OCR service. This is more specific than describing every scan as fully offline: the repository includes different processing paths with different dependencies.
+I served as **Team Lead & Sole Software Developer**. This was a team project: I led the team and independently implemented the software application. Sole software implementation describes my development responsibility within that team.
 
-## Development boundaries
+## My contributions
 
-The README includes a semester work plan; planned items should not be read as completed functionality. The separate backend and documentation directories contain placeholders, rather than a finished additional backend or a full report.
+- Implemented and integrated AI functionality.
+- Developed the Flutter mobile application.
+- Built the user interfaces.
+- Handled application testing.
 
-My exact personal deliverables are not confirmed by the available source material, so these are described as team-system capabilities. No model-accuracy or medical-validation claim is made. AI-generated ingredient information is not presented as a medical recommendation or a guarantee of food safety.
+## Technical approach
+
+The active scanning workflow sends image input to a remote service for ingredient extraction. Analysis uses an online AI path, while a local TFLite classifier provides a fallback for ingredient classification when connectivity is unavailable.
+
+The application also contains an ML Kit OCR service. OCR, remote extraction, and local classification are distinct components; the complete image-to-analysis workflow is not entirely offline.
+
+Firebase supports authentication and stored history, connecting the analysis experience to the user's application data.
+
+## Software ownership
+
+My implementation covered the mobile application and its AI integrations, together with interface development and testing. Team leadership and sole software implementation were both part of my role, while the project itself remained a team effort.
+
+## Engineering outcome and boundaries
+
+SafeBite brings image input, AI services, local inference, and persistent user data into one mobile workflow. Its ingredient analysis is informational; it does not establish medical conclusions or guarantee food safety.
