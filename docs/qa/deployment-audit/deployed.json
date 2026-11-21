@@ -1,0 +1,2208 @@
+{
+  "origin": "https://danghoanghuy-portfolio.vercel.app",
+  "checkedAt": "2026-11-21T06:13:23.961Z",
+  "root": {
+    "status": 308,
+    "location": "/en"
+  },
+  "routes": [
+    {
+      "route": "/en",
+      "status": 200,
+      "lang": "en",
+      "title": "Software Engineering Student & Developer - Dang Hoang Huy",
+      "description": "I'm Huy, a Software Engineering student at DUT. I build practical software across networking, mobile applications, multimedia systems, and AI-integrated solutions.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "locale": "en_US",
+        "description": "I'm Huy, a Software Engineering student at DUT. I build practical software across networking, mobile applications, multimedia systems, and AI-integrated solutions."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "description": "I'm Huy, a Software Engineering student at DUT. I build practical software across networking, mobile applications, multimedia systems, and AI-integrated solutions."
+      }
+    },
+    {
+      "route": "/en/about",
+      "status": 200,
+      "lang": "en",
+      "title": "About - Dang Hoang Huy",
+      "description": "I'm Dang Hoang Huy, a Software Engineering student at The University of Danang - University of Science and Technology. I like turning technical ideas into applications people can actually use.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/about",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/about",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/about",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/about"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/about",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "locale": "en_US",
+        "description": "I'm Dang Hoang Huy, a Software Engineering student at The University of Danang - University of Science and Technology. I like turning technical ideas into applications people can actually use."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "description": "I'm Dang Hoang Huy, a Software Engineering student at The University of Danang - University of Science and Technology. I like turning technical ideas into applications people can actually use."
+      }
+    },
+    {
+      "route": "/en/projects",
+      "status": 200,
+      "lang": "en",
+      "title": "Projects - Dang Hoang Huy",
+      "description": "Seven projects across networking, multimedia systems, AI integration, and connected hardware. Explore the systems, my role, and the engineering behind them.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "locale": "en_US",
+        "description": "Seven projects across networking, multimedia systems, AI integration, and connected hardware. Explore the systems, my role, and the engineering behind them."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "description": "Seven projects across networking, multimedia systems, AI integration, and connected hardware. Explore the systems, my role, and the engineering behind them."
+      }
+    },
+    {
+      "route": "/en/contact",
+      "status": 200,
+      "lang": "en",
+      "title": "Contact - Dang Hoang Huy",
+      "description": "Have an internship opportunity, an engineering role, or a project worth discussing? I'd be happy to hear from you.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/contact",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/contact",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/contact",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/contact"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/contact",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "locale": "en_US",
+        "description": "Have an internship opportunity, an engineering role, or a project worth discussing? I'd be happy to hear from you."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "description": "Have an internship opportunity, an engineering role, or a project worth discussing? I'd be happy to hear from you."
+      }
+    },
+    {
+      "route": "/en/resume",
+      "status": 200,
+      "lang": "en",
+      "title": "Resume - Dang Hoang Huy",
+      "description": "Education, technical skills, and project experience in one document.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/resume",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/resume",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/resume",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/resume"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/resume",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "locale": "en_US",
+        "description": "Education, technical skills, and project experience in one document."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "description": "Education, technical skills, and project experience in one document."
+      }
+    },
+    {
+      "route": "/en/legal",
+      "status": 200,
+      "lang": "en",
+      "title": "Credits & licenses - Dang Hoang Huy",
+      "description": "Original portfolio design and writing for Dang Hoang Huy. Built upon the MIT-licensed Paperframe codebase.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/legal",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/legal",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/legal",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/legal"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/legal",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "locale": "en_US",
+        "description": "Original portfolio design and writing for Dang Hoang Huy. Built upon the MIT-licensed Paperframe codebase."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "description": "Original portfolio design and writing for Dang Hoang Huy. Built upon the MIT-licensed Paperframe codebase."
+      }
+    },
+    {
+      "route": "/en/projects/vnc-viewer",
+      "status": 200,
+      "lang": "en",
+      "title": "VNC Viewer - Remote Desktop Application - Dang Hoang Huy",
+      "description": "Contributed to a published Android remote desktop application, implementing VNC connectivity, interfaces, and remote-control interactions.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/vnc-viewer",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/vnc-viewer",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/vnc-viewer",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/vnc-viewer"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/vnc-viewer",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "locale": "en_US",
+        "description": "Contributed to a published Android remote desktop application, implementing VNC connectivity, interfaces, and remote-control interactions."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "description": "Contributed to a published Android remote desktop application, implementing VNC connectivity, interfaces, and remote-control interactions."
+      }
+    },
+    {
+      "route": "/en/projects/3hrecorder",
+      "status": 200,
+      "lang": "en",
+      "title": "3HRecorder - Screen Recorder & Media Editor - Dang Hoang Huy",
+      "description": "Led the team and developed major recording and editing capabilities, with a technical focus on multimedia processing and offline AI subtitle workflows.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/3hrecorder",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/3hrecorder",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/3hrecorder",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/3hrecorder"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/3hrecorder",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "locale": "en_US",
+        "description": "Led the team and developed major recording and editing capabilities, with a technical focus on multimedia processing and offline AI subtitle workflows."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "description": "Led the team and developed major recording and editing capabilities, with a technical focus on multimedia processing and offline AI subtitle workflows."
+      }
+    },
+    {
+      "route": "/en/projects/file-storage",
+      "status": 200,
+      "lang": "en",
+      "title": "File Storage & Sharing System - Dang Hoang Huy",
+      "description": "Implemented all software for a team-based academic project: a multithreaded TCP client-server system with shared workspaces, file versioning, and locking.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/file-storage",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/file-storage",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/file-storage",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/file-storage"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/file-storage",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "locale": "en_US",
+        "description": "Implemented all software for a team-based academic project: a multithreaded TCP client-server system with shared workspaces, file versioning, and locking."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "description": "Implemented all software for a team-based academic project: a multithreaded TCP client-server system with shared workspaces, file versioning, and locking."
+      }
+    },
+    {
+      "route": "/en/projects/smart-trash",
+      "status": 200,
+      "lang": "en",
+      "title": "Smart Trash - AI-Powered Waste Sorting - Dang Hoang Huy",
+      "description": "Led the team and developed ESP32/ESP32-CAM components, hardware integration, YOLO-based recognition, and server functionality for camera-assisted waste sorting.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-trash",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-trash",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-trash",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-trash"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-trash",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "locale": "en_US",
+        "description": "Led the team and developed ESP32/ESP32-CAM components, hardware integration, YOLO-based recognition, and server functionality for camera-assisted waste sorting."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "description": "Led the team and developed ESP32/ESP32-CAM components, hardware integration, YOLO-based recognition, and server functionality for camera-assisted waste sorting."
+      }
+    },
+    {
+      "route": "/en/projects/smart-farm",
+      "status": 200,
+      "lang": "en",
+      "title": "Smart Farm - AIoT Monitoring System - Dang Hoang Huy",
+      "description": "Led the team and developed ESP32-CAM, YOLO-based AI recognition, and server components for a connected smart farming system.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-farm",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-farm",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-farm",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-farm"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-farm",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "locale": "en_US",
+        "description": "Led the team and developed ESP32-CAM, YOLO-based AI recognition, and server components for a connected smart farming system."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "description": "Led the team and developed ESP32-CAM, YOLO-based AI recognition, and server components for a connected smart farming system."
+      }
+    },
+    {
+      "route": "/en/projects/news-aggregator",
+      "status": 200,
+      "lang": "en",
+      "title": "News Aggregator - Dang Hoang Huy",
+      "description": "Developed a Java web application end to end, including news extraction, topic-based aggregation, scheduled crawling, background workers, and database integration.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/news-aggregator",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/news-aggregator",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/news-aggregator",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/news-aggregator"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/news-aggregator",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "locale": "en_US",
+        "description": "Developed a Java web application end to end, including news extraction, topic-based aggregation, scheduled crawling, background workers, and database integration."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "description": "Developed a Java web application end to end, including news extraction, topic-based aggregation, scheduled crawling, background workers, and database integration."
+      }
+    },
+    {
+      "route": "/en/projects/safebite",
+      "status": 200,
+      "lang": "en",
+      "title": "SafeBite - Dang Hoang Huy",
+      "description": "Led the team and independently implemented the software, covering AI integration, the Flutter application, user interfaces, and application testing.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/safebite",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/safebite",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/safebite",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/safebite"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/safebite",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "locale": "en_US",
+        "description": "Led the team and independently implemented the software, covering AI integration, the Flutter application, user interfaces, and application testing."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+        "description": "Led the team and independently implemented the software, covering AI integration, the Flutter application, user interfaces, and application testing."
+      }
+    },
+    {
+      "route": "/vi",
+      "status": 200,
+      "lang": "vi",
+      "title": "Sinh viên Kỹ thuật phần mềm & Lập trình viên - Dang Hoang Huy",
+      "description": "Mình là Huy, sinh viên Kỹ thuật phần mềm tại Đại học Bách khoa Đà Nẵng. Mình xây dựng phần mềm trong nhiều lĩnh vực: mạng máy tính, ứng dụng di động, xử lý đa phương tiện và tích hợp AI.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "locale": "vi_VN",
+        "description": "Mình là Huy, sinh viên Kỹ thuật phần mềm tại Đại học Bách khoa Đà Nẵng. Mình xây dựng phần mềm trong nhiều lĩnh vực: mạng máy tính, ứng dụng di động, xử lý đa phương tiện và tích hợp AI."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "description": "Mình là Huy, sinh viên Kỹ thuật phần mềm tại Đại học Bách khoa Đà Nẵng. Mình xây dựng phần mềm trong nhiều lĩnh vực: mạng máy tính, ứng dụng di động, xử lý đa phương tiện và tích hợp AI."
+      }
+    },
+    {
+      "route": "/vi/about",
+      "status": 200,
+      "lang": "vi",
+      "title": "Giới thiệu - Dang Hoang Huy",
+      "description": "Mình là Đặng Hoàng Huy, sinh viên ngành Kỹ thuật phần mềm tại Trường Đại học Bách khoa - Đại học Đà Nẵng. Mình quan tâm đến việc biến ý tưởng kỹ thuật thành những ứng dụng có thể sử dụng trong thực tế.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/about",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/about",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/about",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/about"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/about",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "locale": "vi_VN",
+        "description": "Mình là Đặng Hoàng Huy, sinh viên ngành Kỹ thuật phần mềm tại Trường Đại học Bách khoa - Đại học Đà Nẵng. Mình quan tâm đến việc biến ý tưởng kỹ thuật thành những ứng dụng có thể sử dụng trong thực tế."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "description": "Mình là Đặng Hoàng Huy, sinh viên ngành Kỹ thuật phần mềm tại Trường Đại học Bách khoa - Đại học Đà Nẵng. Mình quan tâm đến việc biến ý tưởng kỹ thuật thành những ứng dụng có thể sử dụng trong thực tế."
+      }
+    },
+    {
+      "route": "/vi/projects",
+      "status": 200,
+      "lang": "vi",
+      "title": "Dự án - Dang Hoang Huy",
+      "description": "Bảy dự án về mạng máy tính, xử lý đa phương tiện, tích hợp AI và thiết bị kết nối. Khám phá cách các hệ thống được xây dựng, vai trò của tôi và những điểm nổi bật về kỹ thuật.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "locale": "vi_VN",
+        "description": "Bảy dự án về mạng máy tính, xử lý đa phương tiện, tích hợp AI và thiết bị kết nối. Khám phá cách các hệ thống được xây dựng, vai trò của tôi và những điểm nổi bật về kỹ thuật."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "description": "Bảy dự án về mạng máy tính, xử lý đa phương tiện, tích hợp AI và thiết bị kết nối. Khám phá cách các hệ thống được xây dựng, vai trò của tôi và những điểm nổi bật về kỹ thuật."
+      }
+    },
+    {
+      "route": "/vi/contact",
+      "status": 200,
+      "lang": "vi",
+      "title": "Liên hệ - Dang Hoang Huy",
+      "description": "Nếu bạn có cơ hội thực tập, vị trí kỹ thuật phần mềm hoặc một dự án muốn trao đổi, mình rất sẵn lòng lắng nghe.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/contact",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/contact",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/contact",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/contact"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/contact",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "locale": "vi_VN",
+        "description": "Nếu bạn có cơ hội thực tập, vị trí kỹ thuật phần mềm hoặc một dự án muốn trao đổi, mình rất sẵn lòng lắng nghe."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "description": "Nếu bạn có cơ hội thực tập, vị trí kỹ thuật phần mềm hoặc một dự án muốn trao đổi, mình rất sẵn lòng lắng nghe."
+      }
+    },
+    {
+      "route": "/vi/resume",
+      "status": 200,
+      "lang": "vi",
+      "title": "CV - Dang Hoang Huy",
+      "description": "Thông tin học vấn, kỹ năng và kinh nghiệm dự án được tổng hợp trong CV.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/resume",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/resume",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/resume",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/resume"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/resume",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "locale": "vi_VN",
+        "description": "Thông tin học vấn, kỹ năng và kinh nghiệm dự án được tổng hợp trong CV."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "description": "Thông tin học vấn, kỹ năng và kinh nghiệm dự án được tổng hợp trong CV."
+      }
+    },
+    {
+      "route": "/vi/legal",
+      "status": 200,
+      "lang": "vi",
+      "title": "Ghi nhận & giấy phép - Dang Hoang Huy",
+      "description": "Thiết kế và nội dung portfolio dành cho Đặng Hoàng Huy, phát triển từ mã nguồn Paperframe theo giấy phép MIT.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/legal",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/legal",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/legal",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/legal"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/legal",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "locale": "vi_VN",
+        "description": "Thiết kế và nội dung portfolio dành cho Đặng Hoàng Huy, phát triển từ mã nguồn Paperframe theo giấy phép MIT."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "description": "Thiết kế và nội dung portfolio dành cho Đặng Hoàng Huy, phát triển từ mã nguồn Paperframe theo giấy phép MIT."
+      }
+    },
+    {
+      "route": "/vi/projects/vnc-viewer",
+      "status": 200,
+      "lang": "vi",
+      "title": "VNC Viewer - Ứng dụng điều khiển máy tính từ xa - Dang Hoang Huy",
+      "description": "Tham gia phát triển ứng dụng điều khiển máy tính từ xa trên Android, tập trung vào kết nối VNC, xây dựng giao diện và cải thiện trải nghiệm điều khiển.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/vnc-viewer",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/vnc-viewer",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/vnc-viewer",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/vnc-viewer"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/vnc-viewer",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "locale": "vi_VN",
+        "description": "Tham gia phát triển ứng dụng điều khiển máy tính từ xa trên Android, tập trung vào kết nối VNC, xây dựng giao diện và cải thiện trải nghiệm điều khiển."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "description": "Tham gia phát triển ứng dụng điều khiển máy tính từ xa trên Android, tập trung vào kết nối VNC, xây dựng giao diện và cải thiện trải nghiệm điều khiển."
+      }
+    },
+    {
+      "route": "/vi/projects/3hrecorder",
+      "status": 200,
+      "lang": "vi",
+      "title": "3HRecorder - Ghi màn hình & chỉnh sửa đa phương tiện - Dang Hoang Huy",
+      "description": "Dẫn dắt nhóm và trực tiếp phát triển các chức năng ghi hình, biên tập media; tập trung vào xử lý đa phương tiện và quy trình phụ đề AI ngoại tuyến.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/3hrecorder",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/3hrecorder",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/3hrecorder",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/3hrecorder"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/3hrecorder",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "locale": "vi_VN",
+        "description": "Dẫn dắt nhóm và trực tiếp phát triển các chức năng ghi hình, biên tập media; tập trung vào xử lý đa phương tiện và quy trình phụ đề AI ngoại tuyến."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "description": "Dẫn dắt nhóm và trực tiếp phát triển các chức năng ghi hình, biên tập media; tập trung vào xử lý đa phương tiện và quy trình phụ đề AI ngoại tuyến."
+      }
+    },
+    {
+      "route": "/vi/projects/file-storage",
+      "status": 200,
+      "lang": "vi",
+      "title": "Hệ thống lưu trữ & chia sẻ tệp - Dang Hoang Huy",
+      "description": "Đảm nhiệm toàn bộ phần mềm trong đồ án nhóm: hệ thống TCP client-server đa luồng với không gian làm việc chung, quản lý phiên bản và khóa tệp.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/file-storage",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/file-storage",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/file-storage",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/file-storage"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/file-storage",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "locale": "vi_VN",
+        "description": "Đảm nhiệm toàn bộ phần mềm trong đồ án nhóm: hệ thống TCP client-server đa luồng với không gian làm việc chung, quản lý phiên bản và khóa tệp."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "description": "Đảm nhiệm toàn bộ phần mềm trong đồ án nhóm: hệ thống TCP client-server đa luồng với không gian làm việc chung, quản lý phiên bản và khóa tệp."
+      }
+    },
+    {
+      "route": "/vi/projects/smart-trash",
+      "status": 200,
+      "lang": "vi",
+      "title": "Smart Trash - Phân loại rác bằng AI - Dang Hoang Huy",
+      "description": "Dẫn dắt nhóm, trực tiếp phát triển ESP32, ESP32-CAM, tích hợp phần cứng, nhận diện bằng YOLO và xử lý phía server cho hệ thống phân loại rác qua camera.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-trash",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-trash",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-trash",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-trash"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-trash",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "locale": "vi_VN",
+        "description": "Dẫn dắt nhóm, trực tiếp phát triển ESP32, ESP32-CAM, tích hợp phần cứng, nhận diện bằng YOLO và xử lý phía server cho hệ thống phân loại rác qua camera."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "description": "Dẫn dắt nhóm, trực tiếp phát triển ESP32, ESP32-CAM, tích hợp phần cứng, nhận diện bằng YOLO và xử lý phía server cho hệ thống phân loại rác qua camera."
+      }
+    },
+    {
+      "route": "/vi/projects/smart-farm",
+      "status": 200,
+      "lang": "vi",
+      "title": "Smart Farm - Hệ thống giám sát nông nghiệp AIoT - Dang Hoang Huy",
+      "description": "Dẫn dắt nhóm, trực tiếp phát triển ESP32-CAM, nhận diện AI dựa trên YOLO và các thành phần server cho hệ thống nông nghiệp thông minh.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-farm",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-farm",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-farm",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-farm"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-farm",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "locale": "vi_VN",
+        "description": "Dẫn dắt nhóm, trực tiếp phát triển ESP32-CAM, nhận diện AI dựa trên YOLO và các thành phần server cho hệ thống nông nghiệp thông minh."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "description": "Dẫn dắt nhóm, trực tiếp phát triển ESP32-CAM, nhận diện AI dựa trên YOLO và các thành phần server cho hệ thống nông nghiệp thông minh."
+      }
+    },
+    {
+      "route": "/vi/projects/news-aggregator",
+      "status": 200,
+      "lang": "vi",
+      "title": "News Aggregator - Dang Hoang Huy",
+      "description": "Trực tiếp phát triển ứng dụng Java Web từ đầu đến cuối: trích xuất tin tức, tổng hợp theo chủ đề, thu thập theo lịch, xử lý tác vụ nền và tích hợp cơ sở dữ liệu.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/news-aggregator",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/news-aggregator",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/news-aggregator",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/news-aggregator"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/news-aggregator",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "locale": "vi_VN",
+        "description": "Trực tiếp phát triển ứng dụng Java Web từ đầu đến cuối: trích xuất tin tức, tổng hợp theo chủ đề, thu thập theo lịch, xử lý tác vụ nền và tích hợp cơ sở dữ liệu."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "description": "Trực tiếp phát triển ứng dụng Java Web từ đầu đến cuối: trích xuất tin tức, tổng hợp theo chủ đề, thu thập theo lịch, xử lý tác vụ nền và tích hợp cơ sở dữ liệu."
+      }
+    },
+    {
+      "route": "/vi/projects/safebite",
+      "status": 200,
+      "lang": "vi",
+      "title": "SafeBite - Dang Hoang Huy",
+      "description": "Dẫn dắt nhóm và trực tiếp đảm nhiệm toàn bộ phần mềm, từ tích hợp AI, phát triển ứng dụng Flutter, xây dựng giao diện đến kiểm thử ứng dụng.",
+      "canonical": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/safebite",
+      "hreflang": {
+        "en": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/safebite",
+        "vi": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/safebite",
+        "x-default": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/safebite"
+      },
+      "og": {
+        "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/safebite",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "locale": "vi_VN",
+        "description": "Dẫn dắt nhóm và trực tiếp đảm nhiệm toàn bộ phần mềm, từ tích hợp AI, phát triển ứng dụng Flutter, xây dựng giao diện đến kiểm thử ứng dụng."
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "image": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+        "description": "Dẫn dắt nhóm và trực tiếp đảm nhiệm toàn bộ phần mềm, từ tích hợp AI, phát triển ứng dụng Flutter, xây dựng giao diện đến kiểm thử ứng dụng."
+      }
+    }
+  ],
+  "sitemap": {
+    "status": 200,
+    "urls": [
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/about",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/about",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/contact",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/contact",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/resume",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/resume",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/legal",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/legal",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/vnc-viewer",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/vnc-viewer",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/3hrecorder",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/3hrecorder",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/file-storage",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/file-storage",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-trash",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-trash",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-farm",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-farm",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/news-aggregator",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/news-aggregator",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/safebite",
+      "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/safebite"
+    ],
+    "alternates": [
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/about"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/about"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/about"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/about"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/about"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/about"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/contact"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/contact"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/contact"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/contact"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/contact"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/contact"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/resume"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/resume"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/resume"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/resume"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/resume"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/resume"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/legal"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/legal"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/legal"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/legal"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/legal"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/legal"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/vnc-viewer"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/vnc-viewer"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/vnc-viewer"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/vnc-viewer"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/vnc-viewer"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/vnc-viewer"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/3hrecorder"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/3hrecorder"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/3hrecorder"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/3hrecorder"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/3hrecorder"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/3hrecorder"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/file-storage"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/file-storage"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/file-storage"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/file-storage"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/file-storage"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/file-storage"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-trash"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-trash"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-trash"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-trash"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-trash"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-trash"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-farm"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-farm"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-farm"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-farm"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-farm"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-farm"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/news-aggregator"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/news-aggregator"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/news-aggregator"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/news-aggregator"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/news-aggregator"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/news-aggregator"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/safebite"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/safebite"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/safebite"
+      },
+      {
+        "language": "en",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/safebite"
+      },
+      {
+        "language": "vi",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/safebite"
+      },
+      {
+        "language": "x-default",
+        "href": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/safebite"
+      }
+    ]
+  },
+  "robots": {
+    "status": 200,
+    "text": "User-Agent: *\nAllow: /\n\nSitemap: https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/sitemap.xml\n"
+  },
+  "pdf": {
+    "status": 200,
+    "type": "application/pdf",
+    "signature": "%PDF-",
+    "sha256": "935b242bfca9ebc60fef263308fde75b79b0b0940dbb96b3855a18cea4df4d52",
+    "matchesLocal": true
+  },
+  "internal": [
+    {
+      "path": "/en",
+      "status": 200
+    },
+    {
+      "path": "/en/about",
+      "status": 200
+    },
+    {
+      "path": "/en/projects",
+      "status": 200
+    },
+    {
+      "path": "/en/contact",
+      "status": 200
+    },
+    {
+      "path": "/vi",
+      "status": 200
+    },
+    {
+      "path": "/en/resume",
+      "status": 200
+    },
+    {
+      "path": "/resume.pdf",
+      "status": 200
+    },
+    {
+      "path": "/en/projects/vnc-viewer",
+      "status": 200
+    },
+    {
+      "path": "/en/projects/3hrecorder",
+      "status": 200
+    },
+    {
+      "path": "/en/projects/file-storage",
+      "status": 200
+    },
+    {
+      "path": "/en/projects/smart-trash",
+      "status": 200
+    },
+    {
+      "path": "/en/legal",
+      "status": 200
+    },
+    {
+      "path": "/vi/about",
+      "status": 200
+    },
+    {
+      "path": "/vi/projects",
+      "status": 200
+    },
+    {
+      "path": "/en/projects/smart-farm",
+      "status": 200
+    },
+    {
+      "path": "/en/projects/news-aggregator",
+      "status": 200
+    },
+    {
+      "path": "/en/projects/safebite",
+      "status": 200
+    },
+    {
+      "path": "/vi/contact",
+      "status": 200
+    },
+    {
+      "path": "/vi/resume",
+      "status": 200
+    },
+    {
+      "path": "/vi/legal",
+      "status": 200
+    },
+    {
+      "path": "/LICENSE.txt",
+      "status": 200
+    },
+    {
+      "path": "/fonts/manrope-OFL.txt",
+      "status": 200
+    },
+    {
+      "path": "/fonts/newsreader-OFL.txt",
+      "status": 200
+    },
+    {
+      "path": "/vi/projects/vnc-viewer",
+      "status": 200
+    },
+    {
+      "path": "/vi/projects/3hrecorder",
+      "status": 200
+    },
+    {
+      "path": "/vi/projects/file-storage",
+      "status": 200
+    },
+    {
+      "path": "/vi/projects/smart-trash",
+      "status": 200
+    },
+    {
+      "path": "/vi/projects/smart-farm",
+      "status": 200
+    },
+    {
+      "path": "/vi/projects/news-aggregator",
+      "status": 200
+    },
+    {
+      "path": "/vi/projects/safebite",
+      "status": 200
+    }
+  ],
+  "notFound": [
+    {
+      "path": "/en/audit-missing-page",
+      "status": 404,
+      "lang": "",
+      "noindex": "noindex"
+    },
+    {
+      "path": "/vi/audit-missing-page",
+      "status": 404,
+      "lang": "",
+      "noindex": "noindex"
+    },
+    {
+      "path": "/en/projects/audit-missing-project",
+      "status": 404,
+      "lang": "",
+      "noindex": "noindex"
+    },
+    {
+      "path": "/vi/projects/audit-missing-project",
+      "status": 404,
+      "lang": "",
+      "noindex": "noindex"
+    },
+    {
+      "path": "/zh",
+      "status": 404,
+      "lang": "en",
+      "noindex": "noindex"
+    },
+    {
+      "path": "/en/articles",
+      "status": 404,
+      "lang": "",
+      "noindex": "noindex"
+    },
+    {
+      "path": "/en/services",
+      "status": 404,
+      "lang": "",
+      "noindex": "noindex"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://danghoanghuy-portfolio.vercel.app/en/opengraph-image",
+      "status": 500,
+      "width": null,
+      "height": null
+    },
+    {
+      "url": "https://danghoanghuy-portfolio.vercel.app/vi/opengraph-image",
+      "status": 500,
+      "width": null,
+      "height": null
+    },
+    {
+      "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+      "status": 500,
+      "width": null,
+      "height": null
+    },
+    {
+      "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+      "status": 500,
+      "width": null,
+      "height": null
+    }
+  ],
+  "external": [
+    {
+      "url": "https://github.com/justinbiahoi05",
+      "status": 200,
+      "finalUrl": "https://github.com/justinbiahoi05"
+    },
+    {
+      "url": "https://github.com/justinbiahoi05/portfolio",
+      "status": 404,
+      "finalUrl": "https://github.com/justinbiahoi05/portfolio"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=org.termuxstudio.vncviewer",
+      "status": 200,
+      "finalUrl": "https://play.google.com/store/apps/details?id=org.termuxstudio.vncviewer"
+    },
+    {
+      "url": "https://github.com/duyhoang17930/XRecorder",
+      "status": 200,
+      "finalUrl": "https://github.com/duyhoang17930/XRecorder"
+    },
+    {
+      "url": "https://github.com/justinbiahoi05/file-storage-socket",
+      "status": 200,
+      "finalUrl": "https://github.com/justinbiahoi05/file-storage-socket"
+    },
+    {
+      "url": "https://github.com/justinbiahoi05/Smart_Trash",
+      "status": 200,
+      "finalUrl": "https://github.com/justinbiahoi05/Smart_Trash"
+    },
+    {
+      "url": "https://github.com/phanpdat/smart_farm",
+      "status": 200,
+      "finalUrl": "https://github.com/phanpdat/smart_farm"
+    },
+    {
+      "url": "https://github.com/justinbiahoi05/NewsAggregator-Project",
+      "status": 200,
+      "finalUrl": "https://github.com/justinbiahoi05/NewsAggregator-Project"
+    },
+    {
+      "url": "https://github.com/justinbiahoi05/SafeBite",
+      "status": 200,
+      "finalUrl": "https://github.com/justinbiahoi05/SafeBite"
+    }
+  ],
+  "secretScan": {
+    "patterns": [
+      "private-key",
+      "github-token",
+      "aws-access-key",
+      "openai-project-key"
+    ],
+    "scriptsChecked": 15,
+    "findings": []
+  },
+  "exposure": [
+    {
+      "path": "/.env",
+      "status": 404
+    },
+    {
+      "path": "/.env.local",
+      "status": 404
+    },
+    {
+      "path": "/.git/config",
+      "status": 404
+    },
+    {
+      "path": "/docs/personal/image.png",
+      "status": 404
+    }
+  ],
+  "issues": [
+    {
+      "route": "/en",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en"
+    },
+    {
+      "route": "/en",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en"
+    },
+    {
+      "route": "/en",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi"
+    },
+    {
+      "route": "/en",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en"
+    },
+    {
+      "route": "/en",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en"
+    },
+    {
+      "route": "/en",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/about",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/about"
+    },
+    {
+      "route": "/en/about",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/about"
+    },
+    {
+      "route": "/en/about",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/about"
+    },
+    {
+      "route": "/en/about",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/about"
+    },
+    {
+      "route": "/en/about",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/about"
+    },
+    {
+      "route": "/en/about",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/about",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/projects",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects"
+    },
+    {
+      "route": "/en/projects",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects"
+    },
+    {
+      "route": "/en/projects",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects"
+    },
+    {
+      "route": "/en/projects",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects"
+    },
+    {
+      "route": "/en/projects",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects"
+    },
+    {
+      "route": "/en/projects",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/projects",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/contact",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/contact"
+    },
+    {
+      "route": "/en/contact",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/contact"
+    },
+    {
+      "route": "/en/contact",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/contact"
+    },
+    {
+      "route": "/en/contact",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/contact"
+    },
+    {
+      "route": "/en/contact",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/contact"
+    },
+    {
+      "route": "/en/contact",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/contact",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/resume",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/resume"
+    },
+    {
+      "route": "/en/resume",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/resume"
+    },
+    {
+      "route": "/en/resume",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/resume"
+    },
+    {
+      "route": "/en/resume",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/resume"
+    },
+    {
+      "route": "/en/resume",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/resume"
+    },
+    {
+      "route": "/en/resume",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/resume",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/legal",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/legal"
+    },
+    {
+      "route": "/en/legal",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/legal"
+    },
+    {
+      "route": "/en/legal",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/legal"
+    },
+    {
+      "route": "/en/legal",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/legal"
+    },
+    {
+      "route": "/en/legal",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/legal"
+    },
+    {
+      "route": "/en/legal",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/legal",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/projects/vnc-viewer",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/vnc-viewer"
+    },
+    {
+      "route": "/en/projects/vnc-viewer",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/vnc-viewer"
+    },
+    {
+      "route": "/en/projects/vnc-viewer",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/vnc-viewer"
+    },
+    {
+      "route": "/en/projects/vnc-viewer",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/vnc-viewer"
+    },
+    {
+      "route": "/en/projects/vnc-viewer",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/vnc-viewer"
+    },
+    {
+      "route": "/en/projects/vnc-viewer",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/projects/vnc-viewer",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/projects/3hrecorder",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/3hrecorder"
+    },
+    {
+      "route": "/en/projects/3hrecorder",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/3hrecorder"
+    },
+    {
+      "route": "/en/projects/3hrecorder",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/3hrecorder"
+    },
+    {
+      "route": "/en/projects/3hrecorder",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/3hrecorder"
+    },
+    {
+      "route": "/en/projects/3hrecorder",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/3hrecorder"
+    },
+    {
+      "route": "/en/projects/3hrecorder",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/projects/3hrecorder",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/projects/file-storage",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/file-storage"
+    },
+    {
+      "route": "/en/projects/file-storage",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/file-storage"
+    },
+    {
+      "route": "/en/projects/file-storage",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/file-storage"
+    },
+    {
+      "route": "/en/projects/file-storage",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/file-storage"
+    },
+    {
+      "route": "/en/projects/file-storage",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/file-storage"
+    },
+    {
+      "route": "/en/projects/file-storage",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/projects/file-storage",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/projects/smart-trash",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-trash"
+    },
+    {
+      "route": "/en/projects/smart-trash",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-trash"
+    },
+    {
+      "route": "/en/projects/smart-trash",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-trash"
+    },
+    {
+      "route": "/en/projects/smart-trash",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-trash"
+    },
+    {
+      "route": "/en/projects/smart-trash",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-trash"
+    },
+    {
+      "route": "/en/projects/smart-trash",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/projects/smart-trash",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/projects/smart-farm",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-farm"
+    },
+    {
+      "route": "/en/projects/smart-farm",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-farm"
+    },
+    {
+      "route": "/en/projects/smart-farm",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-farm"
+    },
+    {
+      "route": "/en/projects/smart-farm",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-farm"
+    },
+    {
+      "route": "/en/projects/smart-farm",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-farm"
+    },
+    {
+      "route": "/en/projects/smart-farm",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/projects/smart-farm",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/projects/news-aggregator",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/news-aggregator"
+    },
+    {
+      "route": "/en/projects/news-aggregator",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/news-aggregator"
+    },
+    {
+      "route": "/en/projects/news-aggregator",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/news-aggregator"
+    },
+    {
+      "route": "/en/projects/news-aggregator",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/news-aggregator"
+    },
+    {
+      "route": "/en/projects/news-aggregator",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/news-aggregator"
+    },
+    {
+      "route": "/en/projects/news-aggregator",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/projects/news-aggregator",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/projects/safebite",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/safebite"
+    },
+    {
+      "route": "/en/projects/safebite",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/safebite"
+    },
+    {
+      "route": "/en/projects/safebite",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/safebite"
+    },
+    {
+      "route": "/en/projects/safebite",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/safebite"
+    },
+    {
+      "route": "/en/projects/safebite",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/safebite"
+    },
+    {
+      "route": "/en/projects/safebite",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/en/projects/safebite",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image"
+    },
+    {
+      "route": "/vi",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi"
+    },
+    {
+      "route": "/vi",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en"
+    },
+    {
+      "route": "/vi",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi"
+    },
+    {
+      "route": "/vi",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en"
+    },
+    {
+      "route": "/vi",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi"
+    },
+    {
+      "route": "/vi",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/about",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/about"
+    },
+    {
+      "route": "/vi/about",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/about"
+    },
+    {
+      "route": "/vi/about",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/about"
+    },
+    {
+      "route": "/vi/about",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/about"
+    },
+    {
+      "route": "/vi/about",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/about"
+    },
+    {
+      "route": "/vi/about",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/about",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/projects",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects"
+    },
+    {
+      "route": "/vi/projects",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects"
+    },
+    {
+      "route": "/vi/projects",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects"
+    },
+    {
+      "route": "/vi/projects",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects"
+    },
+    {
+      "route": "/vi/projects",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects"
+    },
+    {
+      "route": "/vi/projects",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/projects",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/contact",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/contact"
+    },
+    {
+      "route": "/vi/contact",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/contact"
+    },
+    {
+      "route": "/vi/contact",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/contact"
+    },
+    {
+      "route": "/vi/contact",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/contact"
+    },
+    {
+      "route": "/vi/contact",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/contact"
+    },
+    {
+      "route": "/vi/contact",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/contact",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/resume",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/resume"
+    },
+    {
+      "route": "/vi/resume",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/resume"
+    },
+    {
+      "route": "/vi/resume",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/resume"
+    },
+    {
+      "route": "/vi/resume",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/resume"
+    },
+    {
+      "route": "/vi/resume",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/resume"
+    },
+    {
+      "route": "/vi/resume",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/resume",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/legal",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/legal"
+    },
+    {
+      "route": "/vi/legal",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/legal"
+    },
+    {
+      "route": "/vi/legal",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/legal"
+    },
+    {
+      "route": "/vi/legal",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/legal"
+    },
+    {
+      "route": "/vi/legal",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/legal"
+    },
+    {
+      "route": "/vi/legal",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/legal",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/projects/vnc-viewer",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/vnc-viewer"
+    },
+    {
+      "route": "/vi/projects/vnc-viewer",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/vnc-viewer"
+    },
+    {
+      "route": "/vi/projects/vnc-viewer",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/vnc-viewer"
+    },
+    {
+      "route": "/vi/projects/vnc-viewer",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/vnc-viewer"
+    },
+    {
+      "route": "/vi/projects/vnc-viewer",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/vnc-viewer"
+    },
+    {
+      "route": "/vi/projects/vnc-viewer",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/projects/vnc-viewer",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/projects/3hrecorder",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/3hrecorder"
+    },
+    {
+      "route": "/vi/projects/3hrecorder",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/3hrecorder"
+    },
+    {
+      "route": "/vi/projects/3hrecorder",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/3hrecorder"
+    },
+    {
+      "route": "/vi/projects/3hrecorder",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/3hrecorder"
+    },
+    {
+      "route": "/vi/projects/3hrecorder",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/3hrecorder"
+    },
+    {
+      "route": "/vi/projects/3hrecorder",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/projects/3hrecorder",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/projects/file-storage",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/file-storage"
+    },
+    {
+      "route": "/vi/projects/file-storage",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/file-storage"
+    },
+    {
+      "route": "/vi/projects/file-storage",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/file-storage"
+    },
+    {
+      "route": "/vi/projects/file-storage",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/file-storage"
+    },
+    {
+      "route": "/vi/projects/file-storage",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/file-storage"
+    },
+    {
+      "route": "/vi/projects/file-storage",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/projects/file-storage",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/projects/smart-trash",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-trash"
+    },
+    {
+      "route": "/vi/projects/smart-trash",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-trash"
+    },
+    {
+      "route": "/vi/projects/smart-trash",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-trash"
+    },
+    {
+      "route": "/vi/projects/smart-trash",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-trash"
+    },
+    {
+      "route": "/vi/projects/smart-trash",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-trash"
+    },
+    {
+      "route": "/vi/projects/smart-trash",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/projects/smart-trash",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/projects/smart-farm",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-farm"
+    },
+    {
+      "route": "/vi/projects/smart-farm",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-farm"
+    },
+    {
+      "route": "/vi/projects/smart-farm",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-farm"
+    },
+    {
+      "route": "/vi/projects/smart-farm",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/smart-farm"
+    },
+    {
+      "route": "/vi/projects/smart-farm",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/smart-farm"
+    },
+    {
+      "route": "/vi/projects/smart-farm",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/projects/smart-farm",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/projects/news-aggregator",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/news-aggregator"
+    },
+    {
+      "route": "/vi/projects/news-aggregator",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/news-aggregator"
+    },
+    {
+      "route": "/vi/projects/news-aggregator",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/news-aggregator"
+    },
+    {
+      "route": "/vi/projects/news-aggregator",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/news-aggregator"
+    },
+    {
+      "route": "/vi/projects/news-aggregator",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/news-aggregator"
+    },
+    {
+      "route": "/vi/projects/news-aggregator",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/projects/news-aggregator",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/projects/safebite",
+      "kind": "canonical",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/safebite"
+    },
+    {
+      "route": "/vi/projects/safebite",
+      "kind": "hreflang-en",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/safebite"
+    },
+    {
+      "route": "/vi/projects/safebite",
+      "kind": "hreflang-vi",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/safebite"
+    },
+    {
+      "route": "/vi/projects/safebite",
+      "kind": "hreflang-x-default",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/projects/safebite"
+    },
+    {
+      "route": "/vi/projects/safebite",
+      "kind": "og-url",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/projects/safebite"
+    },
+    {
+      "route": "/vi/projects/safebite",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "route": "/vi/projects/safebite",
+      "kind": "social-image-origin",
+      "actual": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image"
+    },
+    {
+      "kind": "sitemap-origin"
+    },
+    {
+      "kind": "robots-sitemap-origin"
+    },
+    {
+      "kind": "social-image",
+      "url": "https://danghoanghuy-portfolio.vercel.app/en/opengraph-image",
+      "status": 500,
+      "width": null,
+      "height": null
+    },
+    {
+      "kind": "social-image",
+      "url": "https://danghoanghuy-portfolio.vercel.app/vi/opengraph-image",
+      "status": 500,
+      "width": null,
+      "height": null
+    },
+    {
+      "kind": "social-image",
+      "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/en/opengraph-image",
+      "status": 500,
+      "width": null,
+      "height": null
+    },
+    {
+      "kind": "social-image",
+      "url": "https://portfolio-sable-eta-b4e5o9ya6o.vercel.app/vi/opengraph-image",
+      "status": 500,
+      "width": null,
+      "height": null
+    },
+    {
+      "kind": "external-link",
+      "url": "https://github.com/justinbiahoi05/portfolio",
+      "status": 404
+    }
+  ]
+}
