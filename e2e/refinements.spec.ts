@@ -167,7 +167,7 @@ test("theme menu supports keyboard, dismissal, focus, and stable scroll", async 
   await expect(page.locator(".header-resume")).toBeFocused();
 });
 
-test("email offers correctly encoded Gmail, mailto and honest clipboard fallback", async ({
+test("email offers Gmail and copy actions with honest clipboard fallback", async ({
   page,
 }) => {
   for (const locale of ["en", "vi"]) {
@@ -182,7 +182,9 @@ test("email offers correctly encoded Gmail, mailto and honest clipboard fallback
     await expect(gmail).toHaveAttribute("target", "_blank");
     await expect(
       page.locator('.contact-actions a[href^="mailto:"]'),
-    ).toHaveAttribute("href", "mailto:danghoangdanghoang2018@gmail.com");
+    ).toHaveCount(0);
+    await expect(page.locator(".contact-actions a")).toHaveCount(1);
+    await expect(page.locator(".contact-actions button")).toHaveCount(1);
     // Block the external document: test a real popup click without signing in or sending.
     await page
       .context()
