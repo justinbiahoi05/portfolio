@@ -1411,6 +1411,7 @@ html[data-theme="dark"] .visual-scan {
   max-width: 660px;
   color: var(--muted);
   font-size: 0.875rem;
+  text-wrap: balance;
 }
 .email-provider {
   font-size: 0.75rem;
