@@ -25,7 +25,7 @@ Nguồn dùng chung `toeicResult` trong `src/content/site.ts` lưu tổng điể
 | `docs/toeic-resume-update-report.md` | Báo cáo bàn giao này. |
 | `AI-TEMPLATE/` (Git ignored) | Copy nguyên bộ 89 tệp từ template người dùng chỉ định. Trong đó `context/PROJECT.md` đã được điền facts và source locators của portfolio; các tệp còn lại giữ theo bản nguồn tại thời điểm copy. |
 
-`AGENTS.md` là thay đổi của người dùng giữa phiên, được giữ nguyên. `DANG_HOANG_HUY_Resume.pdf` là tệp nguồn người dùng cung cấp, đã untracked từ đầu phiên; không sửa, di chuyển hay stage. Không tạo thêm bản sao CV để đưa vào Git.
+`AGENTS.md` là thay đổi của người dùng giữa phiên, được giữ nguyên nội dung. `DANG_HOANG_HUY_Resume.pdf` là tệp nguồn người dùng cung cấp, ban đầu untracked; không sửa hay di chuyển. Theo yêu cầu bổ sung tại mục J, cả hai được đưa vào các commit riêng. Không tạo thêm bản sao CV ngoài các tệp người dùng yêu cầu lưu.
 
 ## C. Đối chiếu CV và portfolio
 
@@ -88,7 +88,7 @@ Phạm vi E2E hiện có gồm toàn bộ 26 trang, kiểm canonical/hreflang, l
 - 8 lint warnings của công cụ modernize được giữ, không refactor ngoài phạm vi.
 - Các ứng dụng dự án, phần cứng, hiệu năng, vòng đời background export và mô hình AI không được chạy/audit trong task này. Nội dung được đối chiếu CV và evidence notes hiện có.
 - `AI-TEMPLATE/` đã tạo theo hướng dẫn mới nhưng đang được `.gitignore` có sẵn loại trừ; các ghi chú context là local.
-- Tệp nguồn CV ở root và `AGENTS.md` thay đổi của người dùng được bảo toàn, không stage.
+- Tệp nguồn CV ở root và nội dung `AGENTS.md` của người dùng được bảo toàn; yêu cầu bổ sung cho phép commit cả hai được ghi ở mục J.
 
 ## G. Git
 
@@ -151,4 +151,13 @@ Người dùng yêu cầu chia thay đổi thành nhiều commit, không gộp m
 
 Báo cáo này được tách thành nhóm thứ năm: `docs(qa): record TOEIC resume verification and commit breakdown`. Từng nhóm được kiểm tra staged diff/whitespace trước commit. Không sửa thêm code sau lượt typecheck/lint/39 unit tests/build/29 E2E đạt ở mục H; không chạy lại các kiểm tra không bị ảnh hưởng chỉ vì chia commit.
 
-`AGENTS.md` của người dùng và tệp nguồn `DANG_HOANG_HUY_Resume.pdf` ở root được giữ ngoài các commit. `AI-TEMPLATE/` vẫn Git ignored. Không push, không deploy; chờ người dùng xác nhận sau khi review.
+Ở lượt chia 5 commit đầu tiên, `AGENTS.md` của người dùng và tệp nguồn `DANG_HOANG_HUY_Resume.pdf` ở root được giữ ngoài commit. Sau đó người dùng yêu cầu commit cả hai (mục J). `AI-TEMPLATE/` vẫn Git ignored. Không push, không deploy; chờ người dùng xác nhận sau khi review.
+
+## J. Commit hướng dẫn dự án và CV nguồn
+
+Theo yêu cầu mới, chủ portfolio muốn lưu cả thay đổi `AGENTS.md` và CV nguồn tại root. Thay đổi được tách thành hai nhóm local bổ sung:
+
+- `d652651` - `chore(agents): update project template instructions`: chỉ `AGENTS.md`, giữ nguyên nội dung người dùng đã sửa.
+- `docs(resume): retain supplied TOEIC CV source`: lưu `DANG_HOANG_HUY_Resume.pdf` nguyên bản và cập nhật báo cáo này về phạm vi đã được cho phép.
+
+CV nguồn vẫn là 84.605 byte, SHA256 `d6939eda054e9d4d9afd195a98215683b8c330fa20dc742a861b98de5e134017`, trùng `public/resume.pdf`. Mỗi nhóm được kiểm tra staged paths và `git diff --cached --check`. Không đổi source ứng dụng; kết quả kiểm chứng ở mục H vẫn áp dụng. Chưa push/deploy.
