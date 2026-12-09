@@ -6,6 +6,7 @@ import { PageIntro } from "@/components/shared/PageIntro";
 import { ContactBanner } from "@/components/shared/ContactBanner";
 import { Reveal } from "@/components/controls/Reveal";
 import { ExperienceSection } from "@/components/shared/ExperienceSection";
+import { ToeicResult } from "@/components/shared/ToeicResult";
 
 export async function generateMetadata({ params }: LocaleParams) {
   const locale = requireLocale((await params).locale);
@@ -45,6 +46,7 @@ export default async function AboutPage({ params }: LocaleParams) {
     engineering,
     [
       "Flutter",
+      "Android",
       "Android Native APIs",
       "BLoC",
       "JavaFX",
@@ -87,6 +89,7 @@ export default async function AboutPage({ params }: LocaleParams) {
             <h3>{copy.university}</h3>
             <p>{copy.degree}</p>
             <span className="gpa">{copy.gpa}</span>
+            <ToeicResult locale={locale} />
           </div>
         </section>
       </Reveal>

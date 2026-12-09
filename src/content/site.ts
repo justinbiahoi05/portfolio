@@ -1,5 +1,15 @@
 import type { Locale } from "@/lib/i18n/locales";
 
+// Confirmed in the updated CV and the owner's TOEIC result brief.
+export const toeicResult = {
+  total: 795,
+  maximum: 990,
+  listening: 410,
+  reading: 385,
+  sectionMaximum: 495,
+  testDate: "2026-12-09",
+} as const;
+
 const en = {
   nav: {
     home: "Home",
@@ -7,7 +17,7 @@ const en = {
     projects: "Projects",
     contact: "Contact",
   },
-  identity: "Software Engineering Student & Developer",
+  identity: "Software Engineering Student | Software Developer",
   location: "Da Nang, Vietnam",
   eyebrow: "Software engineering / Da Nang, Vietnam",
   headline: "Engineering ideas into",
@@ -31,13 +41,24 @@ const en = {
     "I enjoy understanding what happens beneath an interface: how a connection is established, a video is processed, or a device becomes part of a larger system.",
   aboutLink: "More about me",
   aboutPageIntro:
-    "I'm Dang Hoang Huy, a Software Engineering student at The University of Danang - University of Science and Technology. I like turning technical ideas into applications people can actually use.",
+    "I'm Dang Hoang Huy, a Software Engineering student at The University of Danang - University of Science and Technology. I build mobile applications, Java client-server systems, and AI-integrated applications, with practical experience in networking, multimedia processing, UI/UX implementation, and debugging.",
   education: "Education",
   university:
     "The University of Danang - University of Science and Technology (DUT)",
   degree: "Engineer's Degree in Software Engineering",
   period: "2023 - Present",
   gpa: "GPA 3.30 / 4.00",
+  toeic: {
+    name: "TOEIC Listening & Reading",
+    score: `${toeicResult.total}/${toeicResult.maximum}`,
+    listening: `Listening: ${toeicResult.listening}/${toeicResult.sectionMaximum}`,
+    reading: `Reading: ${toeicResult.reading}/${toeicResult.sectionMaximum}`,
+    date: new Intl.DateTimeFormat("en-US", {
+      month: "long",
+      year: "numeric",
+      timeZone: "UTC",
+    }).format(new Date(`${toeicResult.testDate}T00:00:00Z`)),
+  },
   skills: "Technical Skills",
   skillsIntro:
     "Tools and concepts I've worked with. No scores, just practical experience.",
@@ -122,12 +143,13 @@ const en = {
     title: "Professional Experience",
     position: "Mobile Developer Intern",
     company: "FAU",
+    location: "Da Nang, Vietnam",
     start: "September 2025",
     present: "Present",
     summary: "Contributed to Flutter application development, focusing on interface implementation, navigation, state management, and user interactions.",
     responsibilities: [
-      "Implemented UI components and user-facing features using BLoC-based state management.",
-      "Worked on screen transitions, animation behavior, and consistency across application screens.",
+      "Implemented UI components, responsive layouts, and user-facing features using BLoC-based state management.",
+      "Contributed to UI/UX design, navigation, and interactive animations across application screens.",
       "Participated in debugging, performance refinement, testing, and technical documentation.",
     ],
   },
@@ -150,7 +172,7 @@ const vi: Dictionary = {
     projects: "Dự án",
     contact: "Liên hệ",
   },
-  identity: "Sinh viên Kỹ thuật phần mềm & Lập trình viên",
+  identity: "Sinh viên Kỹ thuật phần mềm | Lập trình viên phần mềm",
   location: "Đà Nẵng, Việt Nam",
   eyebrow: "Kỹ thuật phần mềm / Đà Nẵng, Việt Nam",
   headline: "Từ ý tưởng đến",
@@ -175,12 +197,19 @@ const vi: Dictionary = {
     "Mình thích tìm hiểu những gì diễn ra phía sau giao diện: một kết nối được thiết lập ra sao, video được xử lý thế nào, hay thiết bị phối hợp với cả hệ thống bằng cách nào.",
   aboutLink: "Tìm hiểu về mình",
   aboutPageIntro:
-    "Mình là Đặng Hoàng Huy, sinh viên ngành Kỹ thuật phần mềm tại Trường Đại học Bách khoa - Đại học Đà Nẵng. Mình quan tâm đến việc biến ý tưởng kỹ thuật thành những ứng dụng có thể sử dụng trong thực tế.",
+    "Mình là Đặng Hoàng Huy, sinh viên ngành Kỹ thuật phần mềm tại Trường Đại học Bách khoa - Đại học Đà Nẵng. Mình phát triển ứng dụng di động, hệ thống máy khách-máy chủ bằng Java và ứng dụng tích hợp AI, với kinh nghiệm thực tế về mạng máy tính, xử lý đa phương tiện, triển khai UI/UX và xử lý lỗi phần mềm.",
   education: "Học vấn",
   university: "Trường Đại học Bách khoa - Đại học Đà Nẵng (DUT)",
   degree: "Chương trình Kỹ sư ngành Kỹ thuật phần mềm",
   period: "2023 - Hiện tại",
   gpa: "Điểm trung bình 3.30 / 4.00",
+  toeic: {
+    name: "TOEIC Nghe & Đọc",
+    score: `${toeicResult.total}/${toeicResult.maximum}`,
+    listening: `Nghe: ${toeicResult.listening}/${toeicResult.sectionMaximum}`,
+    reading: `Đọc: ${toeicResult.reading}/${toeicResult.sectionMaximum}`,
+    date: `Tháng ${toeicResult.testDate.slice(5, 7)}/${toeicResult.testDate.slice(0, 4)}`,
+  },
   skills: "Kỹ năng chuyên môn",
   skillsIntro:
     "Những công nghệ và nền tảng mình đã làm việc cùng, được trình bày theo kinh nghiệm thực tế.",
@@ -265,12 +294,13 @@ const vi: Dictionary = {
     title: "Kinh nghiệm làm việc",
     position: "Thực tập sinh phát triển ứng dụng di động",
     company: "FAU",
+    location: "Đà Nẵng, Việt Nam",
     start: "Tháng 9/2025",
     present: "Hiện tại",
     summary: "Tham gia phát triển ứng dụng Flutter, tập trung vào xây dựng giao diện, điều hướng, quản lý trạng thái và các tương tác người dùng.",
     responsibilities: [
-      "Xây dựng các thành phần giao diện và chức năng cho người dùng, sử dụng BLoC để quản lý trạng thái.",
-      "Cải thiện hiệu ứng chuyển màn hình, chuyển động trong giao diện và tính nhất quán giữa các màn hình ứng dụng.",
+      "Xây dựng các thành phần giao diện, bố cục thích ứng với kích thước màn hình và chức năng cho người dùng, sử dụng BLoC để quản lý trạng thái.",
+      "Tham gia thiết kế UI/UX, điều hướng và hiệu ứng tương tác giữa các màn hình ứng dụng.",
       "Tham gia xử lý lỗi, tối ưu hiệu năng, kiểm thử và xây dựng tài liệu kỹ thuật.",
     ],
   },

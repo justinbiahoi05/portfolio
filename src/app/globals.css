@@ -1018,6 +1018,13 @@ html[data-theme="dark"] .visual-scan {
   margin-top: 0.75rem;
   color: var(--muted);
 }
+.toeic-result strong {
+  color: var(--ink);
+}
+.toeic-subscores,
+.toeic-result time {
+  font-size: 0.8125rem;
+}
 .education-period {
   display: block;
   margin-bottom: 1rem;

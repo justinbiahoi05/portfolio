@@ -7,6 +7,7 @@ import { siteConfig } from "@/lib/site-config";
 import { PageIntro } from "@/components/shared/PageIntro";
 import { ResumeLink } from "@/components/shared/ResumeLink";
 import { ExperienceSection } from "@/components/shared/ExperienceSection";
+import { ToeicResult } from "@/components/shared/ToeicResult";
 
 export async function generateMetadata({ params }: LocaleParams) {
   const locale = requireLocale((await params).locale);
@@ -61,6 +62,7 @@ export default async function ResumePage({ params }: LocaleParams) {
           <p>
             {copy.period} · {copy.gpa}
           </p>
+          <ToeicResult locale={locale} />
         </div>
       </section>
       <section className="resume-note">

@@ -12,6 +12,7 @@ export function ExperienceSection({ locale }: { locale: Locale }) {
         </p>
         <h3>{experience.position}</h3>
         <p className="experience-company">{experience.company}</p>
+        <p className="muted">{experience.location}</p>
         <p className="experience-summary">{experience.summary}</p>
         <ul>{experience.responsibilities.map((item) => <li key={item}>{item}</li>)}</ul>
       </article>
