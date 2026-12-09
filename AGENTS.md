@@ -11,8 +11,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 <!-- BEGIN:project-ai-template -->
 ## Project workflow and context
 
-Read [AI-TEMPLATE/START_HERE.md](AI-TEMPLATE/START_HERE.md) and
-[AI-TEMPLATE/context/PROJECT.md](AI-TEMPLATE/context/PROJECT.md) when starting work
+Read D:\Downloads\reuseforge-standalone-bundle-v1.0.0\template when starting work and create another folder template for this project
 in this repository. Use the relevant local skill for the current task and load
 only the references it needs. Follow the Next.js documentation rule above.
 
