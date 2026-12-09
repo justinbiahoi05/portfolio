@@ -47,12 +47,6 @@ export default async function ContactPage({ params }: LocaleParams) {
               Gmail
             </span>
           </a>
-          <a
-            className="button button-secondary"
-            href={`mailto:${siteConfig.email}`}
-          >
-            {copy.defaultEmail}
-          </a>
           <CopyEmail locale={locale} />
         </div>
         <p className="contact-email-hint" id="email-compose-help">

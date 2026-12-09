@@ -97,9 +97,8 @@ const en = {
     "Could not copy. Please select the address or use the email link.",
   sendEmail: "Send email",
   gmailCompose: "Compose in Gmail",
-  defaultEmail: "Use your email app",
   emailHint:
-    "Gmail opens in a new tab. If you prefer another email app, use the alternative link or copy the address.",
+    "Gmail opens in a new tab. You can also copy the address to compose a message in your preferred email app.",
   elsewhere: "Find me on GitHub",
   footerNote: "Thoughtful software. Practical systems.",
   copyright: "All rights reserved.",
@@ -248,9 +247,8 @@ const vi: Dictionary = {
     "Chưa sao chép được. Bạn có thể chọn địa chỉ hoặc mở liên kết email.",
   sendEmail: "Gửi email",
   gmailCompose: "Soạn thư trong Gmail",
-  defaultEmail: "Mở ứng dụng email",
   emailHint:
-    "Gmail sẽ mở trong tab mới. Bạn cũng có thể mở ứng dụng email đang dùng hoặc sao chép địa chỉ để soạn thư.",
+    "Gmail sẽ mở trong tab mới. Bạn cũng có thể sao chép địa chỉ để soạn thư trong ứng dụng email mình thường dùng.",
   elsewhere: "Xem GitHub của mình",
   footerNote: "Phần mềm chỉn chu. Giải pháp thực tiễn.",
   copyright: "Bảo lưu mọi quyền.",
