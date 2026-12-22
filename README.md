@@ -41,6 +41,17 @@ Desktop and mobile captures from the local Next.js site, in English and Vietname
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td align="center" width="50%"><a href=".github/assets/projects.png"><img src=".github/assets/projects.png" alt="Project index · Vietnamese" width="425"></a></td>
+    <td align="center" width="50%"><a href=".github/assets/study.png"><img src=".github/assets/study.png" alt="3HRecorder case study" width="425"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Project index · Vietnamese</b></sub></td>
+    <td align="center"><sub><b>3HRecorder case study</b></sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## ✨ Features
