@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="#preview">Preview</a> ·
   <a href="#features">Features</a> ·
   <a href="#getting-started">Getting started</a> ·
   <a href="docs/local-development.md">Developer guide</a>
@@ -22,6 +23,23 @@
 **Dang Hoang Huy's portfolio** presents practical work in networking, mobile,
 media processing, AI integration and IoT. It is built with Next.js App Router,
 React, TypeScript, Tailwind CSS and validated local MDX.
+
+<a id="preview"></a>
+
+## 🖥️ Explore the portfolio
+
+Desktop and mobile captures from the local Next.js site, in English and Vietnamese.
+
+<table>
+  <tr>
+    <td align="center" width="78%"><a href=".github/assets/home.png"><img src=".github/assets/home.png" alt="Homepage · English" width="663"></a></td>
+    <td align="center" width="22%"><a href=".github/assets/phone.png"><img src=".github/assets/phone.png" alt="Mobile · Vietnamese" width="187"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Homepage · English</b></sub></td>
+    <td align="center"><sub><b>Mobile · Vietnamese</b></sub></td>
+  </tr>
+</table>
 
 <a id="features"></a>
 
