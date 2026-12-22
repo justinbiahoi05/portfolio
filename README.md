@@ -52,6 +52,22 @@ Desktop and mobile captures from the local Next.js site, in English and Vietname
   </tr>
 </table>
 
+<details>
+<summary>About and theme preferences</summary>
+
+<table>
+  <tr>
+    <td align="center" width="50%"><a href=".github/assets/about.png"><img src=".github/assets/about.png" alt="About · Vietnamese" width="425"></a></td>
+    <td align="center" width="50%"><a href="docs/previews/refinement/theme-menu.png"><img src="docs/previews/refinement/theme-menu.png" alt="Appearance menu" width="425"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>About · Vietnamese</b></sub></td>
+    <td align="center"><sub><b>Appearance menu</b></sub></td>
+  </tr>
+</table>
+
+</details>
+
 <a id="features"></a>
 
 ## ✨ Features
