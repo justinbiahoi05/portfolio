@@ -1,17 +1,48 @@
-# Dang Hoang Huy — Software Engineering Portfolio
+<p align="center">
+  <img src=".github/assets/banner.svg" alt="Dang Hoang Huy: Bilingual software engineering portfolio" width="100%">
+</p>
 
-An editorial English/Vietnamese portfolio built with Next.js App Router,
-React, TypeScript, Tailwind CSS, and validated local MDX. The site presents
-practical work in networking, mobile, media processing, AI integration, and IoT.
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-161616?style=flat-square" alt="Next.js">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square" alt="React">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Languages-EN_%2F_VI-C6A36B?style=flat-square" alt="English and Vietnamese">
+</p>
 
-![Portfolio preview](docs/previews/home-en-desktop.png)
+<p align="center">
+  <a href="#features">Features</a> ·
+  <a href="#getting-started">Getting started</a> ·
+  <a href="docs/local-development.md">Developer guide</a>
+</p>
 
-## Run locally on Windows
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind" alt="Technology stack: nextjs,react,ts,tailwind">
+</p>
+
+**Dang Hoang Huy's portfolio** presents practical work in networking, mobile,
+media processing, AI integration and IoT. It is built with Next.js App Router,
+React, TypeScript, Tailwind CSS and validated local MDX.
+
+<a id="features"></a>
+
+## ✨ Features
+
+| Area | Experience |
+| --- | --- |
+| 🌐 **Bilingual** | English and Vietnamese pages with stable project routes |
+| 🗂️ **Case studies** | Seven projects spanning mobile, networking, AI and IoT |
+| 🎨 **Appearance** | System, light and dark themes with a local preference |
+| 📱 **Responsive** | Layouts for desktop and mobile screens |
+| 📝 **Content** | Local MDX with Zod validation and matching translation slugs |
+| 📄 **Resume** | Dedicated resume page and original downloadable PDF |
+
+<a id="getting-started"></a>
+
+## 🚀 Getting started
 
 Node.js 20.19+ and npm are required. Node 24 was used for local validation.
 
 ```powershell
-cd D:\portfolio
 npm.cmd ci
 npm.cmd run dev
 ```
@@ -37,6 +68,9 @@ use installed Google Chrome. No browser is downloaded by these commands.
 For another port, set `$env:PORT = '4322'` before starting. For E2E, also set
 `$env:PLAYWRIGHT_BASE_URL = 'http://127.0.0.1:4322'` in the test terminal.
 Full instructions: [local development](docs/local-development.md).
+
+<details>
+<summary>Routes, content structure and maintenance</summary>
 
 ## Pages and content
 
@@ -81,6 +115,11 @@ controls are gated by the presence of valid PDF bytes; missing files link to the
 localized resume explanation. Rebuild after changing/removing the PDF because
 pages are statically generated.
 
+</details>
+
+<details>
+<summary>Vercel deployment and site configuration</summary>
+
 ## Vercel deployment, when approved
 
 No deployment or push is performed by local development commands.
@@ -107,7 +146,9 @@ analytics, or authentication is required.
 Official references: [Next.js on Vercel](https://vercel.com/docs/frameworks/full-stack/nextjs)
 and [environment variables](https://vercel.com/docs/environment-variables).
 
-## Validation and credits
+</details>
+
+## 📚 Validation and credits
 
 Read [the implementation handoff](docs/portfolio-handoff.md) for actual check
 results, screenshots, source limitations, and the file-change inventory.
