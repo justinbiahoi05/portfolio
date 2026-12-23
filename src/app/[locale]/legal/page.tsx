@@ -35,7 +35,7 @@ export default async function LegalPage({ params }: LocaleParams) {
             <a href="/fonts/newsreader-OFL.txt">Newsreader · SIL OFL 1.1</a>
           </li>
         </ul>
-        <h2>{copy.illustration}</h2>
+        <h2> {locale === "vi" ? "Hình ảnh dự án" : "Project images"}</h2>
         <p>{copy.mediaCredit}</p>
         {siteConfig.repositoryPublic && (
           <>

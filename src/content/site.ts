@@ -155,8 +155,7 @@ const en = {
     "Original portfolio design and writing for Dang Hoang Huy. Built upon the MIT-licensed Paperframe codebase.",
   fontCredit:
     "Manrope and Newsreader are self-hosted under the SIL Open Font License 1.1. Their license texts are distributed with the font files.",
-  mediaCredit:
-    "Project visuals are original conceptual illustrations. No third-party application screenshots or proprietary project source are reproduced.",
+  mediaCredit: "VNC Viewer screenshots come from the official Google Play listing. Other galleries use app screenshots and hardware photos from the project repositories. Some interfaces show sample data.",
   mitLabel: "Upstream MIT license",
   fontLabel: "Font licenses",
   sourceLabel: "Portfolio source",
@@ -302,8 +301,7 @@ const vi: Dictionary = {
     "Thiết kế và nội dung portfolio dành cho Đặng Hoàng Huy, phát triển từ mã nguồn Paperframe theo giấy phép MIT.",
   fontCredit:
     "Manrope và Newsreader được lưu trữ cùng website theo SIL Open Font License 1.1. Nội dung giấy phép được phân phối kèm các tệp phông chữ.",
-  mediaCredit:
-    "Hình ảnh dự án là minh họa ý tưởng nguyên bản. Website không sao chép ảnh ứng dụng của bên thứ ba hay mã nguồn dự án độc quyền.",
+  mediaCredit: "Ảnh VNC Viewer lấy từ trang phát hành chính thức trên Google Play. Ảnh các ứng dụng và mô hình khác lấy từ kho mã của từng dự án. Một số màn hình sử dụng dữ liệu mẫu.",
   mitLabel: "Giấy phép MIT gốc",
   fontLabel: "Giấy phép phông chữ",
   sourceLabel: "Mã nguồn portfolio",
