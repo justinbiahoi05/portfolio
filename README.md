@@ -122,16 +122,19 @@ Full instructions: [local development](docs/local-development.md).
 ## Pages and content
 
 Both `/en` and `/vi` provide home, `/about`, `/projects`, `/contact`, `/resume`,
-and `/legal`. Each of the seven projects has a stable
+and `/legal`. Each of the ten projects has a stable
 `/{locale}/projects/{slug}` route:
 
 - `vnc-viewer`
 - `3hrecorder`
-- `file-storage`
-- `smart-trash`
-- `smart-farm`
-- `news-aggregator`
+- `document-app`
 - `safebite`
+- `authenticator`
+- `follower-reports`
+- `news-aggregator`
+- `file-storage`
+- `smart-farm`
+- `smart-trash`
 
 There are no public article or service routes. Retired URLs return a 404.
 Chinese is not a supported locale. Theme preferences are system (default),
