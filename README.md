@@ -152,6 +152,7 @@ light, and dark, with a local override and initialization before paint.
   and reduced-motion rules.
 - `src/lib/site-config.ts`: exact contact identity and site-origin resolution.
 - `public/resume.pdf`: the original CV, preserved byte-for-byte.
+- `public/projects/` and `src/lib/content/gallery.ts` contain the project images and bilingual captions.
 - `public/fonts/`: self-hosted fonts and their OFL license texts.
 - `e2e/`: browser checks, separate from Vitest tests in `src/`.
 
@@ -211,5 +212,4 @@ template and are not the current portfolio specification.
 The codebase originated from [Paperframe](https://github.com/Afeng01/paperframe).
 The original [MIT license](LICENSE) is preserved. Manrope and Newsreader use
 SIL Open Font License 1.1; those notices are included in `public/fonts/`.
-Project artwork is original conceptual SVG/CSS work, not application
-screenshots or claims of measured architecture.
+The [media inventory](docs/asset-sources.md) lists all ten galleries, including the [official VNC Viewer screenshots](https://play.google.com/store/apps/details?id=org.termuxstudio.vncviewer).
