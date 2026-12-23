@@ -17,6 +17,7 @@
 
 <p align="center">
   <a href="#preview">Preview</a> ·
+  <a href="#projects">Projects</a> ·
   <a href="#features">Features</a> ·
   <a href="#getting-started">Getting started</a> ·
   <a href="docs/local-development.md">Developer guide</a>
@@ -75,6 +76,23 @@ Select a screenshot to open it at full size.
 
 </details>
 
+<a id="projects"></a>
+
+## 🗂️ Projects
+
+| Case study | Platform | My contribution |
+| --- | --- | --- |
+| [VNC Viewer](https://danghoanghuy-portfolio.vercel.app/en/projects/vnc-viewer) | Android | Implemented VNC connections and remote controls. |
+| [3HRecorder](https://danghoanghuy-portfolio.vercel.app/en/projects/3hrecorder) | Android | Led the team and built recording, editing and offline subtitle features. |
+| [DocumentApp](https://danghoanghuy-portfolio.vercel.app/en/projects/document-app) | Flutter | Developed the Tools and Templates sections. |
+| [SafeBite](https://danghoanghuy-portfolio.vercel.app/en/projects/safebite) | Flutter | Led the team and built the app, including food label scanning and ingredient analysis. |
+| [Authenticator](https://danghoanghuy-portfolio.vercel.app/en/projects/authenticator) | Flutter UI | Built the PIN setup, one-time code and password settings screens. |
+| [Follower Reports](https://danghoanghuy-portfolio.vercel.app/en/projects/follower-reports) | Flutter UI | Built the follower summaries and account list screens. |
+| [News Aggregator](https://danghoanghuy-portfolio.vercel.app/en/projects/news-aggregator) | Java web | Built the site, scheduled crawlers and topic feeds. |
+| [File Storage & Sharing](https://danghoanghuy-portfolio.vercel.app/en/projects/file-storage) | Networking | Implemented the TCP client and server, file versioning and locking. |
+| [Smart Farm](https://danghoanghuy-portfolio.vercel.app/en/projects/smart-farm) | IoT | Led the team and integrated ESP32-CAM with server-side YOLO detection. |
+| [Smart Trash](https://danghoanghuy-portfolio.vercel.app/en/projects/smart-trash) | IoT | Led the team and integrated camera hardware and YOLO for waste sorting. |
+
 <a id="features"></a>
 
 ## ✨ Features
@@ -129,23 +147,8 @@ Full instructions: [local development](docs/local-development.md).
 ## Pages and content
 
 Both `/en` and `/vi` provide home, `/about`, `/projects`, `/contact`, `/resume`,
-and `/legal`. Each of the ten projects has a stable
-`/{locale}/projects/{slug}` route:
-
-- `vnc-viewer`
-- `3hrecorder`
-- `document-app`
-- `safebite`
-- `authenticator`
-- `follower-reports`
-- `news-aggregator`
-- `file-storage`
-- `smart-farm`
-- `smart-trash`
-
-There are no public article or service routes. Retired URLs return a 404.
-Chinese is not a supported locale. Theme preferences are system (default),
-light, and dark, with a local override and initialization before paint.
+and `/legal`. Each case study uses the same slug in both languages under
+`/{locale}/projects/{slug}`.
 
 ## Maintain the portfolio
 
