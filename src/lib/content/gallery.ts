@@ -1,0 +1,22 @@
+import type { Locale } from "@/lib/i18n/locales";
+
+export type ProjectPhoto = { src: string; label: string };
+type Frame = [file: string, en: string, vi: string];
+
+const frames: Record<string, Frame[]> = {
+  "vnc-viewer": [
+    ["remote", "Remote desktop", "Điều khiển từ xa"],
+    ["setup", "Connection setup", "Thiết lập kết nối"],
+    ["connections", "Saved connections", "Kết nối đã lưu"],
+    ["password", "Password prompt", "Nhập mật khẩu"],
+    ["controls", "Mouse and gestures", "Chuột và cử chỉ"],
+    ["help", "Help and guide", "Hướng dẫn sử dụng"],
+  ],
+};
+
+export function projectPhotos(slug: string, locale: Locale): ProjectPhoto[] {
+  return (frames[slug] ?? []).map(([file, en, vi]) => ({
+    src: `/projects/${slug}/${file}.png`,
+    label: locale === "vi" ? vi : en,
+  }));
+}
