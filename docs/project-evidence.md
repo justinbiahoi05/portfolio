@@ -1,5 +1,20 @@
 # Project content evidence
 
+## Mobile portfolio update
+
+The portfolio owner confirmed these contributions for the current bilingual project pages.
+
+| Project | Contribution | Screens that illustrate it |
+| --- | --- | --- |
+| DocumentApp | Tools and Templates | File tools, template library, career templates |
+| Authenticator | Flutter UI | PIN, account rows, password settings |
+| Follower Reports | Flutter UI | Dashboard, relationship tabs, preferences |
+
+The gallery sources are listed in [Asset sources](asset-sources.md).
+The source review below predates the galleries and records the original seven case studies.
+
+## November 2026 source review
+
 Reviewed on 2026-11-21 for the portfolio. This is source inspection, not a runtime
 test of the projects. User-supplied contribution statements and the local CV are
 distinct from repository evidence of whole-system capabilities. No proprietary
@@ -131,7 +146,7 @@ separate implemented backend or full documentation set. Present as a prototype;
 no medical efficacy, ingredient-safety accuracy or production-readiness claim is
 supported. No app runtime or model evaluation was performed.
 
-## Media and licensing decision
+## Original media and licensing decision (November 2026)
 
 The GitHub repository metadata did not declare a project license for any of the
 six public repositories above. Bundled third-party library licenses in Smart
