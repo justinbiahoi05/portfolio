@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 413" fill="none" color="#16604b">
+  <defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="currentColor" opacity=".22"/></pattern></defs>
+  <rect width="640" height="413" fill="url(#dots)"/>
+  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" opacity=".3">
+    <path d="M-15 15Q136 -152 330 16T665 -12" />
+    <path d="M-15 31Q136 -136 330 32T665 4" />
+    <path d="M-15 47Q136 -120 330 48T665 20" />
+    <path d="M-15 63Q136 -104 330 64T665 36" />
+    <path d="M-15 79Q136 -88 330 80T665 52" />
+    <path d="M-15 95Q136 -72 330 96T665 68" />
+    <path d="M-15 111Q136 -56 330 112T665 84" />
+    <path d="M-15 127Q136 -40 330 128T665 100" />
+    <path d="M-15 143Q136 -24 330 144T665 116" />
+    <path d="M-15 159Q136 -8 330 160T665 132" />
+    <path d="M-15 175Q136 8 330 176T665 148" />
+    <path d="M-15 191Q136 24 330 192T665 164" />
+    <path d="M-15 207Q136 40 330 208T665 180" />
+    <path d="M-15 223Q136 56 330 224T665 196" />
+    <path d="M-15 239Q136 72 330 240T665 212" />
+    <path d="M-15 255Q136 88 330 256T665 228" />
+    <path d="M-15 271Q136 104 330 272T665 244" />
+    <path d="M-15 287Q136 120 330 288T665 260" />
+    <path d="M-15 303Q136 136 330 304T665 276" />
+    <path d="M-15 319Q136 152 330 320T665 292" />
+    <path d="M-15 335Q136 168 330 336T665 308" />
+    <path d="M-15 351Q136 184 330 352T665 324" />
+    <circle cx="60" cy="44" r="30"/>
+  </g>
+  <path d="M22 92h16m-8-8v16m537 258h22m-11-11v22M490 24h14m-7-7v14" stroke="white" stroke-width="2" opacity=".82"/>
+</svg>
