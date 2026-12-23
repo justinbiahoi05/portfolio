@@ -9,6 +9,7 @@ test("public text, accessible names, metadata and project headings use the inten
     "document-app": "DocumentApp",
     safebite: "SafeBite",
     "vnc-viewer": "VNC Viewer",
+    authenticator: "Authenticator",
     "smart-farm": "Smart Farm",
     "smart-trash": "Smart Trash",
     "file-storage": "File Storage & Sharing System",

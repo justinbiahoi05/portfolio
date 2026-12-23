@@ -9,13 +9,13 @@ import { siteConfig } from "@/lib/site-config";
 import { buildPageMetadata } from "@/lib/metadata";
 
 describe("published portfolio content", () => {
-  it("provides eight matching, stable project identifiers in both languages", async () => {
+  it("provides nine matching, stable project identifiers in both languages", async () => {
     const loaders = createLocalizedContentLoaders();
     const [en, vi] = await Promise.all([
       loaders.getAllProjects("en"),
       loaders.getAllProjects("vi"),
     ]);
-    expect(en).toHaveLength(8);
+    expect(en).toHaveLength(9);
     expect(vi.map((p) => p.slug).sort()).toEqual(en.map((p) => p.slug).sort());
     expect(selectOrderedProjects(en, 4).map((p) => p.slug)).toEqual([
       "vnc-viewer",
@@ -55,6 +55,7 @@ describe("published portfolio content", () => {
       "vnc-viewer": "Software Developer / Contributor",
       "3hrecorder": "Team Lead & Developer",
       "document-app": "Tools & Templates Developer",
+      "authenticator": "Flutter UI Developer",
       "file-storage": "Sole Software Developer (Team Project)",
       "smart-trash": "Team Lead & AI/Embedded Developer",
       "smart-farm": "Team Lead & AI/Embedded Developer",

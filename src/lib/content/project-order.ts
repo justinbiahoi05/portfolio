@@ -4,6 +4,7 @@ export const PROJECT_SLUGS = [
   "3hrecorder",
   "document-app",
   "safebite",
+  "authenticator",
   "news-aggregator",
   "file-storage",
   "smart-farm",
