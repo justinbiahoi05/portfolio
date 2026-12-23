@@ -114,7 +114,7 @@ Select a screenshot to open it at full size.
 | --- | --- |
 | 🌐 **Bilingual** | English and Vietnamese pages with stable project routes |
 | 🗂️ **Case studies** | Ten projects with platform filters and bilingual technical notes |
-| 🖼️ **Project galleries** | 49 photos and screenshots with keyboard navigation and full-size viewing |
+| 🖼️ **Project galleries** | 49 images of apps, websites and hardware with keyboard navigation and full-size viewing |
 | 📲 **Mobile showcase** | App links with a brief entrance animation and reduced-motion support |
 | 🎨 **Appearance** | System, light and dark themes with a local preference |
 | 📱 **Responsive** | Layouts for desktop and mobile screens |
@@ -125,16 +125,22 @@ Select a screenshot to open it at full size.
 
 ## 🚀 Getting started
 
-Node.js 20.19+ and npm are required. Node 24 was used for local validation.
+The site uses Next.js App Router, React, TypeScript and Tailwind CSS.
+Project descriptions live in local MDX files and are validated with Zod.
+
+Use Node.js 20.19+ and npm. No API keys or database are needed.
 
 ```powershell
 npm.cmd ci
 npm.cmd run dev
 ```
 
-Open <http://127.0.0.1:4321>. `/` redirects to `/en` regardless of browser
-language. No Bash or WSL is required. The launcher keeps webpack for the MDX
-pipeline and does not terminate unrelated processes. Ctrl+C stops your server.
+Open the local site in [English](http://127.0.0.1:4321/en) or
+[Tiếng Việt](http://127.0.0.1:4321/vi). The root URL redirects to English.
+Press Ctrl+C to stop the development server before running a production build.
+
+<details>
+<summary>Run checks, build for production and test in a browser</summary>
 
 ```powershell
 npm.cmd run lint
@@ -147,12 +153,14 @@ npm.cmd run start
 Run type generation and production builds sequentially because they share
 generated Next.js types. For browser tests, keep `npm.cmd run start` running in
 one terminal, then run `npm.cmd run test:e2e` in another. Playwright defaults
-to the installed Microsoft Edge; set `$env:PLAYWRIGHT_CHANNEL = 'chrome'` to
+to the installed Microsoft Edge. Set `$env:PLAYWRIGHT_CHANNEL = 'chrome'` to
 use installed Google Chrome. No browser is downloaded by these commands.
 
 For another port, set `$env:PORT = '4322'` before starting. For E2E, also set
 `$env:PLAYWRIGHT_BASE_URL = 'http://127.0.0.1:4322'` in the test terminal.
-Full instructions: [local development](docs/local-development.md).
+See the [local development guide](docs/local-development.md) for more options.
+
+</details>
 
 <details>
 <summary>Routes, content structure and maintenance</summary>
@@ -194,16 +202,15 @@ pages are statically generated.
 <details>
 <summary>Vercel deployment and site configuration</summary>
 
-## Vercel deployment, when approved
+## Deploy to Vercel
 
 No deployment or push is performed by local development commands.
 
-1. Review local commits, then push to the intended GitHub repository when
-   authorized: `https://github.com/justinbiahoi05/portfolio`.
+1. Review your changes and push to the [portfolio repository](https://github.com/justinbiahoi05/portfolio).
 2. Import that repository into Vercel with the **Next.js** framework preset and
    repository root as the root directory.
 3. Use `npm ci` for installation and `npm run build` for the build. Keep the
-   framework's default output handling; do not configure a static export.
+   framework's default output handling and avoid static export.
 4. The canonical origin is `https://danghoanghuy-portfolio.vercel.app`, defined
    once in `src/lib/site-config.ts`. Production, local and preview builds use it
    for canonical, hreflang, sitemap and social metadata. Environment variables
@@ -213,11 +220,11 @@ No deployment or push is performed by local development commands.
    deployment origin.
 
 Changing the official origin in source requires a new build/deployment to update
-statically generated metadata. No environment variables are required; see
+statically generated metadata. No environment variables are required. See
 `.env.example`. No database, CMS, external API key,
 analytics, or authentication is required.
 
-Official references: [Next.js on Vercel](https://vercel.com/docs/frameworks/full-stack/nextjs)
+For more details, see [Next.js on Vercel](https://vercel.com/docs/frameworks/full-stack/nextjs)
 and [environment variables](https://vercel.com/docs/environment-variables).
 
 </details>
@@ -234,5 +241,5 @@ template and are not the current portfolio specification.
 
 The codebase originated from [Paperframe](https://github.com/Afeng01/paperframe).
 The original [MIT license](LICENSE) is preserved. Manrope and Newsreader use
-SIL Open Font License 1.1; those notices are included in `public/fonts/`.
+SIL Open Font License 1.1. The notices are included in `public/fonts/`.
 The [media inventory](docs/asset-sources.md) lists all ten galleries, including the [official VNC Viewer screenshots](https://play.google.com/store/apps/details?id=org.termuxstudio.vncviewer).
