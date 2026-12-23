@@ -66,6 +66,13 @@ const frames: Record<string, Frame[]> = {
     ["share-dialog","Sharing options","Tùy chọn chia sẻ"],
     ["link","Share link","Liên kết chia sẻ"],
   ],
+  "news-aggregator": [
+    ["feed","Article feed","Bảng tin"],
+    ["night","Dark theme","Giao diện tối"],
+    ["topics","Mobile topics","Chủ đề trên di động"],
+    ["login","Sign in","Đăng nhập"],
+    ["register","Registration","Đăng ký"],
+  ],
 };
 
 export function projectPhotos(slug: string, locale: Locale): ProjectPhoto[] {
