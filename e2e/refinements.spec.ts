@@ -2,15 +2,7 @@ import { test, expect } from "@playwright/test";
 import { selectTheme } from "./helpers";
 import { textIntegrityIssues } from "../src/lib/content/text-integrity";
 
-const slugs = [
-  "vnc-viewer",
-  "3hrecorder",
-  "file-storage",
-  "smart-trash",
-  "smart-farm",
-  "news-aggregator",
-  "safebite",
-];
+import { PROJECT_SLUGS as slugs } from "../src/lib/content/project-order";
 const paths = [
   "",
   "/about",
@@ -38,8 +30,6 @@ test("all public routes: both locales, five widths, and three theme preferences"
   let cases = 0;
   await page.emulateMedia({ reducedMotion: "reduce", colorScheme: "dark" });
   // Load each actual route once, then exercise every live viewport/theme state.
-  // Repeatedly reloading 390 dev documents measures compilation/network overhead,
-  // not additional responsive behavior; all 390 UI combinations remain asserted.
   for (const locale of ["en", "vi"]) {
     for (const path of paths) {
       const route = `/${locale}${path}`;
@@ -92,12 +82,12 @@ test("all public routes: both locales, five widths, and three theme preferences"
           if (width === 1440 && theme === "system")
             layout.links.forEach((link) => links.add(link));
           if (path === "/projects") {
-            await expect(page.locator(".project-card")).toHaveCount(7);
+            await expect(page.locator(".project-card")).toHaveCount(slugs.length);
             if (locale === "vi") {
               await expect(
-                page.locator(".project-stack").first(),
+                page.locator(".project-stack").nth(slugs.indexOf("vnc-viewer")),
               ).toContainText("Mạng máy tính");
-              await expect(page.locator(".project-stack").nth(2)).toContainText(
+              await expect(page.locator(".project-stack").nth(slugs.indexOf("file-storage"))).toContainText(
                 "Đa luồng",
               );
             }
@@ -128,7 +118,7 @@ test("all public routes: both locales, five widths, and three theme preferences"
     ),
     contentType: "application/json",
   });
-  expect(cases).toBe(390);
+  expect(cases).toBe(paths.length * 2 * 5 * 3);
   expect(problems).toEqual([]);
   expect(messages).toEqual([]);
 });
@@ -251,7 +241,7 @@ test("main page clicks, active reselection, project navigation, history and loca
   await expect(page).toHaveURL(/\/vi\/about$/);
   await expect.poll(() => page.evaluate(() => scrollY)).toBe(550);
   await page.locator('.desktop-nav a[href="/vi/projects"]').click();
-  await page.locator(".project-card-link").nth(2).click();
+  await page.locator(".project-card-link").nth(slugs.indexOf("file-storage")).click();
   await expect(page).toHaveURL(/\/vi\/projects\/file-storage$/);
   await expect.poll(() => page.evaluate(() => scrollY)).toBe(0);
   await page.locator(".project-pagination-next").click();
