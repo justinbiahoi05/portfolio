@@ -34,6 +34,13 @@ const frames: Record<string, Frame[]> = {
     ["detail","Scan details","Chi tiết lượt quét"],
     ["chat","Assistant","Trợ lý"],
   ],
+  "authenticator": [
+    ["accounts","Account list","Danh sách tài khoản"],
+    ["pin","PIN setup","Đặt mã PIN"],
+    ["generator","Password generator","Tạo mật khẩu"],
+    ["settings","Vault settings","Cài đặt kho"],
+    ["welcome","Welcome","Chào mừng"],
+  ],
 };
 
 export function projectPhotos(slug: string, locale: Locale): ProjectPhoto[] {
