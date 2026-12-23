@@ -97,6 +97,15 @@ Select a screenshot to open it at full size.
 | [Smart Farm](https://danghoanghuy-portfolio.vercel.app/en/projects/smart-farm) | IoT | Led the team and integrated ESP32-CAM with server-side YOLO detection. |
 | [Smart Trash](https://danghoanghuy-portfolio.vercel.app/en/projects/smart-trash) | IoT | Led the team and integrated camera hardware and YOLO for waste sorting. |
 
+<details>
+<summary>View all ten project covers</summary>
+
+<p align="center">
+  <a href=".github/assets/project-covers.png"><img src=".github/assets/project-covers.png" alt="Project covers for six mobile apps, two web and networking projects and two IoT systems" width="850"></a>
+</p>
+
+</details>
+
 <a id="features"></a>
 
 ## ✨ Features
