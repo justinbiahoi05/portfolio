@@ -10,6 +10,7 @@ test("public text, accessible names, metadata and project headings use the inten
     safebite: "SafeBite",
     "vnc-viewer": "VNC Viewer",
     authenticator: "Authenticator",
+    "follower-reports": "Follower Reports",
     "smart-farm": "Smart Farm",
     "smart-trash": "Smart Trash",
     "file-storage": "File Storage & Sharing System",

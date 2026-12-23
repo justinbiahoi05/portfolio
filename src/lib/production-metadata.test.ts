@@ -36,7 +36,7 @@ describe("official production metadata", () => {
     }
     const { default: sitemap } = await import("@/app/sitemap");
     const entries = await sitemap();
-    expect(entries).toHaveLength(30);
+    expect(entries).toHaveLength(32);
     for (const entry of entries) {
       expect(new URL(entry.url).origin).toBe(origin);
       for (const url of Object.values(entry.alternates!.languages!))

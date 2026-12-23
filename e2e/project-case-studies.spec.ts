@@ -18,7 +18,7 @@ for (const locale of ["en", "vi"] as const) {
       const highlights = await page.locator(".case-highlights li").count();
       expect(highlights).toBeGreaterThanOrEqual(2);
       expect(highlights).toBeLessThanOrEqual(4);
-      await expect(page.locator(".case-position")).toHaveText(`${String(index + 1).padStart(2, "0")} / ${String(PROJECT_SLUGS.length).padStart(2, "0")}`);
+      await expect(page.locator(".case-position")).toHaveText(`${String(index + 1).padStart(2, "0")} / ${PROJECT_SLUGS.length}`);
       const previous = page.locator(".project-pagination-previous");
       const next = page.locator(".project-pagination-next");
       if (index === 0) await expect(previous).toHaveCount(0);
