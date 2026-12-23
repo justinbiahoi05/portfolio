@@ -48,3 +48,15 @@ test("showcase motion, filters and keyboard photo viewer", async ({ page }) => {
   await expect(viewer).toBeHidden();
   await expect(first).toBeFocused();
 });
+
+
+test("VNC Viewer shows official Play Store photos in the gallery", async ({ page }) => {
+  await page.goto("/en/projects/vnc-viewer");
+  await expect(page.locator(".case-gallery a")).toHaveAttribute("href", "https://play.google.com/store/apps/details?id=org.termuxstudio.vncviewer");
+  const frames = page.locator(".gallery-grid button");
+  await expect(frames).toHaveCount(6);
+  await frames.first().click();
+  const image = page.getByRole("dialog").locator("img");
+  await expect(image).toHaveAttribute("src", "/projects/vnc-viewer/remote.png");
+  await expect(image).toHaveJSProperty("naturalWidth", 720);
+});
