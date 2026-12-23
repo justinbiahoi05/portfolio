@@ -27,6 +27,13 @@ const frames: Record<string, Frame[]> = {
     ["business-budget","Budget workbook","Bảng ngân sách"],
     ["event-wedding","Presentation","Bài trình chiếu"],
   ],
+  "safebite": [
+    ["intro","Scanning guide","Hướng dẫn quét"],
+    ["review","Ingredient review","Kiểm tra thành phần"],
+    ["insights","Weekly trends","Thống kê theo tuần"],
+    ["detail","Scan details","Chi tiết lượt quét"],
+    ["chat","Assistant","Trợ lý"],
+  ],
 };
 
 export function projectPhotos(slug: string, locale: Locale): ProjectPhoto[] {
