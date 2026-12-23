@@ -55,6 +55,11 @@ const frames: Record<string, Frame[]> = {
     ["log","Scan history","Lịch sử quét"],
     ["farm-prototype","Greenhouse model","Mô hình nhà kính"],
   ],
+  "smart-trash": [
+    ["normal","Bin levels","Mức đầy của thùng"],
+    ["alert","Full bin alert","Cảnh báo thùng đầy"],
+    ["prototype","Physical model","Mô hình thực tế"],
+  ],
 };
 
 export function projectPhotos(slug: string, locale: Locale): ProjectPhoto[] {
