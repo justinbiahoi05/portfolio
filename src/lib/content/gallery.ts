@@ -47,6 +47,14 @@ const frames: Record<string, Frame[]> = {
     ["compare","Account comparison","Đối chiếu tài khoản"],
     ["settings","History controls","Quản lý lịch sử"],
   ],
+  "smart-farm": [
+    ["dashboard","Sensor readings","Chỉ số cảm biến"],
+    ["manual","Manual controls","Điều khiển thủ công"],
+    ["doctor","Plant Doctor","Kiểm tra cây"],
+    ["alerts","Sensor alerts","Cảnh báo cảm biến"],
+    ["log","Scan history","Lịch sử quét"],
+    ["farm-prototype","Greenhouse model","Mô hình nhà kính"],
+  ],
 };
 
 export function projectPhotos(slug: string, locale: Locale): ProjectPhoto[] {
