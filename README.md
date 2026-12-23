@@ -75,7 +75,9 @@ Desktop and mobile captures from the local Next.js site, in English and Vietname
 | Area | Experience |
 | --- | --- |
 | 🌐 **Bilingual** | English and Vietnamese pages with stable project routes |
-| 🗂️ **Case studies** | Seven projects spanning mobile, networking, AI and IoT |
+| 🗂️ **Case studies** | Ten projects with platform filters and bilingual technical notes |
+| 🖼️ **Project galleries** | 49 photos and screenshots with keyboard navigation and full-size viewing |
+| 📲 **Mobile showcase** | App links with a brief entrance animation and reduced-motion support |
 | 🎨 **Appearance** | System, light and dark themes with a local preference |
 | 📱 **Responsive** | Layouts for desktop and mobile screens |
 | 📝 **Content** | Local MDX with Zod validation and matching translation slugs |
