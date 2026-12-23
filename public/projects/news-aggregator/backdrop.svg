@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 413" fill="none" color="#25496d">
+  <defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="currentColor" opacity=".22"/></pattern></defs>
+  <rect width="640" height="413" fill="url(#dots)"/>
+  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" opacity=".3">
+    <g transform="rotate(-12 320 210)">
+    <path d="M-80 -120h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 -106h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 -92h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 -78h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 -64h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 -50h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 -36h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 -22h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 -8h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 6h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 20h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 34h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 48h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 62h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 76h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 90h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 104h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 118h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 132h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 146h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 160h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 174h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 188h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 202h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 216h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 230h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 244h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 258h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 272h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 286h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 300h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 314h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 328h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 342h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 356h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 370h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 384h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 398h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 412h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 426h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 440h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 454h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 468h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 482h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 496h890" stroke-dasharray="96 10 15 6 69 14"/>
+    <path d="M-80 510h890" stroke-dasharray="96 10 15 6 69 14"/>
+    </g>
+    <path d="M42 36h86m-86 10h58M541 378h67" stroke-width="4"/>
+  </g>
+  <path d="M22 92h16m-8-8v16m537 258h22m-11-11v22M490 24h14m-7-7v14" stroke="white" stroke-width="2" opacity=".82"/>
+</svg>
