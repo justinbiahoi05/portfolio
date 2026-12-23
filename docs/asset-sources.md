@@ -2,17 +2,10 @@
 
 ## Resume
 
-`public/resume.pdf` is copied from the user-provided
-`docs/personal/DANG_HOANG_HUY_Resume.pdf`. No pages or text were removed.
-The later supplied `docs/personal/image.png` visually corroborates the CV.
-The public PDF intentionally retains the original document's information;
-the website's primary contact email is always
-`danghoangdanghoang2018@gmail.com`.
+The supplied `DANG_HOANG_HUY_Resume.pdf` and `public/resume.pdf` match byte for byte.
+The download retains the original contact details and education results.
 
-Both original and published PDF SHA-256:
-`935B242BFCA9EBC60FEF263308FDE75B79B0B0940DBB96B3855A18CEA4DF4D52`.
-
-The personal source folder is not included in the implementation commits.
+Current SHA-256 is `d6939eda054e9d4d9afd195a98215683b8c330fa20dc742a861b98de5e134017`.
 
 ## Fonts
 
