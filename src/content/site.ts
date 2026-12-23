@@ -27,7 +27,7 @@ const en = {
   resume: "Resume",
   getInTouch: "Get in touch",
   selected: "Selected work",
-  selectedIntro: "Different domains. The same curiosity about how things work.",
+  selectedIntro: "Four projects in Flutter and Android.",
   allProjects: "All Projects",
   viewProject: "Read case study",
   projectIndex: "Project index",
@@ -179,8 +179,7 @@ const vi: Dictionary = {
   resume: "CV",
   getInTouch: "Liên hệ với mình",
   selected: "Dự án tiêu biểu",
-  selectedIntro:
-    "Nhiều lĩnh vực khác nhau, cùng một niềm tò mò về cách hệ thống vận hành.",
+  selectedIntro: "Bốn dự án Flutter và Android.",
   allProjects: "Tất cả dự án",
   viewProject: "Tìm hiểu dự án",
   projectIndex: "Danh mục dự án",
