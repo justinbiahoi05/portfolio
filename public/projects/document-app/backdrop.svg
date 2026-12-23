@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 413" fill="none" color="#285597">
+  <defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="currentColor" opacity=".22"/></pattern></defs>
+  <rect width="640" height="413" fill="url(#dots)"/>
+  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" opacity=".3">
+    <g transform="rotate(-17 320 210)">
+    <rect x="-30" y="-94" width="651" height="395" rx="24"/>
+    <rect x="-18" y="-80" width="651" height="395" rx="24"/>
+    <rect x="-6" y="-66" width="651" height="395" rx="24"/>
+    <rect x="6" y="-52" width="651" height="395" rx="24"/>
+    <rect x="18" y="-38" width="651" height="395" rx="24"/>
+    <rect x="30" y="-24" width="651" height="395" rx="24"/>
+    <rect x="42" y="-10" width="651" height="395" rx="24"/>
+    <rect x="54" y="4" width="651" height="395" rx="24"/>
+    <rect x="66" y="18" width="651" height="395" rx="24"/>
+    <rect x="78" y="32" width="651" height="395" rx="24"/>
+    <rect x="90" y="46" width="651" height="395" rx="24"/>
+    <rect x="102" y="60" width="651" height="395" rx="24"/>
+    <rect x="114" y="74" width="651" height="395" rx="24"/>
+    </g>
+    <path d="M18 47h71m-71 9h55m480 312h67m-44 10h44"/>
+  </g>
+  <path d="M22 92h16m-8-8v16m537 258h22m-11-11v22M490 24h14m-7-7v14" stroke="white" stroke-width="2" opacity=".82"/>
+</svg>
