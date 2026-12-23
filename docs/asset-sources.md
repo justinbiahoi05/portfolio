@@ -24,22 +24,30 @@ Sources and licenses:
   [upstream OFL text](https://github.com/google/fonts/blob/main/ofl/newsreader/OFL.txt),
   local `public/fonts/newsreader-OFL.txt`.
 
-## Project illustrations and branding
+## Project galleries and branding
 
-Seven original illustrations are implemented in
-`src/components/projects/ProjectVisual.tsx`, with palette and responsive rules
-in `src/app/globals.css`. Every figure is explicitly labeled conceptual in EN/VI.
-No application UI, hardware photograph, or verified architecture is fabricated.
-The SVGs are inline vectors with reserved aspect ratios; no third-party image
-hotlinks or missing screenshot files are required.
+The mobile banner features VNC Viewer and links to DocumentApp, SafeBite and 3HRecorder. Its frames reuse the local project galleries.
+The VNC Viewer images come from its Google Play listing. Other galleries use project README assets. The gallery captions live in
+`src/lib/content/gallery.ts`. Several captures use example data, including the account names and authentication codes.
+The project screenshots illustrate the UI and do not establish live service availability.
 
-The `h.` personal mark, geometric hero, SVG favicon, generated app/Apple icons,
-and localized Open Graph artwork are original typography/geometric compositions.
-Social images are also used by the Twitter card metadata.
+| Gallery | Source | Images |
+| --- | --- | ---: |
+| vnc-viewer | [VNC Viewer on Google Play](https://play.google.com/store/apps/details?id=org.termuxstudio.vncviewer) | 6 |
+| 3hrecorder | [XRecorder](https://github.com/duyhoang17930/XRecorder) | 5 |
+| document-app | [document_app](https://github.com/duyhoang17930/document_app) | 6 |
+| safebite | [SafeBite](https://github.com/justinbiahoi05/SafeBite) | 5 |
+| authenticator | [authenticator](https://github.com/duyhoang17930/authenticator) | 5 |
+| follower-reports | [reports_instagram](https://github.com/duyhoang17930/reports_instagram) | 4 |
+| smart-farm | [smart_farm](https://github.com/phanpdat/smart_farm) | 6 |
+| smart-trash | [Smart_Trash](https://github.com/justinbiahoi05/Smart_Trash) | 3 |
+| file-storage | [file-storage-socket](https://github.com/justinbiahoi05/file-storage-socket) | 4 |
+| news-aggregator | [NewsAggregator-Project](https://github.com/justinbiahoi05/NewsAggregator-Project) | 5 |
 
-No repository media was copied: explicit reuse permissions were not confirmed.
-Real screenshots or hardware photos can be added later with authorization and
-appropriate descriptions. VNC code and assets remain private/proprietary.
+For the nine repositories, screens come from each repository's `.github/assets/` folder, except the two model photos
+in `docs/images/` from Smart Farm and Smart Trash.
+VNC Viewer uses unmodified English promotional images 8, 3, 4, 5, 6 and 7 from the Google Play listing by Professional Mobile App Studio LLC. The app source stays private. The Google Play figure of 50K+ refers to downloads. The ten decorative SVG backgrounds are local assets in the gallery directories.
+The local font and upstream code notices are preserved.
 
 ## Code licensing
 
