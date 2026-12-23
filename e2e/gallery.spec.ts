@@ -20,3 +20,31 @@ test("the animated banner stays inside the viewport throughout its entrance", as
     expect(Math.max(...widths)).toBe(width);
   }
 });
+
+test("showcase motion, filters and keyboard photo viewer", async ({ page }) => {
+  await page.goto("/vi");
+  await expect(page.locator(".showcase-phone")).toHaveCount(3);
+  await expect(page.locator(".showcase button")).toHaveCount(0);
+  await expect(page.locator(".showcase-orbit")).toHaveCSS("animation-iteration-count", "1");
+  await expect(page.locator(".showcase-release")).toHaveAttribute("href", "/vi/projects/vnc-viewer");
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await expect(page.locator(".showcase-orbit")).toHaveCSS("animation-name", "none");
+  await page.goto("/vi/projects");
+  await expect(page.locator(".project-card-link").first()).toHaveAttribute("href", "/vi/projects/vnc-viewer");
+  const filters = page.getByRole("group", { name: "Lọc theo nền tảng" });
+  for (const [name, count] of [["IoT", 2], ["Web & máy tính", 2], ["Flutter & Android", 6]] as const) {
+    await filters.getByRole("button", { name }).click();
+    await expect(page.locator(".project-card")).toHaveCount(count);
+  }
+  await page.locator('.project-card-link[href="/vi/projects/document-app"]').click();
+  const first = page.locator(".gallery-grid button").first();
+  await first.click();
+  const viewer = page.getByRole("dialog");
+  await expect(viewer).toHaveAccessibleName("Công cụ xử lý tệp");
+  await page.keyboard.press("ArrowRight");
+  await expect(viewer).toHaveAccessibleName("Thư viện mẫu");
+  await expect(viewer.locator("img")).toHaveJSProperty("complete", true);
+  await page.keyboard.press("Escape");
+  await expect(viewer).toBeHidden();
+  await expect(first).toBeFocused();
+});
