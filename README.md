@@ -61,7 +61,11 @@ Select a screenshot to open it at full size.
 </table>
 
 <details>
-<summary>About and theme preferences</summary>
+<summary>Dark mode, About and theme preferences</summary>
+
+<p align="center">
+  <a href=".github/assets/home-dark.png"><img src=".github/assets/home-dark.png" alt="Vietnamese homepage in dark mode with the mobile app showcase" width="650"></a>
+</p>
 
 <table>
   <tr>
