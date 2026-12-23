@@ -60,6 +60,12 @@ const frames: Record<string, Frame[]> = {
     ["alert","Full bin alert","Cảnh báo thùng đầy"],
     ["prototype","Physical model","Mô hình thực tế"],
   ],
+  "file-storage": [
+    ["homepage-view","Desktop client","Ứng dụng máy tính"],
+    ["version-history-view","Version history","Lịch sử phiên bản"],
+    ["share-dialog","Sharing options","Tùy chọn chia sẻ"],
+    ["link","Share link","Liên kết chia sẻ"],
+  ],
 };
 
 export function projectPhotos(slug: string, locale: Locale): ProjectPhoto[] {
