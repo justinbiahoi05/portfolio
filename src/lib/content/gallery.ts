@@ -19,6 +19,14 @@ const frames: Record<string, Frame[]> = {
     ["photo","Photo editor","Chỉnh sửa ảnh"],
     ["toolbox","Drawing tools","Công cụ vẽ"],
   ],
+  "document-app": [
+    ["tools","File tools","Công cụ xử lý tệp"],
+    ["templates","Template library","Thư viện mẫu"],
+    ["career","Career templates","Mẫu hồ sơ nghề nghiệp"],
+    ["create","New document","Tạo tài liệu"],
+    ["business-budget","Budget workbook","Bảng ngân sách"],
+    ["event-wedding","Presentation","Bài trình chiếu"],
+  ],
 };
 
 export function projectPhotos(slug: string, locale: Locale): ProjectPhoto[] {
