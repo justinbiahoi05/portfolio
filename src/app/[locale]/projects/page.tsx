@@ -1,3 +1,4 @@
+import { ProjectFilter } from "@/components/projects/ProjectFilter";
 import { getSiteContent } from "@/content/site";
 import { getProjects, requireLocale, type LocaleParams } from "@/lib/portfolio";
 import { buildPageMetadata } from "@/lib/metadata";
@@ -28,21 +29,13 @@ export default async function ProjectsPage({ params }: LocaleParams) {
         title={copy.projectsTitle}
         text={copy.projectsIntro}
       />
-      <div className="projects-index-label">
-        <span>{copy.allProjects}</span>
-        <span>{String(projects.length).padStart(2, "0")}</span>
-      </div>
-      <div className="project-grid project-index-grid">
-        {projects.length ? (
-          projects.map((project, index) => (
-            <Reveal key={project.slug}>
-              <ProjectCard project={project} index={index} headingLevel={2} />
-            </Reveal>
-          ))
-        ) : (
-          <p>{copy.projectEmpty}</p>
-        )}
-      </div>
+      <ProjectFilter locale={locale} slugs={projects.map((project) => project.slug)}>
+        {projects.map((project, index) => (
+          <Reveal key={project.slug}>
+            <ProjectCard project={project} index={index} headingLevel={2} />
+          </Reveal>
+        ))}
+      </ProjectFilter>
       <ContactBanner locale={locale} />
     </>
   );

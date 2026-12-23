@@ -2131,3 +2131,24 @@ html[data-theme="dark"] .visual-scan {
 @media (max-width: 650px) {
   .showcase { margin: 2.2rem auto 0; max-width: 425px; }
 }
+
+/* Project covers and platform filters */
+.project-filter, .project-filter > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+}
+.project-filter { justify-content: space-between; }
+.project-filter button {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  font-size: .8125rem;
+  letter-spacing: normal;
+  padding: .6rem .9rem;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+.project-filter button:hover { border-color: var(--accent); }
+.project-filter button[aria-pressed="true"] { background: var(--ink); color: var(--inverse); }
