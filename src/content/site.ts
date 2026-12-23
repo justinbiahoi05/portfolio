@@ -31,9 +31,8 @@ const en = {
   allProjects: "All Projects",
   viewProject: "Read case study",
   projectIndex: "Project index",
-  projectsTitle: "Ideas, built into practice.",
-  projectsIntro:
-    "Seven projects across networking, multimedia systems, AI integration, and connected hardware. Explore the systems, my role, and the engineering behind them.",
+  projectsTitle: "Projects and contributions.",
+  projectsIntro: "Explore mobile apps, connected devices and client-server software. Each case study describes my role and the technical decisions behind the project.",
   aboutEyebrow: "A little context",
   aboutTitle: "Curiosity, followed by implementation.",
   aboutPreview:
@@ -185,9 +184,8 @@ const vi: Dictionary = {
   allProjects: "Tất cả dự án",
   viewProject: "Tìm hiểu dự án",
   projectIndex: "Danh mục dự án",
-  projectsTitle: "Ý tưởng qua từng sản phẩm.",
-  projectsIntro:
-    "Bảy dự án về mạng máy tính, xử lý đa phương tiện, tích hợp AI và thiết bị kết nối. Khám phá cách các hệ thống được xây dựng, vai trò của tôi và những điểm nổi bật về kỹ thuật.",
+  projectsTitle: "Dự án và đóng góp.",
+  projectsIntro: "Từ ứng dụng di động đến thiết bị IoT và hệ thống máy khách, máy chủ. Mỗi dự án ghi rõ phần mình phụ trách và cách giải quyết các vấn đề kỹ thuật.",
   aboutEyebrow: "Đôi nét về mình",
   aboutTitle: "Tìm hiểu để xây dựng tốt hơn.",
   aboutPreview:
