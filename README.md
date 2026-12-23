@@ -3,6 +3,12 @@
 </p>
 
 <p align="center">
+  <strong><a href="https://danghoanghuy-portfolio.vercel.app/en">View portfolio in English</a></strong>
+  &nbsp; · &nbsp;
+  <strong><a href="https://danghoanghuy-portfolio.vercel.app/vi">Xem portfolio tiếng Việt</a></strong>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Next.js-161616?style=flat-square" alt="Next.js">
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square" alt="React">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square" alt="TypeScript">
@@ -16,19 +22,20 @@
   <a href="docs/local-development.md">Developer guide</a>
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind" alt="Technology stack: nextjs,react,ts,tailwind">
-</p>
+I'm **Dang Hoang Huy**, a software engineering student in Da Nang, Vietnam.
+I build Android and Flutter apps for everyday tasks like controlling a computer
+remotely, recording a screen and working with documents.
 
-**Dang Hoang Huy's portfolio** presents practical work in networking, mobile,
-media processing, AI integration and IoT. It is built with Next.js App Router,
-React, TypeScript, Tailwind CSS and validated local MDX.
+My portfolio includes **10 projects** and **49 gallery images**. Start with
+[**VNC Viewer**](https://danghoanghuy-portfolio.vercel.app/en/projects/vnc-viewer),
+an Android app [available on Google Play](https://play.google.com/store/apps/details?id=org.termuxstudio.vncviewer).
+I worked on VNC connections, the interface and remote controls.
 
 <a id="preview"></a>
 
 ## 🖥️ Explore the portfolio
 
-Desktop and mobile captures from the local Next.js site, in English and Vietnamese.
+Select a screenshot to open it at full size.
 
 <table>
   <tr>
