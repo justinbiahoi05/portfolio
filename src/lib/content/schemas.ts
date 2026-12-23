@@ -27,7 +27,7 @@ export const projectFrontmatterSchema = z.object({
     .optional(),
   externalLabel: z.string().optional(),
   visual: z
-    .enum(["remote", "media", "storage", "vision", "farm", "news", "scan"])
+    .enum(["remote", "media", "storage", "vision", "farm", "news", "scan", "documents", "vault", "reports"])
     .default("storage"),
 });
 
