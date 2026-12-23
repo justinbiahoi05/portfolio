@@ -1,15 +1,7 @@
 import { test, expect } from "@playwright/test";
 import { selectTheme } from "./helpers";
 
-const slugs = [
-  "vnc-viewer",
-  "3hrecorder",
-  "file-storage",
-  "smart-trash",
-  "smart-farm",
-  "news-aggregator",
-  "safebite",
-];
+import { PROJECT_SLUGS as slugs } from "../src/lib/content/project-order";
 
 test("English is the explicit default even for a Vietnamese browser", async ({
   browser,
@@ -181,7 +173,7 @@ test("resume, project actions, contact and copy email expose the correct destina
     "href",
     "https://play.google.com/store/apps/details?id=org.termuxstudio.vncviewer",
   );
-  for (const slug of slugs.slice(1)) {
+  for (const slug of slugs.filter((name) => name !== "vnc-viewer")) {
     await page.goto(`/en/projects/${slug}`);
     await expect(
       page.locator('.case-facts a[href^="https://github.com/"]'),
