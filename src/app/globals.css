@@ -2152,3 +2152,50 @@ html[data-theme="dark"] .visual-scan {
 }
 .project-filter button:hover { border-color: var(--accent); }
 .project-filter button[aria-pressed="true"] { background: var(--ink); color: var(--inverse); }
+.project-visual.project-cover {
+  background:
+    var(--motif) center / cover no-repeat,
+    radial-gradient(ellipse at 20% 0%, #ffffff70, transparent 67%),
+    linear-gradient(130deg, var(--tint), var(--shade));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4%;
+  border-radius: 12px;
+}
+.cover-vnc-viewer { --motif: url("/projects/vnc-viewer/backdrop.svg"); --tint: #c7bcff; --shade: #8572dc; }
+.cover-3hrecorder { --motif: url("/projects/3hrecorder/backdrop.svg"); --tint: #f7c7a4; --shade: #cf8458; }
+.cover-document-app { --motif: url("/projects/document-app/backdrop.svg"); --tint: #cfebff; --shade: #88acde; }
+.cover-safebite { --motif: url("/projects/safebite/backdrop.svg"); --tint: #e0efbd; --shade: #85b998; }
+.cover-authenticator { --motif: url("/projects/authenticator/backdrop.svg"); --tint: #dbd7ff; --shade: #a49ac6; }
+.cover-follower-reports { --motif: url("/projects/follower-reports/backdrop.svg"); --tint: #ffd4db; --shade: #da9fb3; }
+.cover-news-aggregator { --motif: url("/projects/news-aggregator/backdrop.svg"); --tint: #d5e0f4; --shade: #80a1bd; }
+.cover-file-storage { --motif: url("/projects/file-storage/backdrop.svg"); --tint: #ede5ba; --shade: #b2a58d; }
+.cover-smart-farm { --motif: url("/projects/smart-farm/backdrop.svg"); --tint: #cbf0d8; --shade: #74baa5; }
+.cover-smart-trash { --motif: url("/projects/smart-trash/backdrop.svg"); --tint: #b2ebd8; --shade: #70afaa; }
+.cover-poster, .cover-phone {
+  transition: transform .35s;
+  box-shadow: 0 12px 24px #0b181d38;
+}
+.cover-poster {
+  position: relative;
+  width: 27%;
+  aspect-ratio: 9/16;
+  overflow: hidden;
+  border-radius: 5% / 3%;
+}
+.cover-phone {
+  width: 24.5%;
+  border: 1px solid #171916;
+  box-shadow: 0 0 0 2px #1b201d, 0 12px 24px #0b181d38;
+}
+:is(.cover-phone,.cover-poster):first-child { transform: translateY(5%) rotate(-6deg); }
+:is(.cover-phone,.cover-poster):last-child { transform: translateY(5%) rotate(6deg); }
+.cover-poster:nth-child(2) { transform: translateY(-3%); }
+.cover-phone img { object-fit: cover; object-position: top; }
+@media (prefers-reduced-motion: no-preference) {
+  .project-card-link:is(:hover,:focus-visible) :is(.cover-phone,.cover-poster) { transform: translateY(-2%); }
+}
+.cover-window { position: relative; width: 87%; height: 84%; }
+.cover-window img { object-fit: contain; filter: drop-shadow(0 12px 14px #0003); }
+.cover-smart-trash .cover-phone { transform: none; }
