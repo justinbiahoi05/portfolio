@@ -41,6 +41,12 @@ const frames: Record<string, Frame[]> = {
     ["settings","Vault settings","Cài đặt kho"],
     ["welcome","Welcome","Chào mừng"],
   ],
+  "follower-reports": [
+    ["dashboard","Overview","Tổng quan"],
+    ["people","Follower list","Danh sách theo dõi"],
+    ["compare","Account comparison","Đối chiếu tài khoản"],
+    ["settings","History controls","Quản lý lịch sử"],
+  ],
 };
 
 export function projectPhotos(slug: string, locale: Locale): ProjectPhoto[] {
