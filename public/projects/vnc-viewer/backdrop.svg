@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 413" fill="none" color="#3c2096">
+  <defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="currentColor" opacity=".22"/></pattern></defs>
+  <rect width="640" height="413" fill="url(#dots)"/>
+  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" opacity=".3">
+    <path d="M0 65H72L101 36H498L528 66H640M0 345H63L95 377H529L573 333H640" stroke-dasharray="6 6"/>
+    <path d="M23 50l26 12-10 4-5 11zM582 369l21-27 6 31-14-7z" fill="currentColor"/>
+  </g>
+  <path d="M22 92h16m-8-8v16m537 258h22m-11-11v22M490 24h14m-7-7v14" stroke="white" stroke-width="2" opacity=".82"/>
+</svg>
