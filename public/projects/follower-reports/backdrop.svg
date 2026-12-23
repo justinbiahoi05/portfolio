@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 413" fill="none" color="#993658">
+  <defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="currentColor" opacity=".22"/></pattern></defs>
+  <rect width="640" height="413" fill="url(#dots)"/>
+  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" opacity=".3">
+    <path d="M-20 170L69 95 151 115 94 310 14 273 69 95 44 -15M426 12L604 71 560 179 620 315 531 430M656 129L560 179 699 195M458 246L620 315"/>
+    <circle cx="69" cy="95" r="11"/>
+    <circle cx="69" cy="95" r="5" fill="currentColor"/>
+    <circle cx="14" cy="273" r="11"/>
+    <circle cx="14" cy="273" r="5" fill="currentColor"/>
+    <circle cx="604" cy="71" r="11"/>
+    <circle cx="604" cy="71" r="5" fill="currentColor"/>
+    <circle cx="560" cy="179" r="11"/>
+    <circle cx="560" cy="179" r="5" fill="currentColor"/>
+    <circle cx="620" cy="315" r="11"/>
+    <circle cx="620" cy="315" r="5" fill="currentColor"/>
+    <circle cx="245" cy="24" r="11"/>
+    <circle cx="245" cy="24" r="5" fill="currentColor"/>
+    <circle cx="531" cy="390" r="11"/>
+    <circle cx="531" cy="390" r="5" fill="currentColor"/>
+  </g>
+  <path d="M22 92h16m-8-8v16m537 258h22m-11-11v22M490 24h14m-7-7v14" stroke="white" stroke-width="2" opacity=".82"/>
+</svg>
