@@ -70,7 +70,7 @@ Select a screenshot to open it at full size.
 <table>
   <tr>
     <td align="center" width="50%"><a href=".github/assets/about.png"><img src=".github/assets/about.png" alt="About · Vietnamese" width="425"></a></td>
-    <td align="center" width="50%"><a href="docs/previews/refinement/theme-menu.png"><img src="docs/previews/refinement/theme-menu.png" alt="Appearance menu" width="425"></a></td>
+    <td align="center" width="50%"><a href=".github/assets/appearance-menu.png"><img src=".github/assets/appearance-menu.png" alt="Current homepage with the System, Light and Dark theme options open" width="425"></a></td>
   </tr>
   <tr>
     <td align="center"><sub><b>About · Vietnamese</b></sub></td>
