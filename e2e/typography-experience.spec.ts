@@ -4,7 +4,16 @@ import { PROJECT_SLUGS } from "../src/lib/content/project-order";
 test("public text, accessible names, metadata and project headings use the intended typography", async ({ page }) => {
   test.setTimeout(180_000);
   await page.emulateMedia({ reducedMotion: "reduce" });
-  const names = ["VNC Viewer", "3HRecorder", "File Storage & Sharing System", "Smart Trash", "Smart Farm", "News Aggregator", "SafeBite"];
+  const names: Record<typeof PROJECT_SLUGS[number], string> = {
+    "3hrecorder": "3HRecorder",
+    "document-app": "DocumentApp",
+    safebite: "SafeBite",
+    "vnc-viewer": "VNC Viewer",
+    "smart-farm": "Smart Farm",
+    "smart-trash": "Smart Trash",
+    "file-storage": "File Storage & Sharing System",
+    "news-aggregator": "News Aggregator",
+  };
   for (const locale of ["en", "vi"]) {
     for (const path of ["", "/about", "/projects", "/contact", "/resume", "/legal", ...PROJECT_SLUGS.map((slug) => `/projects/${slug}`)]) {
       await page.goto(`/${locale}${path}`);
@@ -16,10 +25,10 @@ test("public text, accessible names, metadata and project headings use the inten
       expect(display, `${locale}${path}`).not.toMatch(/[\u2012-\u2015]/u);
       if (path === "") expect(display).not.toContain("FAU");
       if (path.startsWith("/projects/")) {
-        const index = PROJECT_SLUGS.indexOf(path.split("/").at(-1)! as typeof PROJECT_SLUGS[number]);
-        const name = locale === "vi" && index === 2 ? "Hệ thống lưu trữ & chia sẻ tệp" : names[index];
+        const slug = path.split("/").at(-1)! as typeof PROJECT_SLUGS[number];
+        const name = locale === "vi" && slug === "file-storage" ? "Hệ thống lưu trữ & chia sẻ tệp" : names[slug];
         await expect(page.locator("h1")).toHaveText(`${name}.`);
-        await expect(page.locator(".case-subtitle")).toHaveCount(index <= 4 ? 1 : 0);
+        await expect(page.locator(".case-subtitle")).toHaveCount(["news-aggregator", "safebite"].includes(slug) ? 0 : 1);
         for (const width of [1440, 1024, 768, 390, 360]) {
           await page.setViewportSize({ width, height: 900 });
           const geometry = await page.evaluate(() => {

@@ -2,11 +2,12 @@
 export const PROJECT_SLUGS = [
   "vnc-viewer",
   "3hrecorder",
-  "file-storage",
-  "smart-trash",
-  "smart-farm",
-  "news-aggregator",
+  "document-app",
   "safebite",
+  "news-aggregator",
+  "file-storage",
+  "smart-farm",
+  "smart-trash",
 ] as const;
 
 const positions: ReadonlyMap<string, number> = new Map(
