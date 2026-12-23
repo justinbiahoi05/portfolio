@@ -2199,3 +2199,49 @@ html[data-theme="dark"] .visual-scan {
 .cover-window { position: relative; width: 87%; height: 84%; }
 .cover-window img { object-fit: contain; filter: drop-shadow(0 12px 14px #0003); }
 .cover-smart-trash .cover-phone { transform: none; }
+/* Case study gallery */
+.case-gallery { padding: 2rem 0 2.6rem; }
+.case-gallery > p { color: var(--muted); margin: .7rem 0 1.3rem; font-size: .9rem; }
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(155px, 44%), 1fr));
+  gap: 1rem;
+}
+.gallery-wide { grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr)); }
+.gallery-grid button {
+  display: flex;
+  flex-direction: column;
+  gap: .8rem;
+  align-items: center;
+  background: none;
+  color: var(--ink);
+  font-size: .84rem;
+  line-height: 1.5;
+  cursor: zoom-in;
+}
+.gallery-grid button > span {
+  width: 100%;
+  height: clamp(245px, 30vw, 400px);
+  background: var(--surface);
+  border-radius: .7rem;
+  border: 1px solid var(--line);
+  position: relative;
+}
+.gallery-wide button > span { height: 230px; }
+.gallery-grid button:hover > span { border-color: var(--accent); }
+.gallery-grid img, .photo-full img { object-fit: contain; padding: .65rem; }
+body:has(.photo-dialog[open]) { overflow: hidden; }
+.photo-dialog {
+  margin: auto;
+  padding: 0;
+  background: transparent;
+  width: min(96vw, 1200px);
+  color: white;
+  border: 0;
+  max-height: 98dvh;
+}
+.photo-dialog::backdrop { background: #0e130ff5; }
+.photo-full { height: calc(94dvh - 80px); position: relative; }
+.photo-toolbar { display: flex; gap: .6rem; align-items: center; padding: .5rem; }
+.photo-toolbar span { flex: 1; font-size: .86rem; }
+.photo-toolbar button { font-size: 1.25rem; }

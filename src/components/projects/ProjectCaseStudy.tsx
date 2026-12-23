@@ -1,3 +1,5 @@
+import { ProjectGallery } from "./ProjectGallery";
+import { projectPhotos } from "@/lib/content/gallery";
 import { getSiteContent } from "@/content/site";
 import type { ProjectEntry } from "@/lib/content/schemas";
 import { RichContentRenderer } from "@/components/shared/RichContentRenderer";
@@ -15,6 +17,7 @@ type Props = {
 };
 
 export function ProjectCaseStudy({ project, index, total, previous, next }: Props) {
+  const photos = projectPhotos(project.slug, project.locale);
   const copy = getSiteContent(project.locale);
   return (
     <article className="project-case-study">
@@ -32,14 +35,15 @@ export function ProjectCaseStudy({ project, index, total, previous, next }: Prop
         <p className="case-summary">{project.summary}</p>
       </header>
       <ProjectFacts project={project} />
+      {photos.length ? (
+        <ProjectGallery photos={photos} locale={project.locale} storeUrl={project.slug === "vnc-viewer" ? project.externalUrl : undefined} wide={project.visual === "storage" || project.visual === "news"} />
+      ) : (
+        <>
+          <ProjectVisual kind={project.visual} title={project.shortTitle ?? project.title} locale={project.locale} large />
+          <p className="illustration-note">{copy.illustrationNote}</p>
+        </>
+      )}
       <TechnicalHighlights project={project} />
-      <ProjectVisual
-        kind={project.visual}
-        title={project.shortTitle ?? project.title}
-        locale={project.locale}
-        large
-      />
-      <p className="illustration-note">{copy.illustrationNote}</p>
       <div className="case-body">
         <aside className="case-sidebar" aria-labelledby="stack-title">
           <h2 id="stack-title">{copy.stack}</h2>
