@@ -12,6 +12,13 @@ const frames: Record<string, Frame[]> = {
     ["controls", "Mouse and gestures", "Chuột và cử chỉ"],
     ["help", "Help and guide", "Hướng dẫn sử dụng"],
   ],
+  "3hrecorder": [
+    ["editor","Video timeline","Dòng thời gian video"],
+    ["setup","Recording setup","Thiết lập ghi hình"],
+    ["edit","Editing studio","Phòng chỉnh sửa"],
+    ["photo","Photo editor","Chỉnh sửa ảnh"],
+    ["toolbox","Drawing tools","Công cụ vẽ"],
+  ],
 };
 
 export function projectPhotos(slug: string, locale: Locale): ProjectPhoto[] {
